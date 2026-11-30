@@ -1,0 +1,548 @@
+[
+  {
+    "paper": {
+      "id": "43106199",
+      "title": "Attention-Guided Neuromorphic Vision via 2D Synaptic Transistors with Quantum Dot Floating Gate.",
+      "summary": "Biological visual attention fundamentally relies on the selective enhancement of salient features alongside the suppression of irrelevant background noise. While optoelectronic synapses offer a promising pathway for in-sensor neuromorphic computing, achieving efficient light-induced depression remains significantly more challenging than electrical potentiation. Here, we report a WSe2/h-BN/CsPbBr3 floating-gate synaptic transistor based on a two-dimensional (2D)/zero-dimensional (0D) van der Waals heterostructure where incorporating a monolayer of perovskite quantum dots for charge storage. The device exhibits complementary electrical potentiation and 445 nm optical depression, featuring widely tunable short- and long-term synaptic plasticity. Kelvin probe force microscopy (KPFM) and energy-band analysis support floating-gate-mediated channel modulation. We further incorporate complementary long-term potentiation (LTP) and long-term depression (LTD) into an attention-guided convolutional neural network (CNN) to selectively enhance informative features and suppress background responses. For eight animal classes from Animals-10, the network achieves 98.00% accuracy on clean images, retaining 97.42% and 96.95% under reduced and increased image brightness, respectively. It outperforms the CNN without an attention mechanism across all tested noise conditions. This work combines 2D/0D heterostructure engineering with complementary feature modulation, providing a route to selective visual recognition under variable illumination and noise.",
+      "authors": [
+        {
+          "name": "Yu Wen"
+        },
+        {
+          "name": "Xue Chen"
+        },
+        {
+          "name": "Yuwei Su"
+        },
+        {
+          "name": "Wen-Min Zhong"
+        },
+        {
+          "name": "Jiaxing Yang"
+        },
+        {
+          "name": "Qi Liu"
+        },
+        {
+          "name": "Yanyu Zhao"
+        },
+        {
+          "name": "Xi Wang"
+        },
+        {
+          "name": "Ziqi Jia"
+        },
+        {
+          "name": "Amirthavarshini Muthuraman"
+        },
+        {
+          "name": "Loganathan Veeramuthu"
+        },
+        {
+          "name": "Su-Ting Han"
+        },
+        {
+          "name": "Vellaisamy A L Roy"
+        },
+        {
+          "name": "Chi-Ching Kuo"
+        },
+        {
+          "name": "Ye Zhou"
+        }
+      ],
+      "publishedAt": "2026-11-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43103389",
+      "title": "Resonant Photon Confinement and Interfacial Photothermal Activation-Assisted Fast Optical Hydrogen Sensing.",
+      "summary": "The dynamic response of Pd-based optical hydrogen sensors is primarily governed by the kinetics of hydrogen-palladium (H-Pd) interactions. Herein, we propose a mode-separated photothermal-assisted sensing strategy using a multiband epsilon-near-zero (ENZ) metal-insulator-metal (MIM) nanocavity integrated at an optical-fiber end face. Owing to ENZ-enhanced absorption and photonic confinement, the photothermal effect generates interfacial heating, raises the H-Pd reaction temperature, and accelerates sensor response. A multi-band MIM nanocavity is designed, whose resonance bands originate from intrinsic ENZ characteristics. Analysis reveals significant differences in hydrogen responsivity among resonance bands. Therefore, these modes are assigned two functions: photothermal activation through light absorption and hydrogen concentration detection. The interfacial absorption behavior and its influence on the photothermal effect are investigated. Theoretical and experimental results demonstrate that MIM nanocavities with thicker Pd films exhibit stronger light absorption and more pronounced photothermal effects. For the nanocavity with an 8 nm Pd film, photothermal assistance shortens the response time from 32 to 15 s and reduces the recovery time to 73% of the original value. Molecular dynamics simulations reveal that increasing temperature accelerates H atom diffusion in the Pd lattice, accompanied by lattice expansion and enhanced Pd catalytic activity, promoting H-Pd reaction kinetics. This all-optical photothermal strategy provides a promising route for rapid, real-time hydrogen detection.",
+      "authors": [
+        {
+          "name": "Xiaotong Li"
+        },
+        {
+          "name": "Zeliu Li"
+        },
+        {
+          "name": "Jiamai Ren"
+        },
+        {
+          "name": "Yuqing Wang"
+        },
+        {
+          "name": "Wenbo Zhao"
+        },
+        {
+          "name": "Xinpu Zhang"
+        },
+        {
+          "name": "Wei Peng"
+        }
+      ],
+      "publishedAt": "2026-11-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43102338",
+      "title": "Maternal sequelae after SARS-CoV-2 infection during pregnancy: results from the Post-CRONOS project.",
+      "summary": "OBJECTIVES: Long-COVID and post-COVID syndrome (PCS) are increasingly recognized as relevant complications following SARS-CoV-2 infection, yet data on long-term maternal outcomes after infection during pregnancy remain scarce. Given the unique physiological and psychosocial demands of the postpartum period, persistent symptoms may represent a substantial underrecognized burden.\nMETHODS: This retrospective cohort study was conducted within the Post-CRONOS project, an extension of the German CRONOS registry. Women with confirmed SARS-CoV-2 infection during pregnancy were invited to participate in a web-based survey assessing symptoms and quality of life (QoL) up to 12 months postpartum. PCS was defined as symptoms lasting more than 12 weeks after acute infection.\nRESULTS: A total of 398 women were included. Overall, 66.1 % reported symptoms persisting beyond 12 weeks, and 58.8 % reported at least one ongoing symptom at follow-up. Most frequent symptoms were fatigue (43.4 %), cognitive impairment (33.0 %), sleep disturbances (28.2 %), headache (26.4 %), and anxiety (23.2 %). Women with persistent symptoms showed significantly reduced QoL (p<0.001). Higher disease severity, lack of vaccination, and earlier infection during pregnancy were associated with an increased risk of PCS. The prevalence of persistent symptoms was consistent with findings from a pilot phase, supporting the robustness of the results.\nCONCLUSIONS: Persistent symptoms after SARS-CoV-2 infection during pregnancy are highly prevalent. Although some symptoms overlap with physiological changes in the postpartum period, the high prevalence and prolonged persistence observed suggest that PCS contributes relevantly to maternal morbidity. These findings underscore the need for structured postpartum follow-up and multidisciplinary care strategies to address PCS in this population.",
+      "authors": [
+        {
+          "name": "Kristin Andresen"
+        },
+        {
+          "name": "Corinna Fruth"
+        },
+        {
+          "name": "Karl Jakob Vörckel"
+        },
+        {
+          "name": "Corinna Keil"
+        },
+        {
+          "name": "Janina Zöllkau"
+        },
+        {
+          "name": "Ulrich Pecks"
+        },
+        {
+          "name": "Nadine Mand"
+        }
+      ],
+      "publishedAt": "2026-11-27",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43102104",
+      "title": "Genetic variation and subjective sleep domains in fibromyalgia: exploratory associations in serotonergic and opioidergic systems.",
+      "summary": "INTRODUCTION: Sleep disturbance is a key feature of fibromyalgia (FM) and is closely intertwined with pain burden and daytime impairment. Functional variants in serotonergic and opioidergic systems have been linked to pain processing and depressive symptoms, but it remains unclear whether they are also associated with overall subjective sleep quality and specific domains of subjective sleep disturbance in FM.\nMETHODS: In this cross-sectional study, data from a pooled cohort of 253 women with FM were analysed. Valid genotype data were available for 237-242 participants across the analysed polymorphisms, whereas the Pittsburgh Sleep Quality Index (PSQI) component data varied across outcomes. Pain burden was assessed using the SF-36 Bodily Pain subscale and depressive symptoms using the depression subscale of the Hospital Anxiety and Depression Scale. Participants were genotyped for HTR1A (rs6295), SLC6A4 (triallelic 5-HTTLPR/rs25531), and OPRM1 (rs1799971). Regression models examined associations between the candidate polymorphisms and the global PSQI score and individual PSQI component scores, adjusting for pain burden and depressive symptoms. Exploratory pairwise gene-gene interactions were also examined.\nRESULTS: Pain burden showed the strongest and most consistent associations across subjective sleep domains. Beyond these covariates, SLC6A4 (5-HTTLPR/rs25531) was associated with daytime dysfunction, and OPRM1 with the PSQI sleep medication component, whereas no robust associations were observed for HTR1A across PSQI components. Effect sizes were small, and the component-level genetic findings should be regarded as exploratory. No statistically significant genetic associations were identified with the global PSQI score, either before or after adjustment for multiple testing.\nCONCLUSIONS: In FM, subjective sleep disturbance was more strongly associated with pain burden than with the examined candidate polymorphisms. The observed genetic associations were limited, domain-specific, and exploratory, suggesting that any contribution of the examined variants to subjective sleep disturbance is likely modest.",
+      "authors": [
+        {
+          "name": "Kristoffer Bothelius"
+        },
+        {
+          "name": "Eva Kosek"
+        },
+        {
+          "name": "Markus Jansson-Fröjmark"
+        }
+      ],
+      "publishedAt": "2026-11-27",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43023986",
+      "title": "Inflammaging and Cellular Senescence in Postmenopausal Depression: Linking Estrogen Deficiency, Immune Dysregulation, and Brain Aging.",
+      "summary": "Postmenopausal depression is clinically heterogeneous and cannot be explained by estrogen deficiency alone. We propose a conceptual, testable neuroimmune-aging model in which endocrine decline may interact with inflammaging, cellular senescence, and brain vulnerability in a subset of women. The evidentiary base is uneven: direct studies of senescence in well-phenotyped postmenopausal depression are lacking; clinical endocrine data come mainly from perimenopausal depression; molecular-senescence findings come from late-life depression or general major depressive disorder; and most cellular and brain mechanisms are supported by aging or preclinical models. Reduced estrogen signaling may weaken immune homeostasis, whereas peripheral cytokines or senescence-associated secretory phenotype factors could influence vascular and neural interfaces, glia, neurotransmitter metabolism, stress signaling, mitochondrial function, and neuroplasticity. These pathways are candidate mediators, not established causal mechanisms. Clinically established care remains diagnosis-based antidepressant treatment, evidence-based management of vasomotor and sleep symptoms, and individualized menopausal hormone therapy for appropriate candidates. Anti-inflammatory, microbiome-based, and senescence-targeted strategies remain investigational; no senolytic or senomorphic is approved for depression or menopause-related mood symptoms. Prospective studies integrating menopausal staging, prespecified confounders, senescence biomarkers, neuroimaging, and mood outcomes are needed to test this model.",
+      "authors": [
+        {
+          "name": "Lan Zhang"
+        },
+        {
+          "name": "Yao Yao"
+        },
+        {
+          "name": "Xiaoyu Cai"
+        }
+      ],
+      "publishedAt": "2026-11-13",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42967620",
+      "title": "Professional Citizenship Denied: Black Internationally Educated Health Professionals and the Politics of Recognition in Canada.",
+      "summary": "Black Internationally Educated Health Professionals (IEHPs) face significant barriers to professional integration in Canada's healthcare system, despite ongoing workforce shortages. Drawing on mixed-methods data from surveys, semi-structured interviews, and key informant interviews involving 132 participants in Canada and Nigeria, this article introduces the concept of professional citizenship to examine how credential recognition systems shape professional integration. Sixty-five percent of respondents reported barriers to credential recognition, 62% maintained transnational professional engagement, and 46% expressed a conditional willingness to return under improved professional conditions. The findings demonstrate that brain drain, brain waste, and transnational engagement coexist within contemporary health worker migration systems. Building on Margaret Walton-Roberts's scholarship on migration governance and ethical recruitment, this article argues that equitable workforce integration requires recognition systems that support the full professional participation of internationally educated Black health professionals.",
+      "authors": [
+        {
+          "name": "Sheri Adekola"
+        }
+      ],
+      "publishedAt": "2026-11-01",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42947601",
+      "title": "Korean Medication Algorithm Project for Bipolar Disorder 2026, Sixth Revision: An Executive Summary.",
+      "summary": "OBJECTIVE: The Korean Medication Algorithm Project for Bipolar Disorder (KMAP-BP) provides expert consensus-based pharmacotherapy recommendations tailored to Korean clinical practice and healthcare settings. This sixth revision, the KMAP-BP 2026, was developed to incorporate recent evidence and evolving expert opinion since the previous edition.\nMETHODS: A structured questionnaire was distributed to a review committee of psychiatric experts across Korea. Survey responses were analyzed and subsequently refined through expert hearings to establish consensus recommendations across the major phases of bipolar disorder.\nRESULTS: For acute mania, mood stabilizer (MS) + atypical antipsychotics (AAP) combination was designated as the treatment of choice (TOC) when psychotic features were present, while MS + AAP, MS monotherapy, or AAP monotherapy were all first-line options in their absence. For depressive episodes, MS, lamotrigine (LMT), or AAP monotherapy and combinations including MS + AAP, AAP + LMT, and MS + LMT were recommended as first-line strategies for mild-to-moderate severity; notably, AAP monotherapy was elevated to first-line for severe depression, and MS + AAP was the TOC when psychotic features were present. For mixed features, MS + AAP was the TOC for manic-predominant and mixed features without predominance, while depressive-predominant mixed features allowed for a broader first-line armamentarium.\nCONCLUSION: The KMAP-BP 2026 reflects both the evolving landscape of psychiatric practice in Korea and the accumulation of recent pharmacotherapy evidence, reflecting both continuity and refinement of prior recommendations. These updated recommendations are intended to serve as a practical, evidence-informed resource for clinicians navigating the complexities of bipolar disorder management.",
+      "authors": [
+        {
+          "name": "Hyun-Ju Yang"
+        },
+        {
+          "name": "Young Sup Woo"
+        },
+        {
+          "name": "Won-Myong Bahk"
+        },
+        {
+          "name": "Jong-Hyun Jeong"
+        },
+        {
+          "name": "Bo-Hyun Yoon"
+        },
+        {
+          "name": "Won Kim"
+        },
+        {
+          "name": "Sung-Yong Park"
+        },
+        {
+          "name": "Jeong Seok Seo"
+        },
+        {
+          "name": "Chan-Mo Yang"
+        },
+        {
+          "name": "Sung-Hoon Yoon"
+        },
+        {
+          "name": "Vin Ryu"
+        },
+        {
+          "name": "Duk-In Jon"
+        },
+        {
+          "name": "Nak-Young Kim"
+        },
+        {
+          "name": "Won-Seok Choi"
+        },
+        {
+          "name": "MoonSoo Lee"
+        },
+        {
+          "name": "Young-Eun Jung"
+        },
+        {
+          "name": "Moon-Doo Kim"
+        }
+      ],
+      "publishedAt": "2026-10-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42947598",
+      "title": "Aripiprazole versus Bupropion Augmentation in Patients with Anxious Depression Resistant to Selective Serotonin Reuptake Inhibitors: A Randomized, Prospective, Open-label, Multicenter Study.",
+      "summary": "OBJECTIVE: Research on which adjunctive therapies are more effective for treatment resistant anxious depression is lacking. This study aimed to evaluate and compare the efficacy and safety of bupropion versus aripiprazole as adjunctive therapies in patients with anxious depression who are resistant to selective serotonin reuptake inhibitors (SSRIs).\nMETHODS: A total of 48 patients with anxious depression, defined as a score ≥ 7 on the anxiety/somatization factor of the Hamilton Depression Rating Scale (HAM-D), were enrolled in this 6-week, randomized, prospective, open-label, multicenter trial. Participants, having shown at least moderate to severe depressive symptoms despite four weeks or more of SSRI monotherapy at maximum recommended or tolerated doses, were randomized to receive either aripiprazole or bupropion.\nRESULTS: Both treatment groups exhibited significant improvements in HAM-D and Montgomery-Åsberg Depression Rating Scale scores from baseline to week 6 (p < 0.001). There were no significant differences between the groups in the changes observed for Montgomery-Åsberg Depression Rating Scale scores (p = 0.370), HAM-D (p > 0.999), anxiety/somatization factor scores (p = 0.177), Inventory of Fatigue Scale (p = 0.600), Clinical Global Impression-Severity (p = 0.620), or the rates of remission (p = 0.130) and response (p = 0.452). Additionally, the Drug-Induced Extrapyramidal Symptoms Scale and Psychotropic-Related Sexual Dysfunction Questionnaire scores showed no significant differences.\nCONCLUSION: Aripiprazole and bupropion are both effective and well-tolerated as augmentation strategies in SSRI-resistant anxious depression. While these findings provide clinical insights into individualized augmentation for anxious depression, they should be considered exploratory, necessitating larger-scale, definitive trials.",
+      "authors": [
+        {
+          "name": "So-Hye Jo"
+        },
+        {
+          "name": "Bon-Hoon Koo"
+        },
+        {
+          "name": "Kwang-Hun Lee"
+        },
+        {
+          "name": "Jong-Hun Lee"
+        },
+        {
+          "name": "Seung-Jae Lee"
+        },
+        {
+          "name": "Young-Woo Park"
+        },
+        {
+          "name": "Hyung-Mo Sung"
+        },
+        {
+          "name": "Eun-Jin Cheon"
+        }
+      ],
+      "publishedAt": "2026-10-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42947597",
+      "title": "Probing the Effect of Mindfulness Training on Glutamate/GABA Ratio and Its Association with Dopamine Availability: A Preliminary Single-arm Pilot Study.",
+      "summary": "OBJECTIVE: Mindfulness is an effective non-pharmacological intervention for mental health. However, little is known about the underlying neurological mechanisms involved, especially glutamate, γ-aminobutyric acid (GABA), and the excitation-inhibition (E-I) balance. This study examined changes in these markers after mindfulness training and whether these changes are related to the baseline dopamine transporter (DAT) availability. We also probed the associations with outcome markers of mindfulness-based stress reduction (MBSR) training.\nMETHODS: In this single-arm pilot study, 11 participants with Graves' disease were enrolled and received MBSR training. Single-photon emission computed tomography study using [99mTc]TRODAT-1 was employed to assess DAT availability before the intervention, and 1H magnetic resonance spectroscopy was used to assess the concentrations of glutamate, GABA, and the E-I balance. Attention and heart rate variability (HRV) were also measured before/after MBSR training.\nRESULTS: An elevated E-I balance and reduced GABA concentration after MBSR training were found. A lower baseline DAT availability was associated with a greater increase in glutamate and a greater increase in the E-I balance. A greater E-I balance after training was related to a greater frequency of HRV and better attention performance after the intervention.\nCONCLUSION: The findings are novel. An elevated E-I balance could be the short-term effect of MBSR training, and this effect was greater among participants with a lower level of DAT availability at baseline. This finding may imply that excitation-related processes, such as neuroplasticity, could be the overlooked mechanism of mindfulness training.",
+      "authors": [
+        {
+          "name": "Shih-Hsien Lin"
+        },
+        {
+          "name": "Muhammad Abdullah"
+        },
+        {
+          "name": "Huai-Hsuan Tseng"
+        },
+        {
+          "name": "Po See Chen"
+        },
+        {
+          "name": "Nan Tsing Chiu"
+        },
+        {
+          "name": "Shih-Ming Huang"
+        },
+        {
+          "name": "Yen Kuang Yang"
+        }
+      ],
+      "publishedAt": "2026-10-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42947595",
+      "title": "Self-esteem and Suicide Probability in Melancholic and Non-melancholic Major Depressive Disorder.",
+      "summary": "OBJECTIVE: Melancholic features in major depressive disorder (MDD) are linked to greater clinical severity and increased suicide risk. This study compared self-esteem and suicide probability in melancholic and non-melancholic MDD and examined whether self-esteem is associated with suicide probability beyond depression severity.\nMETHODS: A total of 157 adults with DSM-5 MDD (78 melancholic, 79 non-melancholic) and 162 age- and sex-matched healthy controls were included. Participants completed the Rosenberg Self-Esteem Scale (RSES), Suicide Probability Scale (SPS), Hamilton Depression Rating Scale, and Hamilton Anxiety Rating Scale. Group comparisons, correlations, moderation analysis (RSES × subtype), and multiple linear regression models were conducted.\nRESULTS: Compared with controls, patients with MDD had significantly lower self-esteem and higher suicide probability (p < 0.001). Melancholic patients showed lower self-esteem and higher SPS scores than non-melancholic patients (p < 0.001). In both subgroups, self-esteem was negatively correlated with suicide probability. Regression analyses demonstrated that self-esteem remained significantly associated with suicide probability after adjusting for depression severity, anxiety severity, and suicide attempt history. The RSES × subtype interaction was not significant, indicating comparable associations across subtypes. Findings were robust in sensitivity analyses.\nCONCLUSION: Melancholic depression involves greater self-esteem impairment and suicide probability; however, the link between self-esteem and suicide probability is not subtype-specific. Lower self-esteem is a consistent correlate of suicide probability across depressive presentations. These findings should be interpreted cautiously given potential construct overlap with SPS components and the cross-sectional design.",
+      "authors": [
+        {
+          "name": "Ayşe Büşra Güzey"
+        },
+        {
+          "name": "Özcan Uzun"
+        }
+      ],
+      "publishedAt": "2026-10-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42947592",
+      "title": "Reduced Serum Apelin-13 Levels in Medication-free Adults with Major Depressive Disorder.",
+      "summary": "OBJECTIVE: The apelinergic system has been implicated in neuroinflammatory and neuroplastic mechanisms related to depressive disorders. Apelin-13, the most biologically active isoform of apelin, has demonstrated antidepressant-like effects in preclinical studies; however, clinical evidence remains limited. This study aimed to investigate serum Apelin-13 levels in medication-free adults with major depressive disorder (MDD) and assess their clinical relevance.\nMETHODS: This cross-sectional, case-control study included 80 medication-free adults diagnosed with MDD and 81 healthy control subjects matched for age, sex, and body mass index. Psychiatric diagnoses were established using the Structured Clinical Interview for DSM-5. Depression severity was assessed using the 17-item Hamilton Depression Rating Scale. Serum Apelin-13 concentrations were measured using an enzyme-linked immunosorbent assay. Between-group comparisons, correlation analyses, receiver operating characteristic (ROC) analyses, and multivariate logistic regression analyses were performed.\nRESULTS: Serum Apelin-13 levels were significantly lower in patients with MDD than in healthy controls (p < 0.001). ROC curve analysis demonstrated a moderate discriminative ability of serum Apelin-13 levels, with an area under the curve of 0.719. Multivariate logistic regression analysis showed that lower serum Apelin-13 levels were independently associated with MDD after adjustment for relevant confounding variables (p < 0.001). No significant association was observed between serum Apelin-13 levels and depression severity.\nCONCLUSION: These findings indicate that serum Apelin-13 levels are reduced in medication-free adults with MDD and may reflect an underlying biological vulnerability rather than current symptom severity. Apelin-13 may represent a trait-related biomarker contributing to the biological characterization of depressive disorders.",
+      "authors": [
+        {
+          "name": "Fatma Taşkın Koca"
+        },
+        {
+          "name": "Mahmut Selçuk"
+        }
+      ],
+      "publishedAt": "2026-10-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42947587",
+      "title": "Digital Psychiatry with Physical Artificial Intelligence: Recent Advances and Limitations.",
+      "summary": "Digital psychiatry has evolved from screen-based and virtual systems toward physically embodied artificial intelligence (AI) capable of perceiving and acting in the real world. Physical AI integrates sensors, cognitive algorithms, and actuators into closed perception-cognition-action loops, enabling dynamic and multimodal interaction with patients. This narrative review synthesizes recent advances in the technological foundations, clinical applications, and ethical implications of physical AI within psychiatry. Diagnostic applications leverage multimodal sensing and social robotics to detect psychomotor, affective, and behavioral changes in real time, offering new biomarkers for mood and cognitive disorders. Therapeutic models employ socially assistive robots and haptic systems to enhance engagement, empathy, and behavioral activation, while integrative approaches combine telepsychiatry and virtual reality to maintain continuity of care. Preliminary studies suggest potential benefits for older adults and mobility-limited populations; however, evidence remains limited by small sample sizes and methodological heterogeneity. Ethical and humanistic considerations-such as patient autonomy, privacy, safety, and relational authenticity-remain central to responsible implementation. Future research should establish standardized outcomes, regulatory frameworks, and equitable access models. As embodied AI becomes more autonomous, psychiatry must preserve clinician oversight and the therapeutic alliance, ensuring that technology functions as an adjunct rather than a substitute for human care. Physical AI thus represents both a technological milestone and an ethical inflection point, inviting psychiatry to integrate intelligence, embodiment, and compassion in advancing human-centered mental health care.",
+      "authors": [
+        {
+          "name": "Yoo Jin Jang"
+        },
+        {
+          "name": "June Ho Chang"
+        },
+        {
+          "name": "Ji Hyun An"
+        },
+        {
+          "name": "Se Chang Yoon"
+        },
+        {
+          "name": "Jung-Seok Choi"
+        },
+        {
+          "name": "Hong Jin Jeon"
+        }
+      ],
+      "publishedAt": "2026-10-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42947586",
+      "title": "Two-injection Start Strategy of Aripiprazole Once-monthly Injection: Current Evidence and Clinical Implications.",
+      "summary": "Long-acting injectable antipsychotics (LAIs) are developed to overcome the limitations of oral antipsychotics (APs) and their use has been increasing in the treatment of various psychiatric disorders such as schizophrenia and bipolar disorder. LAIs are convenient to use and they were also found to enhance treatment adherence and continuation, leading to better clinical outcomes. Aripiprazole (ARP), a partial D2/5-HT1A receptor agonist, has been considered to have fewer adverse events than preexisting APs in terms of metabolic disturbance, sexual dysfunction, and mood instability. In this context, a once-monthly LAI formulation, aripiprazole once-monthly (AOM) has also been developed, and it is widely used in the real-world practice. However, it needs concurrent oral ARP administration for 14 days upon initiation, which may limit its practical use in routine practice due to the complexity of the regimen. Recently, the AOM two-injection start (TIS) strategy has been introduced, which allows rapid achievement of therapeutic plasma concentrations and stable drug levels without the need for a 2-week administration of oral ARP. This strategy may simplify treatment initiation with AOM as well as facilitate smoother transition from oral ARP to AOM in routine practice. Hence, this paper reviews the pharmacological basis, clinical evidence, clinical implications, and future prospects of the AOM TIS strategy in naturalistic treatment settings.",
+      "authors": [
+        {
+          "name": "Hayeon Kim"
+        },
+        {
+          "name": "Kyung Ho Lee"
+        },
+        {
+          "name": "Changsu Han"
+        },
+        {
+          "name": "Ashwin A Patkar"
+        },
+        {
+          "name": "Prakash S Masand"
+        },
+        {
+          "name": "Chi-Un Pae"
+        }
+      ],
+      "publishedAt": "2026-10-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42859039",
+      "title": "Ganoderma lucidum polysaccharides alleviate cognitive impairment in sleep-deprived mice: Association with gut microbiota remodeling.",
+      "summary": "Sleep deprivation (SD) can impair cognitive function through multiple processes, including systemic inflammation, oxidative stress, and synaptic dysfunction, yet effective interventions remain limited. Therefore, this study investigated whether Ganoderma lucidum polysaccharides (GLP) could alleviate SD-induced cognitive impairment and whether such effects were accompanied by changes in gut microbiota, fecal metabolism, and indicators related to the microbiota-gut-brain (MGB) axis. In a chronic SD mouse model, GLP administration not only improved memory performance and anxiety-like behaviors but also increased hippocampal BDNF levels and the expression of the synapse proteins PSD-95 and SYP. Integrated 16S rRNA sequencing and untargeted metabolomics revealed that GLP remodeled the gut microbial landscape, enriching genera such as Kurthia and Roseburia, suppressing Escherichia-Shigella, and shifting fecal metabolic profiles, with elevated gamma-glutamylglycine and reduced cyclic melatonin as representative metabolic signatures. These peripheral changes were accompanied by reduced serum lipopolysaccharide (LPS) and inflammatory cytokines, alongside a more favorable hippocampal profile characterized by enhanced Nrf2-related antioxidant responses, improved AQP4 distribution, and diminished Aβ1-42 deposition. Correlation analyses further linked taxa responsive to GLP, particularly Kurthia and Escherichia-Shigella, to metabolite shifts, behavioral outcomes, and hippocampal markers. Collectively, these findings indicate that the cognitive benefits of GLP in SD mice are closely associated with coordinated changes across the MGB axis, providing a foundation for further exploration of GLP as a functional food candidate.",
+      "authors": [
+        {
+          "name": "Youmeng Chen"
+        },
+        {
+          "name": "Chi-Tang Ho"
+        },
+        {
+          "name": "Xin Zhang"
+        }
+      ],
+      "publishedAt": "2026-10-11",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42858989",
+      "title": "Hydroxytyrosol-based natural deep eutectic solvents (NADESs): Hydrogen bond network formation, anti-freezing properties, and the regulation of starch in freeze-thaw systems.",
+      "summary": "This study employed hydroxytyrosol as a hydrogen donor to construct five natural deep eutectic solvent (NADESs) systems. A systematic investigation was conducted on the changes of functional groups within the NADESs, their freezing point depression, low-temperature rheological behavior, ice recrystallization inhibition capacity, and their applications in freeze-thaw starch systems. The hydroxyl stretching peak (3700-3000 cm-1) showed significant enhancement and broadening, indicating a hydrogen bond network formation. The freezing points of 20% NADESs ranged from -24.47 °C to -17.43 °C, demonstrating excellent antifreeze properties. As the temperature decreased, the viscosity of the NADESs increased, and the motion of 1H protons became \"restricted.\" Different NADESs significantly altered ice crystal morphology and size. Treatment with NADESs markedly enhanced the water-holding capacity of starch. During heating, HT-LI interacted with the starch gel network, significantly reducing the content of rapidly digestible starch while increasing resistant starch content.",
+      "authors": [
+        {
+          "name": "Lu Sun"
+        },
+        {
+          "name": "Fufang Zhu"
+        },
+        {
+          "name": "Haoxue Liu"
+        },
+        {
+          "name": "Huanyu Yang"
+        },
+        {
+          "name": "Jianxian Zheng"
+        },
+        {
+          "name": "Yong Fan"
+        }
+      ],
+      "publishedAt": "2026-10-11",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42838502",
+      "title": "Neural mobilization combined with a polylactic acid conduit enhances functional and morphological recovery following median nerve repair.",
+      "summary": "BACKGROUND: Peripheral nerve transection repaired with a poly(lactic acid) (PLA) conduit remains associated with incomplete functional recovery. Neural mobilization (NM) may enhance nerve regeneration, but its optimal timing and effects remain unclear. This study investigated how NM timing affects nerve regeneration and functional recovery after median nerve transection and PLA conduit repair.\nMETHODS: Nineteen young adult female Wistar rats underwent median nerve transection and repair using a 10-mm PLA conduit to bridge an 8-mm gap. Animals were assigned to control (no mobilization) or NM groups initiated 1, 5, or 30 days after surgery. Mobilization consisted of scapular depression and forelimb movements for 10 min, three times weekly. Recovery was assessed using von Frey and grip strength tests, electrophysiological, histological, morphometric, and muscle analyses 8 weeks after surgery.\nRESULTS: NM effects were time-dependent, with mobilization initiated 5 days after surgery producing the most favorable functional and electrophysiological outcomes. This timing improved grip strength, mechanical sensitivity, and CMAP amplitude without affecting latency. NM also enhanced axonal regeneration and increased the proportion of myelinated fibers, but did not significantly affect angiogenesis, myelin thickness, or muscle atrophy.\nCONCLUSIONS: Initiating NM 5 days after nerve repair may represent a favorable therapeutic window following severe peripheral nerve injury. NM at this time point improved functional, electrophysiological, and structural outcomes, although it did not significantly affect muscle atrophy or myelin thickness. These findings support NM as a time-dependent therapeutic approach and provide a basis for further investigation of its translational potential future clinical studies and applications.",
+      "authors": [
+        {
+          "name": "Fellipe Soares Dos Santos Cardoso"
+        },
+        {
+          "name": "Fernanda Marques Pestana"
+        },
+        {
+          "name": "Tiago Bastos Taboada"
+        },
+        {
+          "name": "Beatriz Theodoro da Silva"
+        },
+        {
+          "name": "Natália Tavares de Campos"
+        },
+        {
+          "name": "Danilo Rufino Cavalcante de Souza"
+        },
+        {
+          "name": "Julia Teixeira Oliveira"
+        },
+        {
+          "name": "Carla Andreia Abreu"
+        },
+        {
+          "name": "Henrique Rocha Mendonça"
+        },
+        {
+          "name": "Fernanda Martins de Almeida"
+        },
+        {
+          "name": "Ana Maria Blanco Martinez"
+        }
+      ],
+      "publishedAt": "2026-11-12",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42815765",
+      "title": "Analysis of the participation and influence of the cerebellum in emotion and emotional memory processing in mice through c-Fos expression.",
+      "summary": "The cerebellum's involvement in non-motor functions, such as emotional and cognitive processes, has been gaining attention. The functional topography of the cerebellum remains inconclusive, and both clinical and preclinical studies have aimed to identify it to achieve a better understanding of cerebellar neurophysiology and its influence on other brain structures in different functions. The aim of this study was to analyze activation in cerebellar lobules IV-V, VI and VII under different context and temporal conditions of an inhibitory avoidance (IA) task, and to assess the association between c-Fos expression in these lobules and in other brain regions involved in emotional and memory processing. Thirty-three naïve Swiss Albino mice were exposed to the IA box for 1, 4, and 8 days. After the final exposure of each group to the evaluation apparatus, euthanasia was performed, followed by transcardiac perfusion and brain removal. Immunofluorescence analysis of c-Fos in pre-established structures was performed. Significant c-Fos/DAPI ratio was observed in cerebellar lobules IV-V and VI in animals that performed IA task for 4 days. No significant difference in c-Fos expression was found in the other regions of interest. Spearman's Correlation Coefficient test did not indicate any associations between the c-Fos/DAPI ratios across the regions of interest. These results suggest that cerebellar lobules IV-V and VI may be differentially recruited during the IA task, although their specific involvement in emotional and emotional memory processing remains to be determined.",
+      "authors": [
+        {
+          "name": "José Mário Prati"
+        },
+        {
+          "name": "Thiago Luiz de Russo"
+        },
+        {
+          "name": "Anna Carolyna Lepesteur Gianlorenço"
+        }
+      ],
+      "publishedAt": "2026-11-12",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42800090",
+      "title": "Elevated CO₂ induces cultivar-dependent changes in wheat proteins linked to wheat-related disorders and baking quality.",
+      "summary": "Rising atmospheric CO₂ concentrations may alter the protein composition of wheat and thereby affect grain quality. Ten wheat cultivars were treated with elevated CO2 concentration (eCO2, 546 ppm) and compared to ambient CO2 concentration (aCO2, 450 ppm) in the field to assess changes in amylase/trypsin-inhibitors (ATI), puroindolins (PIN), and gluten proteins using targeted LC-MS/MS and stable isotope dilution analysis. ATI content was higher under eCO2 than under aCO2, whereas PIN, gluten proteins, and selected celiac disease-active peptides were lower. The response to eCO2 was strongly genotype-dependant. The lower gluten protein content under eCO2 was associated with reduced baking quality. While the observed changes in ATI and selected celiac disease-active peptides may be relevant for wheat-related disorders, their biological and immunological significance remains to be established. The findings highlight the importance of identifying cultivars with low levels of ATI and celiac disease-active peptides while maintaining good baking quality under rising CO2.",
+      "authors": [
+        {
+          "name": "Sabrina Geisslitz"
+        },
+        {
+          "name": "Christine Kaemper"
+        },
+        {
+          "name": "Marie-Christin Norwig"
+        },
+        {
+          "name": "Andreas Fechner"
+        },
+        {
+          "name": "Oliver Knopf"
+        },
+        {
+          "name": "Onno Muller"
+        },
+        {
+          "name": "Manuel Geyer"
+        },
+        {
+          "name": "Lorenz Hartl"
+        },
+        {
+          "name": "Katharina Anne Scherf"
+        }
+      ],
+      "publishedAt": "2026-11-14",
+      "source": "PubMed"
+    }
+  }
+]
