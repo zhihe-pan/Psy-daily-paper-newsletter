@@ -1,0 +1,281 @@
+[
+  {
+    "paper": {
+      "id": "42392550",
+      "title": "Migraine relief: Solutions from natural bioactive products of Traditional Chinese medicine.",
+      "summary": "ETHNOPHARMACOLOGICAL RELEVANCE: Migraine is a chronic and refractory primary neurological disorder that is characterized by recurrent and pulsating headache accompanied by reversible neurological or systemic symptoms, such as visual aura, phonophobia, and gastrointestinal symptoms. Natural bioactive products derived from traditional Chinese medicine (TCM) are regarded as promising candidates for migraine owing to multi-target and pathway synergistic effects.\nAIM OF THE STUDY: This paper aims to systematically evaluate the therapeutic effects of natural bioactive products from TCM on migraine, elucidate the roles of neurons, microglia, and astrocytes in the pathogenesis of migraine, and propose novel therapies for migraine from TCM.\nMATERIALS AND METHODS: The publications were summarized from 2015 to 2025 in the Google Scholar, PubMed, and Web of Science databases. The keywords used for the search were \"migraine\", \"neurons\", \"microglia\", \"astrocytes\", \"natural products\", and \"TCM\". The bibliometrics was used to analyze the research hotspots of literature on TCM and migraine over the past decade. The Global Burden of Disease Study (2023) and network pharmacology analysis were conducted on migraine.\nRESULTS: The abnormal communication between neurons and glial cells contributes to the pathological process of migraine, manifested as cortical spreading depression, neuroinflammation, and central sensitization. Correcting the vicious cycle of headache attacks to restore the disorder between neurons and glia cells is a promising strategy for migraine. TCM bioactive products, such as alkaloids, flavonoids, phenols, glycosides, etc., have been proven to relieve migraine by modulating the excitability of neurons, microglia activation, the increase in reactive astrocytes, and the abnormal cross-talk between neurons and glial cells. It is worth noting that the critical biological molecules targeted by natural bioactive products mainly include Nrf2, NF-κB, and HIF-1α signaling pathways, thereby suppressing inflammatory responses, reducing oxidative stress, ameliorating neurotransmitter disturbances, and restoring mitochondrial function in migraine.\nCONCLUSION: The roles of neurons and glial cells in migraine, as well as the therapeutic effects of TCM bioactive products on migraine, provide a scientific foundation for a better understanding of the pathological mechanism of migraine and are expected to promote the development of novel therapies for migraine from TCM.",
+      "authors": [
+        {
+          "name": "Siqi Qin"
+        },
+        {
+          "name": "Maozhu Luo"
+        },
+        {
+          "name": "Jie Yin"
+        },
+        {
+          "name": "Cheng Peng"
+        },
+        {
+          "name": "Dan Li"
+        }
+      ],
+      "publishedAt": "2026-07-22",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42372810",
+      "title": "Total organic acids from Cuscuta chinensis Lam. Modulate MDM2 to promote neurogenesis and alleviate depression.",
+      "summary": "ETHNOPHARMACOLOGICAL RELEVANCE: The seeds of Cuscuta chinensis Lam. (CCL) are commonly used in traditional Chinese medicine to strengthen kidney qi and alleviate mental fatigue as well as mood dysregulation and affective disturbances. Total organic acids, as major active constituents, have been reported to exert neuroprotective and mood-modulating effects, supporting their relevance to depression research.\nAIM OF THE STUDY: Investigating the antidepressant effects and elucidating underlying molecular mechanisms of total organic acids from Cuscuta chinensis Lam. (Ora) on neurogenesis and neural plasticity through the MDM2 (E3 ubiquitin ligase)/FOXO3 (Forkhead box O3) ubiquitination regulatory pathway.\nMATERIALS AND METHODS: Organic acids were extracted and isolated from Cuscuta chinensis Lam., and their major components were qualitatively identified by ultra-performance liquid chromatography coupled with LTQ-Orbitrap mass spectrometry (UPLC/LTQ-Orbitrap-MS) analysis. Subsequently, a chronic social defeat stress (CSDS) paradigm was established, and behavioral assessments were undertaken to delineate the influence of Ora in CSDS-exposed mice. Immunoblotting was used to quantify synaptic plasticity-associated proteins, and Golgi staining was subsequently applied to examine dendritic spine density. Immunofluorescence and immunohistochemistry were carried out to characterize neural stem/progenitor cell proliferation and differentiation both in vitro and in vivo, with Sholl analysis further providing an assessment of adult hippocampal neurogenesis. In addition, an integrative in silico strategy incorporating network-level analysis and ligand-target interaction modeling was applied to identify potential targets and delineate the mechanistic basis of Ora-mediated antidepressant activity. Subsequently, co-immunoprecipitation assay was performed to evaluate protein interactions and ubiquitination levels; additionally, the effect of MDM2 knockdown on the antidepressant efficacy of Ora was further examined.\nRESULTS: Ora alleviated CSDS-induced depressive behaviors, enhanced synaptic plasticity-associated protein expression, and increased dendritic spine density in hippocampal neurons. Moreover, Ora facilitated neural stem cell expansion and subsequent lineage commitment, thereby supporting hippocampal neurogenesis in adults. Furthermore, network pharmacology analysis revealed that CCL shares 387 common targets associated with depression, predominantly enriched in MDM2. Experimental validation demonstrated that Ora upregulated MDM2 expression, reduced FOXO3 levels, and enhanced FOXO3 ubiquitination to promote its degradation. Importantly, the therapeutic effects of Ora were markedly attenuated following MDM2 knockdown.\nCONCLUSION: This study provides the first integrated evidence that Ora counteracts CSDS-associated depressive-like symptoms through MDM2/FOXO3-dependent regulation of ubiquitination, which in turn augments hippocampal neurogenesis and neural plasticity. Collectively, these observations provide a conceptual basis supporting the future translational exploration of this herbal agent.",
+      "authors": [
+        {
+          "name": "Lijun Ai"
+        },
+        {
+          "name": "Yijing Zhao"
+        },
+        {
+          "name": "Keke Zhao"
+        },
+        {
+          "name": "Ruonan Shuang"
+        },
+        {
+          "name": "Dahai Hou"
+        },
+        {
+          "name": "Tongran Sun"
+        },
+        {
+          "name": "Ming Zhao"
+        },
+        {
+          "name": "Weiwei Tao"
+        },
+        {
+          "name": "Hanqing Wang"
+        }
+      ],
+      "publishedAt": "2026-07-22",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42336117",
+      "title": "A comprehensive review on Jiao-tai-wan: Traditional application, pharmacokinetics, and therapeutic mechanisms in multiple disorders.",
+      "summary": "ETHNOPHARMACOLOGICAL RELEVANCE: Jiao-tai-wan (JTW) is a renowned traditional Chinese medicine (TCM) compound formula documented in Han Shi Yi Tong in the Ming dynasty of China. It is composed of Coptidis Rhizoma (CR) and Cinnamomi Cortex (CC) in a ratio of 10:1, and employed to alleviate the heart-kidney disharmony syndrome according to the TCM theory. At present, JTW has been extensively utilized for the treatment of multiple diseases.\nAIM OF THE REVIEW: This review aims to summarize current research progress on the traditional applications, bioactive components and their pharmacokinetic characteristics, as well as the pharmacological mechanisms of JTW in multiple disorders, in order to provide full-scale comprehending of JTW.\nMETHODS: A systematic literature search was conducted using multiple well-recognized databases, namely PubMed, Web of Science, ScienceDirect, and China National Knowledge Infrastructure. Several keywords were adopted to search the literatures related to JTW, such as Jiaotaiwan, Jiaotai pill, and Jiao-tai-wan.\nRESULTS: The diverse alkaloids derived from CR and essential oil from CC in JTW can be absorbed into the bloodstream, peripheral tissues, and brain. These components constitute the material basis for the neuroprotective and metabolic regulatory effects of JTW. Notably, CC significantly influences the pharmacokinetic properties of coptis alkaloids within JTW. Clinical trials and preclinical studies have demonstrated that JTW can ameliorate multiple conditions including insomnia, depression, cognitive impairment, Parkinson's disease, type 2 diabetes mellitus (T2DM), and polycystic ovary syndrome (PCOS). The neuroprotective effects of JTW are primarily attributed to its regulation on neurotransmitter, inflammation of gut-brain-axis, synaptic plasticity, microglia activation, and circadian rhythm. Furthermore, JTW promotes T2DM remission by upregulating AMPK pathway and insulin signaling, and restoring gut microbiota balance. For PCOS management, JTW modulates mitochondrial dynamic and cholesterol import, thereby improving clinical outcomes.\nCONCLUSION: JTW serves as a promising alternative therapy for multiple nervous system diseases and metabolic disorders owing to its diverse pharmacological activities, although its clinical translation remains to be established. Further research is urgently necessary to utilize integrated systems biology approaches (such as proteomics, metabolomics, and transcriptomics) for elucidating the intricate mechanisms of JTW and uncovering the biological basis that underlies the synergistic effects of CR and CC within JTW.",
+      "authors": [
+        {
+          "name": "Fengwei Nan"
+        },
+        {
+          "name": "Wangjun Xu"
+        },
+        {
+          "name": "Xian Wang"
+        },
+        {
+          "name": "Qinghe Miao"
+        },
+        {
+          "name": "Jingwei Sun"
+        },
+        {
+          "name": "Ran Zhao"
+        },
+        {
+          "name": "Xi Li"
+        },
+        {
+          "name": "Yunfeng Zhou"
+        },
+        {
+          "name": "Xinmei Xie"
+        },
+        {
+          "name": "Xiaobin Pang"
+        }
+      ],
+      "publishedAt": "2026-07-22",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42331198",
+      "title": "Role of an Ayurvedic formulation 'Kalyanaka Ghrita' in mild cognitive impairment: A single-patient, quasi-randomized, controlled, open-label N-of-1 trial.",
+      "summary": "ETHNOPHARMACOLOGICAL RELEVANCE: Kalyanaka Ghrita (KG) is a classical Ayurvedic polyherbal formulation traditionally indicated for disorders of memory, intellect, and mental well-being. Ayurveda emphasizes individualized therapeutic decision-making, which the N-of-1 trial design aligns with conceptually and methodologically, enabling systematic evaluation of traditional formulations at the single-patient level, where inter-individual variability is central.\nAIM OF THE STUDY: To assess the efficacy and safety of Kalyanaka Ghrita in a patient diagnosed with Mild Cognitive Impairment (MCI) using an N-of-1 trial design.\nMATERIALS AND METHODS: A quasi-randomized N-of-1 trial was conducted to evaluate the effects of KG in a patient with MCI. The study comprised six alternating treatment and no-treatment periods of two months each, spanning a total of 14 months. Cognitive outcomes were assessed using the Hindi Mental State Examination (HMSE) and the Clinical Dementia Rating (CDR) scales. Functional abilities were measured with the Instrumental Activities of Daily Living (IADL) scale, and affective status was evaluated using the Geriatric Depression Scale (GDS)- short form. Bayesian modeling estimated posterior probabilities and 95% highest posterior density intervals (HPDIs) for treatment effects.\nRESULTS: KG administration improved overall cognitive abilities, as indicated by global HMSE scores (posterior probability >97%, 95% HPDI excluding zero), with the most substantial gains in orientation (posterior probability >98%) and recall (posterior probability >93%) domains. Reduction in CDR-Sum of Boxes scores indicated strong improvement (posterior probability >98%; 95% HPDI excluded zero). Benefits were consistent in orientation and community affairs, with moderate effects on memory and judgment/problem-solving. Functional outcomes assessed using IADLs showed a probable benefit (posterior probability >80%, HPDI overlapping zero). Depressive symptoms, as measured by the GDS, decreased markedly (posterior probability = 100%; 95% HPDI -2.23 to -0.80). All safety lab parameters remained within physiological limits, confirming good tolerability of KG.\nCONCLUSION: KG produced measurable improvements across cognitive, functional, and affective domains in a patient with MCI, suggesting a potential role in the management of early cognitive decline. The formulation was well tolerated. The study also demonstrates the feasibility of applying an N-of-1 trial within Ayurveda. Despite limitations such as the single-patient, quasi-randomized, open-label design and absence of biomarker testing, the findings offer preliminary support for both the therapeutic potential of KG in MCI and the methodological value of N-of-1 trials in Ayurvedic research.",
+      "authors": [
+        {
+          "name": "Swati Sharma"
+        },
+        {
+          "name": "Arun Kaushik"
+        },
+        {
+          "name": "Sankha Shubhra Chakrabarti"
+        },
+        {
+          "name": "Kishor Patwardhan"
+        }
+      ],
+      "publishedAt": "2026-07-22",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42309270",
+      "title": "Neuroprotective effects of Chaihu-Longgu-Muli Decoction in an insomnia-depression comorbidity model via Galectin-3-dependent JAK2/STAT3 inhibition.",
+      "summary": "ETHNOPHARMACOLOGICAL RELEVANCE: Chaihu-Longgu-Muli Decoction (CLMD) is a classical Traditional Chinese Medicine (TCM) formula from the Shanghan Lun comprising Bupleureum chinense DC., Os Draconis, Concha Ostreae, and the other herbs. Traditionally used to harmonize Shaoyang, calm Shen (spirit), and treat emotional disturbances and insomnia related to liver qi stagnation.\nAIM OF THE STUDY: To evaluate CLMD's therapeutic efficacy in insomnia-depression comorbidity and elucidate molecular mechanisms through bioinformatics and experimental validation.\nMATERIALS AND METHODS: Differentially expressed genes were identified from the GEO database, and key targets were screened using machine-learning approaches. Functional enrichment and single-cell analyses were performed to explore biological relevance. Molecular docking was used to assess compound target interactions. A mouse model of insomnia-depression comorbidity was established using chronic unpredictable mild stress combined with sleep deprivation, followed by CLMD treatment and behavioral evaluation. In addition, in vitro experiments were conducted in astrocytes with Galectin-3 (Gal-3) overexpression to further investigate the underlying mechanisms.\nRESULTS: Bioinformatics identified Gal-3 as the core target, and KEGG/GSEA highlighted JAK2/STAT3 signaling. Docking indicated strong binding of major CLMD constituents to Gal-3. In a CUMS plus sleep deprivation mouse model, CLMD improved depressive-like behaviors and sleep architecture, reduced Gal-3/JAK2/p-STAT3 expression, and regulated inflammatory and neurochemical markers. In vitro, CLMD improved cell viability, reduced apoptosis and ROS, and suppressed Gal-3-induced JAK2/STAT3 activation.\nCONCLUSIONS: CLMD alleviates insomnia-depression comorbidity by inhibiting Gal-3-mediated JAK2/STAT3 signaling, reducing neuroinflammation and enhancing neuroprotection.",
+      "authors": [
+        {
+          "name": "Zhujiang Li"
+        },
+        {
+          "name": "Kairui Zhang"
+        },
+        {
+          "name": "Zhuo Zhang"
+        },
+        {
+          "name": "Jiecheng Jiang"
+        },
+        {
+          "name": "Shiyu Ji"
+        },
+        {
+          "name": "Yaqi Li"
+        },
+        {
+          "name": "Yixuan Wu"
+        },
+        {
+          "name": "Zefeng Zhang"
+        },
+        {
+          "name": "Peipei Qiao"
+        },
+        {
+          "name": "Mingyu Yu"
+        },
+        {
+          "name": "Mengyuan Xiang"
+        },
+        {
+          "name": "Panpan Huang"
+        }
+      ],
+      "publishedAt": "2026-07-22",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42302936",
+      "title": "Hypericum perforatum L.: A legacy of herbal medicine in light of modern scientific evidence.",
+      "summary": "ETHNOPHARMACOLOGICAL RELEVANCE: Hypericum perforatum L. has been used for centuries in traditional medicine, with core therapeutic applications including alleviation of emotional, wound and burn healing and neurological disorders, and antiparasitic treatments.\nAIM OF THE STUDY: This review summarizes and interprets current knowledge on the traditional use, phytochemistry, pharmacology, quality control, safety, and herb-drug interactions of H. perforatum, with particular attention to the relationships between major constituents, proposed mechanisms, and clinical relevance.\nMATERIALS AND METHODS: Relevant literature on H. perforatum was identified through major scientific databases, including CNKI, Web of Science, and PubMed, together with complementary sources such as Flora of China, classical herbal literature, and academic dissertations.\nRESULTS: H. perforatum contains diverse bioactive constituents, notably PPAPs, naphthodianthrones, and flavonoids. The strongest clinical evidence supports its use in mild-to-moderate depression and menopausal symptoms, with efficacy comparable to SSRIs and superiority over placebo. Preliminary case reports also suggest potential benefits in diabetic complications, though these findings are limited. Beyond depression, most pharmacological activities, including neuroprotective, anticancer, antiviral, antimicrobial, wound healing, and metabolic effects, remain preclinical. Recent advances in nanoformulation strategies (e.g., nanostructured lipid carriers, plant-derived exosome-like nanovesicles) have enhanced the performance of key constituents such as hypericin and hyperforin in photodynamic therapy and antimicrobial applications. Quality control has evolved from single-marker assays to holistic approaches integrating non-targeted metabolomics, machine learning, and fingerprinting, addressing compositional variability and heavy metal contamination. However, heterogeneity in plant material, extraction procedures, constituent standardization, and experimental design still complicates data interpretation. Clinically relevant herb-drug interactions, especially those associated with CYP enzyme and P-gp induction, remain a major safety concern.\nCONCLUSION: This narrative review indicates that H. perforatum has established efficacy in depression and broader but uneven pharmacological potential elsewhere. Emerging formulation technologies and multi-component quality control offer promising ways to improve consistency and efficacy. Future progress requires better extract standardization, clearer constituent-mechanism links, higher-quality clinical trials (especially for non-psychiatric uses), and continued attention to safety and drug interactions.",
+      "authors": [
+        {
+          "name": "Xuege Pan"
+        },
+        {
+          "name": "Weifeng Yin"
+        },
+        {
+          "name": "Fulin Zhou"
+        },
+        {
+          "name": "Maoli Bai"
+        },
+        {
+          "name": "Jun He"
+        },
+        {
+          "name": "Kang Ding"
+        },
+        {
+          "name": "Jiekun Xu"
+        },
+        {
+          "name": "Weiku Zhang"
+        }
+      ],
+      "publishedAt": "2026-07-22",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42276385",
+      "title": "San Wei Tan Xiang (SWTX) ameliorates depressive-like behaviors by modulating 6-phosphogluconate dehydrogenase (6PGD) activity in mice.",
+      "summary": "ETHNOPHARMACOLOGICAL RELEVANCE: San Wei Tan Xiang (SWTX), known as Zandansong Tang in Tibetan medicine, is recorded in the Four Medical Classics and is commonly used in Tibetan medicine. Recently, it has been found to exhibit good therapeutic efficacy in patients with depression.\nAIM OF THE STUDY: This study aims to assess the therapeutic benefits of SWTX for depression and to elucidate the underlying mechanism whereby SWTX improves depressive-like behavior via regulation of 6-phosphogluconate dehydrogenase (6PGD).\nMATERIALS AND METHODS: A depression model was established via corticosterone (CORT) stimulation, followed by treatment with San Wei Tan Xiang (SWTX). Behavioral tests were conducted to evaluate emotional changes, while Nissl staining and ELISA were employed to assess histopathological alterations and biochemical indices, respectively. 6PGD activity was measured using commercial enzyme activity assay kits. Protein expression levels were analyzed by immunofluorescence and western blotting. Furthermore, oxidative stress status in mouse brain was evaluated through malondialdehyde, superoxide dismutase, and glutathione assays, along with ROS levels using flow cytometry.\nRESULTS: SWTX exhibited significant antidepressant activity in a mouse model of depressive-like behavior by activating 6PGD to restore cerebral redox homeostasis. This activation enhanced pentose phosphate pathway (PPP) metabolism and NADPH generation, consequently ameliorating mitochondrial function and attenuating mitophagy. In addition, the potential active ingredient in SWTX, naringenin, is associated with increasing 6PGD activity and promoting NADPH biosynthesis, thereby restoring redox homeostasis, maintaining mitochondrial integrity, and thus weakening the compensatory upregulation of mitochondria mediated by PINK1/Parkin. Through molecular docking and Bio-Layer Interferometry (BLI) assays, we identified naringenin as a potential bioactive component in the therapeutic effects of SWTX. Naringenin also demonstrated beneficial effects in investigating mitochondrial damage caused by oxidative stress due to 6PGD downregulation and excessive activation of PINK1/PARK2/Parkin. Therefore, naringenin may be one of the active components responsible for the antidepressant effects of SWTX.\nCONCLUSIONS: SWTX ameliorates depressive-like behaviors by coordinating 6PGD activity and mitochondrial function, including restoring NADPH generation via the PPP to alleviate oxidative stress, and improving mitochondrial quality through the PARK2/Parkin/PINK1 pathway. These findings highlight SWTX as a promising holistic therapeutic approach for depression, reflecting the multi-component and multi-target pharmacological characteristics of traditional formulations. Further exploratory analysis suggested that naringenin, one of the SWTX-derived absorbable constituents, may contribute to 6PGD/NADPH pathway regulation and neuronal protection in CORT-treated primary hippocampal neurons. However, the naringenin-related results should be interpreted cautiously because additional pharmacokinetic, dose-response, and direct structural validation studies are required.",
+      "authors": [
+        {
+          "name": "Yuyan Ling"
+        },
+        {
+          "name": "Ling Gu"
+        },
+        {
+          "name": "Shuxun Feng"
+        },
+        {
+          "name": "Manjia Dong"
+        },
+        {
+          "name": "Lei Li"
+        },
+        {
+          "name": "Xingjian Zhang"
+        },
+        {
+          "name": "Xiongfei Zhang"
+        },
+        {
+          "name": "Ruiting Ma"
+        },
+        {
+          "name": "Meijuan Chen"
+        },
+        {
+          "name": "Lijun Tong"
+        }
+      ],
+      "publishedAt": "2026-07-22",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1177/1754073914544408",
+      "title": "Gender and Emotion Expression: A Developmental Contextual Perspective",
+      "summary": "Small but significant gender differences in emotion expressions have been reported for adults, with women showing greater emotional expressivity, especially for positive emotions and internalizing negative emotions such as sadness. But when, developmentally, do these gender differences emerge? And what developmental and contextual factors influence their emergence? This article describes a developmental bio-psycho-social model of gender differences in emotion expression in childhood. Prior empirical research supporting the model, at least with mostly White middle-class U.S. samples of youth, is presented. Limitations to the extant literature and future directions for research on gender and child emotion are suggested.",
+      "authors": [
+        {
+          "name": "Tara M. Chaplin"
+        }
+      ],
+      "publishedAt": "2026-12-06",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.54097/1xa5hp39",
+      "title": "Factor Analysis of Intimate Relationship Satisfaction: Effects of Self-esteem and Self-Compassion on Emotion Regulation",
+      "summary": "Intimate relationship satisfaction reflects an individual's perception of their current intimate relationship and assesses the extent of their attachment experiences. High levels of intimate relationships are crucial for maintaining individual psychological health, inspiring positive behaviors, and enhancing overall happiness in life. One fundamental element of adult attachment involves the management of emotional discomfort within close and romantic interpersonal connections, which can manifest in various forms, including cognitive reappraisal, expression suppression, attention diversion, and emotional venting. Therefore, to study the factors that enhance satisfaction in intimate relationships, psychologists need to investigate the factors that influence people's choice of emotion regulation strategies. Self-esteem (SE) and self-compassion (SC), as core components of the ego structure, can influence an individual's decision-making when faced with difficult emotions (sadness, anger, anxiety). Thus, this article proposes a hypothesis that the levels of SC and SE will affect individuals’ tendency towards emotional regulation. In this article, a review analysis will be conducted to support the existence of this relationship and to indicate that emotional regulation behaviors mediated by high levels of SC and SE are beneficial for improving intimate relationship satisfaction. The study is expected to provide theoretical guidance for interventions and practices aimed at helping people better understand the key factors that influence intimate relationship satisfaction and enhancing emotional regulation skills to improve the quality of intimate relationships.",
+      "authors": [
+        {
+          "name": "Ziming Shen"
+        }
+      ],
+      "publishedAt": "2026-12-06",
+      "source": "Crossref"
+    }
+  }
+]
