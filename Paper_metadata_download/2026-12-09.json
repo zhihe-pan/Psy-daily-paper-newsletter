@@ -1,0 +1,565 @@
+[
+  {
+    "paper": {
+      "id": "43152739",
+      "title": "Circulating trace elements and HEAL-BDLC mood symptom burden in the PREVES-STOP 2026 community cohort.",
+      "summary": "OBJECTIVES: To examine circulating trace elements in relation to mood-symptom burden in a community biomonitoring cohort.\nMETHODS: Adults attending three community health-day events completed a 17-item mood questionnaire. Separate age- and sex-adjusted regressions used robust standard errors. Additional analyses evaluated the five elements jointly, collection context, and internal stability.\nRESULTS: Of 138 records, 123 had complete questionnaires and 111 entered models. Quantifiable chromium in 13 participants corresponded to a 5.39-point lower total score (95 % confidence interval -10.74 to -0.04; nominal p=0.048) and a 2.64-point lower exploratory anxiety-like score (-4.92 to -0.35; p=0.024). After joint adjustment for the other elements, diet, and event, the total-score estimate was -3.83 (-11.03 to 3.36). Bootstrap and leave-one-out checks supported a predominantly negative direction, but joint-panel and multiplicity-adjusted analyses were inconclusive.\nCONCLUSIONS: The chromium-related pattern provides a hypothesis for independent investigation. Sparse quantifiable measurements and sensitivity to adjustment limit interpretation. Clinical utility, a concentration-response relationship, and supplementation benefit were not established.",
+      "authors": [
+        {
+          "name": "Luca Scafuri"
+        },
+        {
+          "name": "Raffaele Baio"
+        },
+        {
+          "name": "Felice Crocetto"
+        },
+        {
+          "name": "Ferdinando Costabile"
+        },
+        {
+          "name": "Antonio Verde"
+        },
+        {
+          "name": "Vittorio Riccio"
+        },
+        {
+          "name": "Federica Monaco"
+        },
+        {
+          "name": "Antonio Pistone"
+        },
+        {
+          "name": "Agostino Fernicola"
+        },
+        {
+          "name": "Armando Calogero"
+        },
+        {
+          "name": "Vincenzo Cerbone"
+        },
+        {
+          "name": "Giuseppe Romeo"
+        },
+        {
+          "name": "Francesco Stanzione"
+        },
+        {
+          "name": "Serena Rizzano"
+        },
+        {
+          "name": "Sara Rizzano"
+        },
+        {
+          "name": "Valeria Rizzano"
+        },
+        {
+          "name": "Armando Pisapia"
+        },
+        {
+          "name": "Marina Pisapia"
+        },
+        {
+          "name": "Mauro Iuliano"
+        },
+        {
+          "name": "Marco Trifuoggi"
+        },
+        {
+          "name": "Alessandra Marano"
+        },
+        {
+          "name": "Gaetano De Tommaso"
+        },
+        {
+          "name": "Flavia Conte"
+        },
+        {
+          "name": "Antonella Ferraioli"
+        },
+        {
+          "name": "Federica Fortino"
+        },
+        {
+          "name": "Oriana Strianese"
+        },
+        {
+          "name": "Francesca Cappuccio"
+        },
+        {
+          "name": "Carlo Buonerba"
+        },
+        {
+          "name": "Giuseppe Di Lorenzo"
+        }
+      ],
+      "publishedAt": "2026-12-08",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42994245",
+      "title": "Osteosarcoma as a second or later malignancy: Presentation, treatment, and survival of 198 patients from the Cooperative Osteosarcoma Study Group.",
+      "summary": "BACKGROUND: More cancer survivors face secondary malignant diseases, including osteosarcoma. Due to its rarity, data on prognostic factors and outcomes are scarce.\nMETHODS: We analysed the Cooperative Osteosarcoma Study Group database (1980-2022) for patients with osteosarcoma as a second or later malignancy (OS-SMD). To limit immortal-time bias, achievement of macroscopic complete remission (CR) was modelled as a time-dependent exposure in a Cox proportional hazards model adjusted for age, tumour site, and metastatic status at diagnosis. Postsurgical disease-free survival (DFS) in patients achieving CR was analysed in a competing-risks framework.\nRESULTS: Of 198 patients, 93% had osteosarcoma as a second malignancy; 6% and 1% had it as a third or fourth malignancy, respectively. Tumour locations included extremities (43%), trunk (35%), and craniofacial (22%). Median follow-up was 6.5 years (95%CI 5.2-8.2), and 93/198 patients died. The median overall survival was 5.5 years (95%CI 4.1-10.7). Five- and 10-year overall survival were 52.6% (95%CI 45.3-61.1) and 40.5% (95%CI 32.7-50.2), respectively. Achievement of CR was strongly associated with lower mortality (HR 0.33; 95%CI 0.19-0.56; P < 0.001), as was extremity versus trunk localisation (HR 0.49; 95%CI 0.29-0.84; P = 0.009). Metastatic disease at diagnosis was associated with higher mortality (HR 2.17; 95%CI 1.22-3.86; P = 0.008). A sensitivity analysis with surgery as a time-dependent exposure produced concordant results (HR 0.47; 95%CI 0.23-0.98; P = 0.045). Among 144 CR achievers with evaluable DFS time, the cumulative incidence of recurrence was 41.4% (95%CI 32.9-49.7) at 3 years and 47.0% (95%CI 38.1-55.4) at 5 years.\nCONCLUSIONS: Achieving CR is strongly associated with long-term survival in OS-SMD, supporting curative-intent treatment despite high recurrence risk. Residual confounding from the observational design cannot be excluded.",
+      "authors": [
+        {
+          "name": "Alexandru A Sabo"
+        },
+        {
+          "name": "Stefanie Hecker-Nolting"
+        },
+        {
+          "name": "Stefan S Bielack"
+        },
+        {
+          "name": "Matthias Kevric"
+        },
+        {
+          "name": "Benjamin Sorg"
+        },
+        {
+          "name": "Mihnea P Dragomir"
+        },
+        {
+          "name": "Thekla von Kalle"
+        },
+        {
+          "name": "Leo Kager"
+        },
+        {
+          "name": "Michaela Nathrath"
+        },
+        {
+          "name": "Claudia Rossig"
+        },
+        {
+          "name": "Florian Babor"
+        },
+        {
+          "name": "Reinhard Windhager"
+        },
+        {
+          "name": "Judith S Hecker"
+        },
+        {
+          "name": "Christoph K W Deinzer"
+        },
+        {
+          "name": "Peter Reichardt"
+        },
+        {
+          "name": "Markus Metzler"
+        },
+        {
+          "name": "Martin Benesch"
+        },
+        {
+          "name": "Gerda Hofmann-Wackersreuther"
+        },
+        {
+          "name": "Martin Ebinger"
+        },
+        {
+          "name": "Claudia Blattmann"
+        }
+      ],
+      "publishedAt": "2026-11-25",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42964446",
+      "title": "Parental involvement for pediatric perioperative anxiety: A systematic review and implementation framework.",
+      "summary": "BACKGROUND: Perioperative anxiety is common in children and may contribute to difficult separation, poor cooperation during induction of anesthesia, postoperative pain, emergence delirium, maladaptive behavioral changes, and distress among parents. Parental presence during induction of anesthesia has traditionally been evaluated as a discrete anesthesia intervention. However, contemporary pediatric practice increasingly conceptualizes parental involvement as part of family-centered perioperative care, where the relevant question is not simply whether parents are present, but how parental presence is selected, structured, prepared, and integrated into clinical pathways.\nAIM: To synthesize randomized evidence on parental presence and related parental-involvement strategies for reducing pediatric perioperative anxiety, and to identify clinical and implementation conditions under which parental involvement appears most likely to benefit children, families, and perioperative teams.\nMETHODS: We performed a PRISMA 2020-compliant systematic review of randomized and prospective comparative studies. PubMed/MEDLINE, Scopus, and Web of Science were searched from inception to June 1, 2026, with inclusion limited to studies published from 2000 onward. Eligible studies enrolled children undergoing elective procedures under general anesthesia; the included trials ultimately represented children aged 18 months to 12 years. Interventions included physical or virtual parental presence, parental accompaniment, active or coached parental participation, or family-centered preparation in which parents had a defined role. The primary outcome was child anxiety or behavioral distress during separation, transfer to the operating room, mask introduction, or induction. Secondary outcomes included parental anxiety, induction cooperation, emergence delirium, postoperative behavior, pain, satisfaction, sedative requirements, and implementation aspects. Risk of bias was assessed with the Cochrane RoB 2 framework. Because the studies differed in intervention structure, comparator, timing of assessment, and anxiety scale, we used narrative synthesis rather than meta-analysis.\nRESULTS: Twelve randomized or prospective comparative trials involving 1104 child-parent dyads were included. The evidence was dominated by parental presence during induction of anesthesia; broader parental-involvement models were represented by fewer active, coached, multimodal, or virtual interventions. Unstructured parental presence alone produced inconsistent effects on child anxiety and was generally less reliable than sedative premedication. Active participation, coaching, family-centered preparation, selected pharmacological combination, and virtual parental presence showed more favorable signals, but certainty was low because these data came from few heterogeneous trials. Calm and prepared parents may support child coping, whereas high parental anxiety may transmit distress or increase staff workload. Implementation issues identified from the evidence and related clinical literature included parent selection, emotional preparation, role assignment, infection-control constraints, workflow, and safety stop criteria.\nCONCLUSION: Parental involvement should be viewed as a potentially useful, context-dependent adjunct rather than a universal substitute for pharmacological anxiolysis. The trial evidence mainly supports a careful approach to structured parental presence during induction in selected elective cases; it does not demonstrate comprehensive family-centered perioperative protocols as proven interventions. Institutions that use parental presence may consider structured, locally adapted processes for selecting and preparing parents, defining their role, protecting operating-room safety, and combining parental involvement with behavioral or pharmacological strategies when indicated.",
+      "authors": [
+        {
+          "name": "Aisulu Kassymbekova"
+        },
+        {
+          "name": "Gulshat Alimkhanova"
+        },
+        {
+          "name": "Vitaliy Sazonov"
+        }
+      ],
+      "publishedAt": "2026-10-31",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42911058",
+      "title": "Deep brain stimulation of the nucleus basalis magnocellularis ameliorates autistic behavior in a rat model of autism via cholinergic modulation in the prefrontal cortex.",
+      "summary": "OBJECTIVE: In the present study, we investigated whether deep brain stimulation (DBS) of the nucleus basalis magnocellularis (NBM) improves autism spectrum disorder (ASD)-related behavioral abnormalities in a valproic acid (VPA)-induced rat model of autism, consistent with changes in cholinergic markers in the medial prefrontal cortex (mPFC).\nMETHODS: On the 12.5th day of gestation, pregnant rats ( n  = 16) received a single intraperitoneal injection of 500 mg/kg sodium valproate dissolved in 0.9% saline, while others ( n  = 5) received saline alone. Male offspring were allowed to reach 3 months of age and then were randomly assigned to one of four experimental groups: Contr - prenatally saline injected, VPA - prenatally VPA-injected, VPA/I - VPA-injected with electrode implantation in the NBM, and VPA/S - VPA-injected with electrical stimulation. DBS was initiated in rats of the VPA/S group 10 days after surgery (two consecutive hours per day, every day for 2 weeks; DBS parameters: 60 Hz, 120 µs, and 50 µA).\nRESULTS: The prenatally VPA-exposed rats demonstrate deficits in social behavior, increased locomotor activity, and reduced anxiety levels. Immunohistochemical evaluation shows a decrease in the number of acetylcholinesterase-immunoreactive neurons in the mPFC and choline acetyltransferase-immunoreactive neurons in the NBM. NBM-DBS improves VPA-induced autistic behavior and increases the number of acetylcholinesterase-immunoreactive neurons in the PFC.\nCONCLUSION: The correlation between ASD-like behavior and cholinergic markers in the mPFC supports our hypothesis that NBM-DBS improves behavioral deficits by modulating cholinergic neurotransmission in the PFC in a rat model of autism.",
+      "authors": [
+        {
+          "name": "Khatuna Z Rusadze"
+        },
+        {
+          "name": "Maia A Burjanadze"
+        },
+        {
+          "name": "Gela V Beselia"
+        },
+        {
+          "name": "Nino C Chkhikvishvili"
+        },
+        {
+          "name": "Mariam R Chighladze"
+        },
+        {
+          "name": "Barbare G Nozadze"
+        },
+        {
+          "name": "Temur L Naneishvili"
+        },
+        {
+          "name": "Manana G Dashniani"
+        }
+      ],
+      "publishedAt": "2026-10-30",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1177/1754073912457228",
+      "title": "Coherence between Emotion and Facial Expression: Evidence from Laboratory Experiments",
+      "summary": "Evidence on the coherence between emotion and facial expression in adults from laboratory experiments is reviewed. High coherence has been found in several studies between amusement and smiling; low to moderate coherence between other positive emotions and smiling. The available evidence for surprise and disgust suggests that these emotions are accompanied by their “traditional” facial expressions, and even components of these expressions, only in a minority of cases. Evidence concerning sadness, anger, and fear is very limited. For sadness, one study suggests that high emotion–expression coherence may exist in specific situations, whereas for anger and fear, the evidence points to low coherence. Insufficient emotion intensity and inhibition of facial expressions seem unable to account for the observed dissociations between emotion and facial expression.",
+      "authors": [
+        {
+          "name": "Rainer Reisenzein"
+        },
+        {
+          "name": "Markus Studtmann"
+        },
+        {
+          "name": "Gernot Horstmann"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1093/oso/9780195169157.003.0014",
+      "title": "Observer-Based Measurement of Facial Expression with the Facial Action Coding System",
+      "summary": "Abstract\n                  Facial expression has been a focus of emotion research for over a hundred years (Darwin, 1872/1998). It is central to several leading theories of emotion (Ekman, 1992; Izard, 1977; Tomkins, 1962) and has been the focus of at times heated debate about issues in emotion science (Ekman, 1973, 1993; Fridlund, 1992; Russell, 1994). Facial expression figures prominently in research on almost every aspect of emotion, including psychophysiology (Levenson, Ekman, & Friesen, 1990), neural bases (Calder et al., 1996; Davidson, Ekman, Saron, Senulis, & Friesen, 1990), development (Malatesta, Culver, Tesman, & Shephard, 1989; Matias & Cohn, 1993), perception (Ambadar, Schooler, & Cohn, 2005), social processes (Hatfield, Cacioppo, & Rapson, 1992; Hess & Kirouac, 2000), and emotion disorder (Kaiser, 2002; Sloan, Straussa, Quirka, & Sajatovic, 1997), to name a few.",
+      "authors": [
+        {
+          "name": "Jeffrey F Cohn"
+        },
+        {
+          "name": "Zara Ambadar"
+        },
+        {
+          "name": "Paul Ekman"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1207/s15327957pspr1001_2",
+      "title": "Solving the Emotion Paradox: Categorization and the Experience of Emotion",
+      "summary": "In this article, I introduce an emotion paradox: People believe that they know an emotion when they see it, and as a consequence assume that emotions are discrete events that can be recognized with some degree of accuracy, but scientists have yet to produce a set of clear and consistent criteria for indicating when an emotion is present and when it is not. I propose one solution to this paradox: People experience an emotion when they conceptualize an instance of affective feeling. In this view, the experience of emotion is an act of categorization, guided by embodied knowledge about emotion. The result is a model of emotion experience that has much in common with the social psychological literature on person perception and with literature on embodied conceptual knowledge as it has recently been applied to social psychology.",
+      "authors": [
+        {
+          "name": "Lisa Feldman Barrett"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.7551/mitpress/14636.001.0001",
+      "title": "The Entangled Brain",
+      "summary": "A new vision of the brain as a fully integrated, networked organ.\n               Popular neuroscience accounts often focus on specific mind-brain aspects like addiction, cognition, or memory, but The Entangled Brain tackles a much bigger question: What kind of object is the brain? Neuroscientist Luiz Pessoa describes the brain as a highly networked, interconnected system that cannot be neatly decomposed into a set of independent parts. One can't point to the brain and say, “This is where emotion happens” (or any other mental faculty). Pessoa argues that only by understanding how large-scale neural circuits combine multiple and diverse signals can we truly appreciate how the brain supports the mind.\n               Presenting the brain as an integrated organ and drawing on neuroscience, computation, systems theory, and evolution, The Entangled Brain explains how brain functions result from cross-cutting brain processing, not the function of segregated areas. Parts of the brain work in a coordinated fashion across large-scale distributed networks in which disparate parts of the cortex and the subcortex work simultaneously to bring about behaviors. Pessoa intuitively explains the concepts needed to formalize this idea of the brain as a complex system and how to unleash powerful understandings built with “collective computations.”",
+      "authors": [
+        {
+          "name": "Luiz Pessoa"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.3389/fpsyg.2021.653112",
+      "title": "Review: Posed vs. Genuine Facial Emotion Recognition and Expression in Autism and Implications for Intervention",
+      "summary": "Different styles of social interaction are one of the core characteristics of autism spectrum disorder (ASD). Social differences among individuals with ASD often include difficulty in discerning the emotions of neurotypical people based on their facial expressions. This review first covers the rich body of literature studying differences in facial emotion recognition (FER) in those with ASD, including behavioral studies and neurological findings. In particular, we highlight subtle emotion recognition and various factors related to inconsistent findings in behavioral studies of FER in ASD. Then, we discuss the dual problem of FER – namely facial emotion expression (FEE) or the production of facial expressions of emotion. Despite being less studied, social interaction involves both the ability to recognize emotions and to produce appropriate facial expressions. How others perceive facial expressions of emotion in those with ASD has remained an under-researched area. Finally, we propose a method for teaching FER [FER teaching hierarchy (FERTH)] based on recent research investigating FER in ASD, considering the use of posed vs. genuine emotions and static vs. dynamic stimuli. We also propose two possible teaching approaches: (1) a standard method of teaching progressively from simple drawings and cartoon characters to more complex audio-visual video clips of genuine human expressions of emotion with context clues or (2) teaching in a field of images that includes posed and genuine emotions to improve generalizability before progressing to more complex audio-visual stimuli. Lastly, we advocate for autism interventionists to use FER stimuli developed primarily for research purposes to facilitate the incorporation of well-controlled stimuli to teach FER and bridge the gap between intervention and research in this area.",
+      "authors": [
+        {
+          "name": "Paula J. Webster"
+        },
+        {
+          "name": "Shuo Wang"
+        },
+        {
+          "name": "Xin Li"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1111/sode.12410",
+      "title": "A genetically informed examination of the relations between inaccurate emotion expression and recognition and experiencing peer victimization",
+      "summary": "AbstractThis study examines children's abilities to accurately portray emotions (emotion expression; EE) and to read others' emotions (emotion recognition; ER) as possible genetically influenced behaviors that may increase vulnerability to victimization. In this study of 127 6–10‐year‐old multiples, children were assessed for EE accuracy by being photographed when told to display different emotions; photographs were subsequently rated for emotion accuracy. Children also were assessed for ER accuracy on a computer task by rating the emotions of displayed children's faces. Genetic likelihood scores for angry and fearful EE and ER errors were calculated. Children also completed a victimization questionnaire. Results showed that children who were poor at making angry faces (EE angry misses) were less likely to be victimized, and children who were more likely to rate faces as fearful (ER fearful biases) were more likely to be victimized. ER fearful biases were related to victimization through a shared genetic link. Finally, demonstrating gene–environment correlation, girls with a genetic likelihood for not looking fearful when they were intending to (EE fearful misses) were significantly less likely to be victimized by peers. These results show that emotion skills surrounding expressing and recognizing anger and fear are associated with peer victimization risk.",
+      "authors": [
+        {
+          "name": "Lisabeth Fisher DiLalla"
+        },
+        {
+          "name": "Sufna Gheyara John"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1111/jopy.12721",
+      "title": "Individual differences in social power: Links with beliefs about emotion and emotion regulation",
+      "summary": "AbstractObjectivePeople differ in how they regulate their emotions, and how they do so is guided by their beliefs about emotion. We propose that social power—one's perceived influence over others—relates to one's beliefs about emotion and to emotion regulation. More powerful people are characterized as authentic and uninhibited, which should translate to the belief that one should not have to control one's emotions and, in turn, less suppression and more acceptance. More powerful people are also characterized as self‐efficacious and confident, which should translate to the belief that one can control one's emotions and, in turn, more reappraisal and acceptance.MethodTwo preregistered studies using four samples (Ntotal = 1286) tested these hypotheses using cross‐sectional and longitudinal surveys as well as diaries.ResultsIn Study 1, power related to beliefs about emotion and emotion regulation in hypothesized ways. Study 2 also largely supported the hypotheses: The belief that one should not have to control one's emotions accounted for the links between power and suppression and acceptance, whereas the belief that one can control one's emotions accounted for the link between power and reappraisal.ConclusionPower and emotion regulation are interconnected, in part because of their links with beliefs about emotions.",
+      "authors": [
+        {
+          "name": "Felicia K. Zerwas"
+        },
+        {
+          "name": "Jordan A. Tharp"
+        },
+        {
+          "name": "Serena Chen"
+        },
+        {
+          "name": "Iris B. Mauss"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1111/j.1467-9280.2008.02079.x",
+      "title": "Can an Angry Woman Get Ahead?",
+      "summary": "Three studies examined the relationships among anger, gender, and status conferral. As in prior research, men who expressed anger in a professional context were conferred higher status than men who expressed sadness. However, both male and female evaluators conferred lower status on angry female professionals than on angry male professionals. This was the case regardless of the actual occupational rank of the target, such that both a female trainee and a female CEO were given lower status if they expressed anger than if they did not. Whereas women's emotional reactions were attributed to internal characteristics (e.g., “she is an angry person,” “she is out of control”), men's emotional reactions were attributed to external circumstances. Providing an external attribution for the target person's anger eliminated the gender bias. Theoretical implications and practical applications are discussed.",
+      "authors": [
+        {
+          "name": "Victoria L. Brescoll"
+        },
+        {
+          "name": "Eric Luis Uhlmann"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1177/21582440251337195",
+      "title": "Effect of Aspect-Level Emotion Expression of Online Restaurant Reviews on Perceived Helpfulness: An Aspect-Based Sentiment Analysis Perspective",
+      "summary": "Few studies have explored how emotional expressions regarding various aspects affect review helpfulness despite having emotionally charged online reviews of various topics or aspects. The ultimate purpose of this study is to provide a comprehensive understanding of how different emotional expressions in online reviews influence their perceived helpfulness, specifically focusing on the moderating effect of restaurant type. To achieve this, we developed and empirically verified a research model using 85,117 online reviews collected from\n                    Yelp.com\n                    based on cue utilization theory. Specifically, it investigates the moderating effect of restaurant type on the relationship between emotional expression and review helpfulness in five aspects of online restaurant reviews (location, food, price, service, and ambiance). A BERT-based ABSA was performed to measure the emotional expression of each aspect of online restaurant reviews accurately, and a negative binomial regression model was used for the regression analysis. Emotional expressions regarding food and ambiance affected review helpfulness negatively. By contrast, services, prices, and locations affected review helpfulness positively. Negative reviews of food and ambiance were more helpful in luxury restaurants than in casual dining restaurants. In addition, a positive price evaluation had a more significant effect on review helpfulness for luxury restaurants than for casual-dining restaurants. Positive evaluations of service and location aspects significantly influence review helpfulness more in luxury restaurants than in casual-dining restaurants. Therefore, this study’s results can help restaurant practitioners to identify useful restaurant attributes and reduce information overload when potential consumers search for information.",
+      "authors": [
+        {
+          "name": "Dasom Jeong"
+        },
+        {
+          "name": "Dongeon Kim"
+        },
+        {
+          "name": "Jinzhe Yan"
+        },
+        {
+          "name": "Jiaen Li"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.2224/sbp.2007.35.7.863",
+      "title": "EMOTION ELICITATION EFFECT OF FILMS IN A JAPANESE SAMPLE",
+      "summary": "Films are effective stimuli to elicit emotions. A set of films to elicit specific emotions was developed in a previous study (Gross & Levenson, 1995), and emotional reactions to them were investigated in Western participants. In this study, we investigated whether these films have\n a similar capacity to elicit emotions in a Japanese sample. Thirty-one Japanese participants viewed 8 films selected to elicit specific emotions (amusement, anger, contentment, disgust, fear, neutral, sadness, and surprise) and evaluated their emotional experiences using 16 discrete and 2\n dimensional emotion scales. The discrete scales indicated that all of the films evidently elicited the target emotions, as well as some nontarget emotions. The dimensional emotion scales showed that almost all of the films elicited theoretically reasonable emotions in terms of valence. These\n results suggest that the films may have a universal capacity to elicit emotions.",
+      "authors": [
+        {
+          "name": "Wataru Sato"
+        },
+        {
+          "name": "Motoko Noguchi"
+        },
+        {
+          "name": "Sakiko Yoshikawa"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1111/spc3.12240",
+      "title": "Toward a Personalized Science of Emotion Regulation",
+      "summary": "Abstract\n                  The ability to successfully regulate emotion plays a key role in healthy development and the maintenance of psychological well‐being. Although great strides have been made in understanding the nature of regulatory processes and the consequences of deploying them, a comprehensive understanding of emotion regulation that can specify what strategies are most beneficial for a given person in a given situation is still a far‐off goal. In this review, we argue that moving toward this goal represents a central challenge for the future of the field. As an initial step, we propose a concrete framework that (i) explicitly considers emotion regulation as an interaction of person, situation, and strategy, (ii) assumes that regulatory effects vary according to these factors, and (iii) sets as a primary scientific goal the identification of person‐, situation‐, and strategy‐based contingencies for successful emotion regulation. Guided by this framework, we review current questions facing the field, discuss examples of contextual variation in emotion regulation success, and offer practical suggestions for continued progress in this area.",
+      "authors": [
+        {
+          "name": "Bruce P. Doré"
+        },
+        {
+          "name": "Jennifer A. Silvers"
+        },
+        {
+          "name": "Kevin N. Ochsner"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.3390/jcm14041244",
+      "title": "Postpartum Mothers’ Mental Health in a Conflict-Affected Region: A Cross-Sectional Study of Emotion Regulation and Social Support",
+      "summary": "Background: The transition through pregnancy, childbirth, and postpartum significantly impacts maternal mental health, influencing both individual and family well-being. While social support and emotion regulation serve as protective factors generally, their role and impact during periods of conflict remains understudied. Methods: We conducted a cross-sectional study of 400 Jewish mothers (up to two years postpartum) from a representative sample in Israel during a period of conflict. Participants were recruited through the Sekernet platform, a validated online survey tool in Israel. The study population included Jewish mothers up to two years postpartum, aged 18–45, without a history of diagnosed mental health disorders. Inclusion criteria specified mothers aged 18–45 and within two years postpartum, while exclusion criteria included mothers under 18, over 45, more than two years postpartum, or with a history of diagnosed mental illness or psychiatric disorders. Using validated instruments, we assessed psychological well-being (PWB), anxiety (GAD-7), perceived stress (PSS), resilience (CD-RISC), emotion regulation strategies (ERQ), quality of life (WHO-5), social support (MSPSS), and post-traumatic stress symptoms (PCL-5). Additionally, exposure to conflict-related media and direct exposure to war events were measured using self-reported questionnaires evaluating frequency and type of exposure during the conflict period. Results: Cognitive reappraisal and resilience positively correlated with psychological well-being (p < 0.01), while expressive suppression and general stress negatively correlated with both psychological well-being and quality of life (p < 0.01). Mediation analysis revealed that social support significantly mediated the effects of stress on psychological well-being (β = −0.060; p < 0.05) and quality of life (β = −0.05; p < 0.05). Additionally, exposure to conflict-related media and post-traumatic stress symptoms correlated with reduced well-being and increased anxiety. Conclusions: Our findings emphasize the vital roles of social support systems and adaptive emotional regulation strategies during the postpartum period, particularly in conflict settings. Healthcare providers should implement interventions that strengthen social support networks and teach adaptive emotion regulation skills to postpartum mothers in conflict zones.",
+      "authors": [
+        {
+          "name": "Shirly Mor"
+        },
+        {
+          "name": "Yaron Sela"
+        },
+        {
+          "name": "Shahar Lev-Ari"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1111/cob.12388",
+      "title": "Eating in case of emotion dys‐regulation, depression and anxiety: Different pathways to emotional eating in moderate and severe obesity",
+      "summary": "SummaryEmotion dys‐regulation is thought to be involved in the development and maintenance of emotional eating (EE), notably through its links with anxious and depressive symptoms. AIM: The aims of the study were to: (a) examine the mediating effect of depressive and anxious symptoms on the relationship between emotion dys‐regulation and EE in obesity and (b) compare those links with various degrees of obesity severity. One hundred and twenty patients with obesity, including 60 with “n” (MO) (30 ≤ BMI < 40) and 60 with “severe obesity” (SO) (BMI > 40), completed self‐report measures of emotion dys‐regulation, depression, anxiety and EE. Partial least square structural equation modelling and multi‐group analyses were performed. Emotion dys‐regulation was found to be significantly associated with EE only when the severity of obesity was taken into account. In addition, although the MO and SO groups reported similar levels of emotional and eating disorders, significant differences were found between the groups in pathways leading to EE. In MO, emotion dys‐regulation was only associated with more EE through more anxiety. In SO, emotion dys‐regulation was both directly and indirectly associated with more EE, but only through more depression in the latter. Emotion dys‐regulation, anxiety and depression do not have the same impact on EE depending on the severity of obesity. Psychotherapeutic interventions should aim at reducing emotion dys‐regulation in obesity from MO onwards, but the focus should be on the management of anxiety‐related affects in MO and depression‐related affects in SO.",
+      "authors": [
+        {
+          "name": "Clémence Willem"
+        },
+        {
+          "name": "Marie‐Charlotte Gandolphe"
+        },
+        {
+          "name": "Karyn Doba"
+        },
+        {
+          "name": "Méline Roussel"
+        },
+        {
+          "name": "Hélène Verkindt"
+        },
+        {
+          "name": "François Pattou"
+        },
+        {
+          "name": "Jean‐Louis Nandrino"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.3390/s24248133",
+      "title": "Dynamic Emotion Recognition and Expression Imitation in Neurotypical Adults and Their Associations with Autistic Traits",
+      "summary": "Autism spectrum disorder (ASD) is a neurodevelopmental disorder characterized by deficits in social interaction and communication. While many studies suggest that individuals with ASD struggle with emotion processing, the association between emotion processing and autistic traits in non-clinical populations is still unclear. We examine whether neurotypical adults’ facial emotion recognition and expression imitation are associated with autistic traits. We recruited 32 neurotypical adults; each received two computerized tasks, the Dynamic Emotion Recognition and Expression Imitation, and two standardized measures: the Chinese version AQ and the Twenty-Item Prosopagnosia Index (PI-20). Results for the dynamic emotion recognition showed that happiness has the highest mean accuracy, followed by surprise, sadness, anger, fear, and disgust. For expression imitation, it was easiest to imitate surprise and happiness, followed by disgust, while the accuracy of imitating sadness, anger, and fear was much lower. Importantly, individual AQ scores negatively correlated with emotion recognition accuracy and positively correlated with PI-20. The AQ imagination, communication sub-scores, and PI-20 positively correlated with the expression imitation of surprise. In summary, we found a significant link between recognizing emotional expressions and the level of autistic traits in non-clinical populations, supporting the concept of broader autism phenotype.",
+      "authors": [
+        {
+          "name": "Hai-Ting Wang"
+        },
+        {
+          "name": "Jia-Ling Lyu"
+        },
+        {
+          "name": "Sarina Hui-Lin Chien"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1177/17456916251319045",
+      "title": "The Theory of Constructed Emotion: More Than a Feeling",
+      "summary": "A recently published article by van Heijst et al. attempted to reconcile two research approaches in the science of emotion—basic emotion theory and the theory of constructed emotion—by suggesting that the former explains\n                    emotions\n                    as bioregulatory states of the body whereas the latter explains\n                    feelings\n                    that arise from those state changes. This bifurcation of emotion into objective physical states and subjective feelings involves three misleading simplifications that fundamentally misrepresent the theory of constructed emotion and prevent progress in the science of emotion. In this article we identify these misleading simplifications and the resulting factual errors, empirical oversights, and evolutionary oversimplifications. We then discuss why such errors will continue to arise until scientists realize that the two theories are intrinsically irreconcilable. They rest on incommensurate assumptions and require different methods of evaluation. Only by directly considering these differences will these research silos in the science of emotion finally dissolve, speeding the accumulation of trustworthy scientific knowledge about emotion that is usable in the real world.",
+      "authors": [
+        {
+          "name": "Lisa Feldman Barrett"
+        },
+        {
+          "name": "Shir Atzil"
+        },
+        {
+          "name": "Eliza Bliss-Moreau"
+        },
+        {
+          "name": "Lorena Chanes"
+        },
+        {
+          "name": "Maria Gendron"
+        },
+        {
+          "name": "Katie Hoemann"
+        },
+        {
+          "name": "Yuta Katsumi"
+        },
+        {
+          "name": "Ian R. Kleckner"
+        },
+        {
+          "name": "Kristen A. Lindquist"
+        },
+        {
+          "name": "Karen S. Quigley"
+        },
+        {
+          "name": "Ajay B. Satpute"
+        },
+        {
+          "name": "Eli Sennesh"
+        },
+        {
+          "name": "Clare Shaffer"
+        },
+        {
+          "name": "Jordan E. Theriault"
+        },
+        {
+          "name": "Michele Tugade"
+        },
+        {
+          "name": "Christiana Westlin"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Crossref"
+    }
+  }
+]
