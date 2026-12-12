@@ -1,0 +1,156 @@
+2026-12-12 10:53:22,957 - INFO - 正在处理 2026-12-12 的论文数据
+2026-12-12 10:53:22,957 - INFO - 读取到 26 篇论文数据
+2026-12-12 10:53:22,957 - INFO - 正在处理第 1/26 篇论文
+2026-12-12 10:53:22,957 - INFO - 正在评审/翻译第 1 篇论文 (尝试 1/3)
+2026-12-12 10:53:22,958 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:53:23,544 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:53:23,799 - INFO - 第 1 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-12 10:53:23,800 - INFO - 第 1 篇论文已过滤，未写入结果集
+2026-12-12 10:53:26,800 - INFO - 正在处理第 2/26 篇论文
+2026-12-12 10:53:26,800 - INFO - 正在评审/翻译第 2 篇论文 (尝试 1/3)
+2026-12-12 10:53:26,800 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:53:27,123 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:53:29,446 - INFO - 第 2 篇论文处理成功
+2026-12-12 10:53:32,447 - INFO - 正在处理第 3/26 篇论文
+2026-12-12 10:53:32,447 - INFO - 正在评审/翻译第 3 篇论文 (尝试 1/3)
+2026-12-12 10:53:32,447 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:53:32,753 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:53:33,039 - INFO - 第 3 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-12 10:53:33,039 - INFO - 第 3 篇论文已过滤，未写入结果集
+2026-12-12 10:53:36,039 - INFO - 正在处理第 4/26 篇论文
+2026-12-12 10:53:36,039 - INFO - 正在评审/翻译第 4 篇论文 (尝试 1/3)
+2026-12-12 10:53:36,040 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:53:36,490 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:53:36,732 - INFO - 第 4 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-12 10:53:36,732 - INFO - 第 4 篇论文已过滤，未写入结果集
+2026-12-12 10:53:39,732 - INFO - 正在处理第 5/26 篇论文
+2026-12-12 10:53:39,732 - INFO - 正在评审/翻译第 5 篇论文 (尝试 1/3)
+2026-12-12 10:53:39,733 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:53:40,036 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:53:40,370 - INFO - 第 5 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-12 10:53:40,371 - INFO - 第 5 篇论文已过滤，未写入结果集
+2026-12-12 10:53:43,371 - INFO - 正在处理第 6/26 篇论文
+2026-12-12 10:53:43,371 - INFO - 正在评审/翻译第 6 篇论文 (尝试 1/3)
+2026-12-12 10:53:43,371 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:53:43,679 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:53:46,874 - INFO - 第 6 篇论文处理成功
+2026-12-12 10:53:49,874 - INFO - 正在处理第 7/26 篇论文
+2026-12-12 10:53:49,875 - INFO - 正在评审/翻译第 7 篇论文 (尝试 1/3)
+2026-12-12 10:53:49,875 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:53:50,213 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:53:50,779 - INFO - 第 7 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-12 10:53:50,779 - INFO - 第 7 篇论文已过滤，未写入结果集
+2026-12-12 10:53:53,779 - INFO - 正在处理第 8/26 篇论文
+2026-12-12 10:53:53,779 - INFO - 正在评审/翻译第 8 篇论文 (尝试 1/3)
+2026-12-12 10:53:53,780 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:53:54,096 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:53:54,582 - INFO - 第 8 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-12 10:53:54,583 - INFO - 第 8 篇论文已过滤，未写入结果集
+2026-12-12 10:53:57,583 - INFO - 正在处理第 9/26 篇论文
+2026-12-12 10:53:57,583 - INFO - 正在评审/翻译第 9 篇论文 (尝试 1/3)
+2026-12-12 10:53:57,583 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:53:57,887 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:53:58,680 - INFO - 第 9 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-12 10:53:58,681 - INFO - 第 9 篇论文已过滤，未写入结果集
+2026-12-12 10:54:01,681 - INFO - 正在处理第 10/26 篇论文
+2026-12-12 10:54:01,681 - INFO - 正在评审/翻译第 10 篇论文 (尝试 1/3)
+2026-12-12 10:54:01,681 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:02,018 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:02,491 - INFO - 第 10 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-12 10:54:02,492 - INFO - 第 10 篇论文已过滤，未写入结果集
+2026-12-12 10:54:05,492 - INFO - 正在处理第 11/26 篇论文
+2026-12-12 10:54:05,492 - INFO - 正在评审/翻译第 11 篇论文 (尝试 1/3)
+2026-12-12 10:54:05,492 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:05,817 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:06,003 - INFO - 第 11 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-12 10:54:06,004 - INFO - 第 11 篇论文已过滤，未写入结果集
+2026-12-12 10:54:09,004 - INFO - 正在处理第 12/26 篇论文
+2026-12-12 10:54:09,004 - INFO - 正在评审/翻译第 12 篇论文 (尝试 1/3)
+2026-12-12 10:54:09,004 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:09,329 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:09,845 - INFO - 第 12 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-12 10:54:09,846 - INFO - 第 12 篇论文已过滤，未写入结果集
+2026-12-12 10:54:12,846 - INFO - 正在处理第 13/26 篇论文
+2026-12-12 10:54:12,846 - INFO - 正在评审/翻译第 13 篇论文 (尝试 1/3)
+2026-12-12 10:54:12,846 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:13,168 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:13,829 - INFO - 第 13 篇论文处理成功
+2026-12-12 10:54:16,829 - INFO - 正在处理第 14/26 篇论文
+2026-12-12 10:54:16,829 - INFO - 正在评审/翻译第 14 篇论文 (尝试 1/3)
+2026-12-12 10:54:16,830 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:17,175 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:18,324 - INFO - 第 14 篇论文处理成功
+2026-12-12 10:54:21,325 - INFO - 正在处理第 15/26 篇论文
+2026-12-12 10:54:21,325 - INFO - 正在评审/翻译第 15 篇论文 (尝试 1/3)
+2026-12-12 10:54:21,325 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:21,650 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:23,732 - INFO - 第 15 篇论文处理成功
+2026-12-12 10:54:26,733 - INFO - 正在处理第 16/26 篇论文
+2026-12-12 10:54:26,733 - INFO - 正在评审/翻译第 16 篇论文 (尝试 1/3)
+2026-12-12 10:54:26,733 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:27,074 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:28,280 - INFO - 第 16 篇论文处理成功
+2026-12-12 10:54:31,280 - INFO - 正在处理第 17/26 篇论文
+2026-12-12 10:54:31,281 - INFO - 正在评审/翻译第 17 篇论文 (尝试 1/3)
+2026-12-12 10:54:31,281 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:31,610 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:32,549 - INFO - 第 17 篇论文处理成功
+2026-12-12 10:54:35,549 - INFO - 正在处理第 18/26 篇论文
+2026-12-12 10:54:35,549 - INFO - 正在评审/翻译第 18 篇论文 (尝试 1/3)
+2026-12-12 10:54:35,549 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:35,857 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:38,714 - INFO - 第 18 篇论文处理成功
+2026-12-12 10:54:41,714 - INFO - 正在处理第 19/26 篇论文
+2026-12-12 10:54:41,714 - INFO - 正在评审/翻译第 19 篇论文 (尝试 1/3)
+2026-12-12 10:54:41,714 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:42,050 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:43,336 - INFO - 第 19 篇论文处理成功
+2026-12-12 10:54:46,336 - INFO - 正在处理第 20/26 篇论文
+2026-12-12 10:54:46,337 - INFO - 正在评审/翻译第 20 篇论文 (尝试 1/3)
+2026-12-12 10:54:46,337 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:46,648 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:47,904 - INFO - 第 20 篇论文处理成功
+2026-12-12 10:54:50,904 - INFO - 正在处理第 21/26 篇论文
+2026-12-12 10:54:50,904 - INFO - 正在评审/翻译第 21 篇论文 (尝试 1/3)
+2026-12-12 10:54:50,904 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:51,233 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:53,649 - INFO - 第 21 篇论文处理成功
+2026-12-12 10:54:56,649 - INFO - 正在处理第 22/26 篇论文
+2026-12-12 10:54:56,649 - INFO - 正在评审/翻译第 22 篇论文 (尝试 1/3)
+2026-12-12 10:54:56,649 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:54:56,972 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:54:58,876 - INFO - 第 22 篇论文处理成功
+2026-12-12 10:55:01,877 - INFO - 正在处理第 23/26 篇论文
+2026-12-12 10:55:01,877 - INFO - 正在评审/翻译第 23 篇论文 (尝试 1/3)
+2026-12-12 10:55:01,877 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:55:02,186 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:55:03,728 - INFO - 第 23 篇论文处理成功
+2026-12-12 10:55:06,728 - INFO - 正在处理第 24/26 篇论文
+2026-12-12 10:55:06,729 - INFO - 正在评审/翻译第 24 篇论文 (尝试 1/3)
+2026-12-12 10:55:06,729 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:55:07,043 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:55:08,919 - INFO - 第 24 篇论文处理成功
+2026-12-12 10:55:11,920 - INFO - 正在处理第 25/26 篇论文
+2026-12-12 10:55:11,920 - INFO - 正在评审/翻译第 25 篇论文 (尝试 1/3)
+2026-12-12 10:55:11,920 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:55:12,257 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:55:12,699 - INFO - 第 25 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-12 10:55:12,700 - INFO - 第 25 篇论文已过滤，未写入结果集
+2026-12-12 10:55:15,700 - INFO - 正在处理第 26/26 篇论文
+2026-12-12 10:55:15,700 - INFO - 正在评审/翻译第 26 篇论文 (尝试 1/3)
+2026-12-12 10:55:15,700 - INFO - 使用模型: DeepSeek Chat
+2026-12-12 10:55:16,005 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 10:55:18,204 - INFO - 第 26 篇论文处理成功
+2026-12-12 10:55:21,205 - INFO - 论文处理统计：总数 26，成功 15，失败 0
+2026-12-12 10:55:22,609 - INFO - 开始分析论文数据，时间范围：2026-12-05 至 2026-12-12
+2026-12-12 10:55:22,630 - INFO - 处理 2026-12-12 的数据：找到 15 篇论文
+2026-12-12 10:55:22,630 - DEBUG - Building prefix dict from the default dictionary ...
+2026-12-12 10:55:23,190 - DEBUG - Dumping model to file cache /tmp/jieba.cache
+2026-12-12 10:55:23,231 - DEBUG - Loading model cost 0.601 seconds.
+2026-12-12 10:55:23,231 - DEBUG - Prefix dict has been built successfully.
+2026-12-12 10:55:23,271 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 10:55:23,275 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 10:55:23,280 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 10:55:23,284 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 10:55:27,693 - INFO - 统计图表生成完成
+2026-12-12 10:55:27,709 - INFO - 日报已生成：newsletters/2026-12-12_daily_paper.md
