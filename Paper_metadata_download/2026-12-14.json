@@ -1,0 +1,276 @@
+[
+  {
+    "paper": {
+      "id": "43180918",
+      "title": "Time as a diagnostic tool: active waiting in clinical practice.",
+      "summary": "BACKGROUND: Contemporary medicine tends to respond to diagnostic uncertainty by immediate investigations. Although this approach may appear prudent, it does not always improve diagnostic accuracy and entails less visible costs.\nCONTENT: Drawing on extensive experience in internal medicine, gastroenterology and oncology, as well as the literature on the 'test of time', the author argues that time is a genuine diagnostic tool. In low-prevalence settings, reassessing patients at defined intervals helps identify the small proportion who do not improve, in whom the probability of disease is higher. This, in turn, makes subsequent investigations more informative. However, waiting is justified only when it is active: it requires explicit criteria for further investigation, clear instructions for patients (safety-netting) and continuity of care. Immediate, non-targeted investigations, by contrast, expose patients to incidental findings, diagnostic cascades and overdiagnosis. Such decisions are often driven more by defensive medicine than by clinical reasoning. In anxious patients, who are commonly encountered in gastroenterology, investigations may provide reassurance, but cannot, in themselves, alleviate anxiety.\nSUMMARY: Time does not replace investigations; rather, it determines when they should be performed and in whom. It should not be used in the presence of red flags or when delaying investigation could cause harm.\nOUTLOOK: The deliberate use of time should be taught as a diagnostic skill, documented in the medical record and investigated through prospective designs.",
+      "authors": [
+        {
+          "name": "Paolo Sossai"
+        }
+      ],
+      "publishedAt": "2026-12-13",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43179504",
+      "title": "Barriers and proposed solutions to effective internal quality control in resource-limited settings: an IFCC VOICE-IQC exploratory international qualitative survey.",
+      "summary": "OBJECTIVES: The IFCC VOICE-IQC (Voices Identifying Challenges and Essentials in Internal Quality Control) initiative was designed to explore the challenges experienced by laboratory professionals in resource-limited countries, in implementing effective IQC and to identify the solutions they perceive as most meaningful. We also propose strategic actions to strengthen IQC practices and address identified barriers, informing future initiatives of the IFCC Task Force on Global Laboratory Quality (TF-GLQ).\nMETHODS: VOICE-IQC was an exploratory international qualitative survey conducted by the IFCC TF-GLQ, with participants recruited through selected IFCC member societies in resource-limited countries. Participants were asked a single open-ended question: \"What are the most significant challenges preventing effective implementation of IQC in your laboratory, and what would truly solve them?\" The survey link was provided to society representatives that were asked to distribute it to experienced laboratory professionals in their country. Responses were independently reviewed by two study authors, who identified and grouped recurring concepts into descriptive themes.\nRESULTS: Thirty one responses were obtained from eight of the 24 invited member societies. Six interconnected themes emerged: access to QC materials and financial resources; knowledge, training and competency; management commitment and quality culture; procurement, supply chain and infrastructure; regulatory and health-system environment; and digitalization, documentation and use of QC data.\nCONCLUSIONS: In participating resource-limited settings, ineffective IQC implementation was perceived as a systems problem rather than solely a technical problem. Sustainable improvement requires attention to resources, procurement, workforce competency, leadership, infrastructure, regulation and quality culture. Technical recommendations alone may therefore be insufficient.",
+      "authors": [
+        {
+          "name": "Vivek Pant"
+        },
+        {
+          "name": "Ivan M Blasutig"
+        },
+        {
+          "name": "Anna Carobene"
+        },
+        {
+          "name": "José Antonio Tesser Poloni"
+        },
+        {
+          "name": "Annette Thomas"
+        },
+        {
+          "name": "Anne Vassault"
+        },
+        {
+          "name": "Ji Lin"
+        },
+        {
+          "name": "Ronald Khunga"
+        },
+        {
+          "name": "Armand Perret Liaudet"
+        },
+        {
+          "name": "Jean-Marc Giannoli"
+        },
+        {
+          "name": "Egon P Amann"
+        },
+        {
+          "name": "International Federation of Clinical Chemistry and Laboratory Medicine Task Force on Global Lab Quality (TF-GLQ)"
+        }
+      ],
+      "publishedAt": "2026-12-13",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42957124",
+      "title": "Improved motor learning in adenosine A1 receptor knockout mice.",
+      "summary": "Adenosine is a widespread neuromodulator, acting at A1 and A2A receptors in the brain. Adenosine plays role in a multitude of functions including sleep, homeostasis, neuroprotection and synaptic plasticity. Deletion of A1Rs in knock-out mice (A1R KO) revealed non-uniform effects on learning: learning sequential visual discrimination tasks was impaired, while spatial learning (Morris maze) and working memory tasks were not. Motor learning was also preserved in A1R KO mice. However, a systematic comparison of motor learning in KO and wild type (WT) mice has not been performed. Here we fill this knowledge gap by comparing motor learning in WT and A1R KO mice using an accelerating rotarod task. Both genotypes acquired motor skill and retained it after 1 week without further training. Genotype and Age had significant effects on improvement of motor skills relative to initial performance. A1R KO mice showed higher rate of learning than WT across training days, and reached better performance by the end of training (Day 5). However, retention after 1 week was better in WT mice, which improved relative to last day of training, while KO animals performed at the same level. We saw no differences between females and males, but older animals showed greater gains during learning and better retention. Finally, individual variability of motor learning was not related to measures of baseline motor activity, or anxiety. These results add new pieces to a multifaceted and intriguing picture of shifts in the brain functions resulting from A1R loss and warrant further exploration.",
+      "authors": [
+        {
+          "name": "Maxx Freed"
+        },
+        {
+          "name": "Noah Raffone"
+        },
+        {
+          "name": "Devin Wilke"
+        },
+        {
+          "name": "R Holly Fitch"
+        },
+        {
+          "name": "Maxim Volgushev"
+        }
+      ],
+      "publishedAt": "2026-11-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42887721",
+      "title": "Propofol suppresses intrinsic excitability and alters excitatory synaptic plasticity in ventral tegmental area dopamine neurons.",
+      "summary": "Propofol (2,6-diisopropylphenol) is a short-acting intravenous anesthetic used to induce and maintain general anesthesia. Beyond its anesthetic actions, propofol can produce rewarding subjective effects and has abuse potential. Because ventral tegmental area (VTA) dopamine neurons contribute to reward processing and arousal, we examined the effects of propofol on their intrinsic and excitatory synaptic properties using whole-cell patch-clamp recordings in acute rat midbrain slices. At 100 μM, propofol reduced evoked action-potential firing and increased rheobase in putative VTA dopamine neurons. It also reduced the AMPA/NMDA ratio of glutamatergic synaptic currents. A spike-timing-dependent plasticity (STDP) protocol induced sustained long-term potentiation (LTP) under control conditions, whereas the same protocol in the presence of 100 μM propofol produced persistent LTD-like synaptic depression. These findings show that, under acute slice conditions, propofol alters intrinsic excitability, excitatory synaptic balance, and activity-dependent synaptic plasticity in putative VTA dopamine neurons. Whether these cellular effects contribute to propofol-related arousal or reward behaviors remains to be tested.",
+      "authors": [
+        {
+          "name": "Min Hee Lee"
+        },
+        {
+          "name": "Dong Kwan Kim"
+        }
+      ],
+      "publishedAt": "2026-11-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42869171",
+      "title": "Creative thinking in humans and artificial intelligence: A comparative review of neural, molecular, and social mechanisms.",
+      "summary": "Creative thinking drives the generation of novel and useful ideas, contributing to scientific progress and the resolution of social challenges. Evidence from the earliest stone tools, dating to approximately 3.3 million years ago, suggests that creativity among hominin ancestors played a key role in the emergence of human culture and civilization. Although creativity arises from brain activity, the underlying molecular mechanisms and neural substrates remain incompletely understood. Neurotransmitters involved in motivation, reward, and mood play crucial roles in promoting creative processes. Recent advances in high-resolution brain imaging have begun to identify both specific brain regions and large-scale neural networks associated with creative thinking. Meanwhile, rapid developments in artificial intelligence (AI) raise questions about whether machines can exhibit forms of creativity once considered uniquely human. The integration of large language models, multimodal learning, and next-generation computing technologies, including quantum computing, may substantially expand the capabilities of AI systems. Simultaneously, these technological advances are generating new insights and discussions about the characteristics and limitations of human intellectual activity, thereby underscoring the importance of creativity. This review synthesizes current knowledge on the molecular, neural, and social dimensions of creative thinking, compares the underlying characteristics of human and artificial creativity, and discusses how interactions between biological intelligence and AI may shape the future of creativity in the era of human-AI coexistence.",
+      "authors": [
+        {
+          "name": "Hiroaki Matsushita"
+        },
+        {
+          "name": "Tei-Ichi Nishiki"
+        }
+      ],
+      "publishedAt": "2026-11-28",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1177/1754073914544408",
+      "title": "Gender and Emotion Expression: A Developmental Contextual Perspective",
+      "summary": "Small but significant gender differences in emotion expressions have been reported for adults, with women showing greater emotional expressivity, especially for positive emotions and internalizing negative emotions such as sadness. But when, developmentally, do these gender differences emerge? And what developmental and contextual factors influence their emergence? This article describes a developmental bio-psycho-social model of gender differences in emotion expression in childhood. Prior empirical research supporting the model, at least with mostly White middle-class U.S. samples of youth, is presented. Limitations to the extant literature and future directions for research on gender and child emotion are suggested.",
+      "authors": [
+        {
+          "name": "Tara M. Chaplin"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1155/2024/1790168",
+      "title": "Music’s Dual Role in Emotion Regulation: Network Analysis of Music Use, Emotion Regulation Self‐Efficacy, Alexithymia, Anxiety, and Depression",
+      "summary": "Music serves as a prevalent emotional regulation tool among young people. However, the correlational and causal relationships between music use, emotion regulation ability, and emotional symptoms remain unclear. This study aimed to investigate the associations and causal relationships between healthy and unhealthy music use, emotion regulation ability, and emotional symptoms, including alexithymia, depression, and anxiety. This study included 16,588 college students nationwide in China. All participants were assessed online with the Healthy‐Unhealthy Music Scale (HUMS), the Regulatory Emotional Self‐Efficacy Scale (RESE), the Toronto Alexithymia Scale (TAS‐20), and the 10‐item Kessler Psychological Stress Scale (K10) using a cluster convenience sampling method. We applied a regularized partial correlation network (RPCN) and Bayesian network to analyze the network characteristics of the outcomes. In the RPCN analysis, healthy music use showed the second strongest expected influence (one‐step) and correlated positively with emotion regulation self‐efficacy while inversely correlating with externally oriented thinking of alexithymia and depression. The Bayesian network indicated that healthy music use was located downstream of the network, positively predicted by managing anger‐irritation and expressing positive affect in emotion regulation self‐efficacy. In contrast, unhealthy music use in the RPCN displayed the strongest bridge strength and bridge expected influence (one‐step). It negatively correlated with expressing positive affect in emotion regulation self‐efficacy and positively correlated with alexithymia, anxiety, and depression. The Bayesian network highlighted that unhealthy music use was positively affected by anxiety, depression, and difficulty identifying feelings. In addition, managing despondency‐distress influences difficulty identifying feelings through depression, subsequently affecting unhealthy music use and, finally, influencing externally oriented thinking. This study provides a novel framework for understanding the role of emotion regulation self‐efficacy and alexithymia in the relationship between music use and emotional symptoms. Emotion regulation and mental health may benefit from music‐based interventions and therapies informed by the findings of this study.",
+      "authors": [
+        {
+          "name": "Min Tan"
+        },
+        {
+          "name": "Xinyu Zhou"
+        },
+        {
+          "name": "Lin Shen"
+        },
+        {
+          "name": "Yonghui Li"
+        },
+        {
+          "name": "Xijing Chen"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.3389/fpsyg.2025.1704862",
+      "title": "A network analysis of the relationship between perceived social support, emotion regulation, and job burnout among elementary and middle school teachers",
+      "summary": "Background\n                    Job burnout is a common mental health problem among primary and secondary school teacher populations, and navigating perceived social support and emotion regulation are recognized as important protective factors. The aim of this study was to explore the relationship between perceived social support, emotion regulation, and job burnout among elementary and secondary school teachers and to provide an in-depth analysis using network analysis and mediation modeling.\n                  \n                  \n                    Methods\n                    A questionnaire was administered to 351 elementary and middle school teachers using the perceived social support Scale, Emotion Regulation Scale and Job Burnout Scale. Network analysis was used to depict the network of associations between the variables, and mediation analysis was used to test the mediating role of emotion regulation between perceived social support and Job Burnout.\n                  \n                  \n                    Results\n                    The results of the network analysis revealed that the connections within variables were stronger than those across variables. The core associations between different dimensions included: “family support” and “emotional exhaustion,” “family support” and “depersonalization,” as well as “cognitive reappraisal” and “reduced personal accomplishment.” Family support exhibited the highest Bridging Expected Influence (BEI), is the core hub of the network. The mediation model confirmed the mediating role of emotion regulation, indicating that perceived social support indirectly affects job burnout through emotion regulation. In addition, there were no significant differences in network characteristics between genders or across school stages (elementary vs. middle school).\n                  \n                  \n                    Conclusion\n                    Elementary and middle school teachers’ perceptions of perceived social support, emotion regulation, and job burnout constitute a dynamic network of associations, with family support and cognitive reappraisal as the core nodes, and emotion regulation mediating the role of perceived social support in alleviating job burnout. The study provides a theoretical basis and intervention target for improving teachers’ mental health by strengthening family support and cognitive reappraisal.",
+      "authors": [
+        {
+          "name": "Yueyao Li"
+        },
+        {
+          "name": "Yuyang Nie"
+        },
+        {
+          "name": "Zhaoming Ma"
+        },
+        {
+          "name": "Cong Liu"
+        },
+        {
+          "name": "Yuxian Cao"
+        },
+        {
+          "name": "Guofeng Qu"
+        },
+        {
+          "name": "Lijia Hou"
+        },
+        {
+          "name": "Kangli Du"
+        },
+        {
+          "name": "MingMing Guo"
+        },
+        {
+          "name": "Tianci Wang"
+        },
+        {
+          "name": "Xilai Zhu"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1017/s1366728926101783",
+      "title": "Extending the in-group advantage: Vocal emotion recognition in first and second languages by Dutch-English bilinguals",
+      "summary": "Abstract\n                  Previous research finds that vocal emotions are recognized above chance, with higher accuracy typically observed for one’s own cultural group – an “in-group” advantage. However, this may not apply uniformly, especially for bilinguals who are highly proficient in a second language (L2) but not members of the L2 cultural in-group. This study investigates Dutch-English bilinguals’ recognition of anger, fear, happiness, sadness and neutral emotion in Dutch (first language; L1), English (second language; L2) and two unfamiliar languages, Arabic and Hindi, using pseudo-utterances. Listeners were highly accurate in recognizing emotions in both Dutch and English. Recognition in Arabic matched their known languages, while Hindi was lower. Additionally, accuracy in English emotion recognition was positively correlated with English proficiency. These results suggest that the in-group advantage can extend to a highly proficient L2, indicating that cultural membership is not strictly necessary for highly accurate vocal emotion recognition.",
+      "authors": [
+        {
+          "name": "Adriana R. Miller"
+        },
+        {
+          "name": "Cristal Giorio"
+        },
+        {
+          "name": "Gabrielle Stokes"
+        },
+        {
+          "name": "Susanne Brouwer"
+        },
+        {
+          "name": "Janet G. van Hell"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1007/s11218-024-09951-x",
+      "title": "Teachers’ daily positive and negative affect and their relationship with teachers’ emotion regulation strategies and daily work engagement – results of a diary study among team teachers",
+      "summary": "Abstract\n                  Team teaching as a close form of teacher collaboration entails frequent interactions between the team-teaching partners in the classroom. During these interactions, the team teachers experience a variety of positive and negative emotions, triggered by their team partner. The teachers may express or suppress these emotions, depending on their habitual use of these emotion regulation strategies. In turn, the teachers’ daily emotions may be related to an important facet of teacher well-being, namely their daily work engagement. This study aims to investigate the related factors (habitual emotion regulation, daily work engagement) of team teachers’ daily positive and negative emotions triggered by the team partner in the classroom. Forty-seven Austrian team teachers working in secondary education completed a daily diary study, consisting of 15 diary entries, measuring their habitual emotion expression and suppression strategies, their daily positive and negative affect and daily work engagement. Multilevel regression analyses were conducted. Results show that positive and negative affect and work engagement vary substantially within and between team teachers. Random-intercept fixed-slope multilevel models indicate that the habitual use of authentic display of positive emotions is associated with daily positive affect, and teachers’ daily positive and negative affect significantly relate to their daily work engagement both on the within- and between-person level. This study underscores the important role that team teachers’ emotional experiences play regarding their work engagement. We draw theoretical and practical implications for the role of emotions during team-teaching practices.",
+      "authors": [
+        {
+          "name": "Franziska Muehlbacher"
+        },
+        {
+          "name": "Mathias Mejeh"
+        },
+        {
+          "name": "Melanie M. Keller"
+        },
+        {
+          "name": "Gerda Hagenauer"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.3390/ijerph18042034",
+      "title": "Aggressiveness in Adopted and Non-Adopted Teens: The Role of Parenting, Attachment Security, and Gender",
+      "summary": "The aim of this study was to examine the relationship among aggressiveness, parenting practices, and attachment security in adolescents, assessing maternal and paternal effects separately. Two different subsamples of adolescents between 12 and 16 years old participated in the study (n = 157): 67 adopted adolescents (61.2% girls) and 90 non-adopted adolescents (56.7% girls). Partial and full mediation models were analyzed in multi-group structural equation models (using maximum likelihood estimates), allocating non-adoptive and adoptive adolescents into two different groups. Results showed that whereas acceptance/involvement of each parent predicted attachment security towards the corresponding parental figure, only the father’s coercion/imposition predicted aggressiveness, and only attachment security to the mother was a (negative) predictor of adolescent’s aggressiveness. The partial mediation model provided the most parsimonious explanation for the data, showing no differences between adopted and non-adopted subsamples and supporting a good model fit for both boys and girls in a multi-group invariance analysis. The implications of these results are discussed in light of the protective effects of care relationships in early adolescence (vs. late adolescence) as well as the differential role of parent figures.",
+      "authors": [
+        {
+          "name": "Miriam Gallarin"
+        },
+        {
+          "name": "Barbara Torres-Gomez"
+        },
+        {
+          "name": "Itziar Alonso-Arbiol"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "Crossref"
+    }
+  }
+]
