@@ -1,0 +1,115 @@
+[
+  {
+    "paper": {
+      "id": "43200740",
+      "title": "[Task-evoked cerebral hemodynamic responses in female patients with systemic lupus erythematosus under different cognitive states].",
+      "summary": "OBJECTIVE: Early identification of mild cognitive impairment (MCI) is a critical step in preventing the progression to dementia in patients with systemic lupus erythematosus (SLE). This study utilized functional near-infrared spectroscopy (fNIRS) to compare behavioral performance, brain activation patterns, and functional connectivity characteristics during a verbal fluency task (VFT) between female SLE patients with MCI (SLE-MCI), SLE patients with normal cognition (SLE-NC), and healthy controls (HCs), and to examine the correlations of these measures with cognitive function and psychological status.\nMETHODS: A total of 87 women were included, comprising 28 patients with SLE-MCI, 30 patients with SLE-NC, and 29 HCs. All participants completed a VFT during 50-channel fNIRS monitoring. Oxygenated hemoglobin (HbO) responses were quantified using a general linear model (β values) and time-domain measures, including mean amplitude, integral, slope, and centroid. Functional connectivity was estimated using Pearson correlation coefficients.\nRESULTS: Both SLE groups had significantly higher Hamilton anxiety rating scale (HAMA) and Hamilton depression rating scale (HAMD) scores than the HCs group (both P < 0.001). The SLE-MCI group produced fewer correct words during the VFT than both the HCs and SLE-NC groups (both P < 0.05). After false discovery rate (FDR) correction for the multichannel analyses, significant between-group differences remained only in channel 28, located over the left dorsolateral prefrontal cortex (DLPFC), for mean HbO amplitude (F=8.51, FDR-corrected P=0.032, Cohen's f=0.450) and integral (F=7.89, FDR-corrected P=0.032, Cohen's f= 0.433). Bonferroni-adjusted post hoc comparisons showed that the SLE-NC group had higher mean HbO amplitude and integral values in channel 28 than both the HCs and SLE-MCI groups (all P < 0.05), whereas no significant differences were observed between the SLE-MCI and HCs groups. Among the patients with SLE, abstraction scores were positively correlated with both the task-evoked mean HbO concentration and the integral in channel 28 (left DLPFC) (both rs=0.288, P=0.041, effect size |ρ|=0.288).\nCONCLUSION: Female patients with SLE may exhibit different task-related prefrontal functional recruitment patterns across cognitive states. fNIRS provides objective task-based neuroimaging information for characterizing cognitive-related brain functional alterations in SLE, although its potential clinical value requires further validation.",
+      "authors": [
+        {
+          "name": "M Mo"
+        },
+        {
+          "name": "P Ding"
+        },
+        {
+          "name": "Y Yang"
+        },
+        {
+          "name": "R Bai"
+        },
+        {
+          "name": "S Li"
+        },
+        {
+          "name": "M Zheng"
+        },
+        {
+          "name": "G Zhang"
+        },
+        {
+          "name": "X Xu"
+        },
+        {
+          "name": "D Feng"
+        },
+        {
+          "name": "S Liu"
+        },
+        {
+          "name": "J Xu"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43200729",
+      "title": "[Sarcopenia is independently associated with impaired health-related quality of life in patients with rheumatoid arthritis].",
+      "summary": "OBJECTIVE: To investigate the association between sarcopenia status and health-related quality of life (HRQoL) in patients with rheumatoid arthritis (RA).\nMETHODS: Patients with RA who attended the Department of Rheumatology and Immunology at Sun Yat-sen Memorial Hospital from September 2019 to July 2024 were enrolled. Clinical data were collected, and body composition, handgrip strength, and gait speed were measured. Sarcopenia and possible sarcopenia were defined according to the Asian Working Group for Sarcopenia (AWGS) 2019 criteria. HRQoL was assessed using the EuroQol five-dimension five-level scale (EQ-5D-5L) questionnaire. Logistic regression analysis was performed to examine the association between sarcopenia status and HRQoL.\nRESULTS: A total of 1 083 patients with RA were included, of whom 82.9% were female, with a mean age of (52.6±12.4) years. Among them, 455 (42.0%) had sarcopenia and 423 (39.1%) had possible sarcopenia. The median EuroQol visual analogue scale (EQ-VAS) score was 70 (60, 80), and the mean EQ-5D-5L utility score was 0.803±0.223. Among the five dimensions of the five dimensions of EQ-5D-5L, pain/discomfort was the most frequently reported problem (75.5%), followed by anxiety/depression (43.0%), usual activities (39.3%), mobility (37.5%), and self-care (23.7%). Compared with non-sarcopenia patients, RA patients with sarcopenia or possible sarcopenia had lower EQ-VAS score and EQ-5D-5L utility score, together with higher rates of impairment across all EQ-5D-5L dimensions (all P < 0.05), whereas no significant differences were observed between the sarcopenia and possible sarcopenia groups. Multivariable linear regression analysis showed that sarcopenia was independently associated with lower EQ-5D-5L utility scores (β=-0.029, 95%CI: -0.050 to -0.008) and lower EQ-VAS scores (β=-5.06, 95%CI: -7.53 to -2.59), while possible sarcopenia was independently associated only with lower EQ-VAS scores (β=-4.00, 95%CI: -6.27 to -1.74).\nCONCLUSION: Both sarcopenia and possible sarcopenia are prevalent in RA patients which are independently associated with reduced HRQoL.",
+      "authors": [
+        {
+          "name": "L Jia"
+        },
+        {
+          "name": "Y Yang"
+        },
+        {
+          "name": "S Liu"
+        },
+        {
+          "name": "Y Zou"
+        },
+        {
+          "name": "K Yang"
+        },
+        {
+          "name": "Z Ouyang"
+        },
+        {
+          "name": "T Wu"
+        },
+        {
+          "name": "Y Lu"
+        },
+        {
+          "name": "J Ma"
+        },
+        {
+          "name": "L Dai"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43200724",
+      "title": "[Reappraisal of atypical spondyloarthritis].",
+      "summary": "A substantial proportion of patients presenting with low back or lumbosacral pain, particularly those who are positive for human leukocyte antigen B27 (HLA-B27), are clinically suspected of having spondyloarthritis (SpA). However, not all HLA-B27-positive individuals with back pain have SpA. In clinical practice, some patients with non-SpA conditions may be inappropriately diagnosed and treated as having \"atypical SpA\", resulting in diagnostic delay, unnecessary treatment, potentially avoi-dable anxiety, and inadequate management of the true underlying disorder. Accurate diagnosis of axial spondyloarthritis (axSpA) requires a comprehensive understanding of its clinical manifestations and imaging features. Particular attention should be paid to the definition of \"imaging sacroiliitis\" in the classification criteria proposed by the Assessment of SpondyloArthritis International Society (ASAS). This term should not be equated directly with \"sacroiliitis\" stated in a routine radiology report. Imaging sacroiliitis in the classification framework is a specific concept requiring assessment of the nature, distribution, and typicality of lesions, their consistency with the clinical presentation, and the exclusion of alternative explanations. Importantly, classification criteria are intended primarily for research and should not be applied mechanically as diagnostic criteria in individual patients. Magnetic resonance imaging of the sacroiliac joints plays an important role in the early assessment of axSpA, especially when conventional radiographs are normal or inconclusive. Nevertheless, bone marrow edema on sacroiliac joint MRI is not specific for inflammatory sacroiliitis. It may be observed in healthy individuals or in non-pathological conditions, including mechanical stress, intensive physical activity, pregnancy and the postpartum period, as well as age-related changes and anatomical variations. Recognition of the location, extent, symmetry, depth, and intensity of bone marrow edema, together with the presence of structural lesions such as erosions, fat metaplasia, sclerosis, or ankylosis, is essential for differentiating inflammatory lesions from non-specific changes. Furthermore, clinicians should be familiar with disorders that may mimic axSpA. A careful diagnostic evaluation should include the characteristics and onset age of back pain, response to nonsteroidal anti-inflammatory drugs, extra-musculoskeletal manifestations, family history, physical examination findings, inflammatory markers, and appropriate imaging studies. Ultimately, a reliable diagnosis of axSpA depends on the integration of clinical, laboratory, and imaging evidence, rather than reliance on HLA-B27 positivity or isolated MRI abnormalities alone.",
+      "authors": [
+        {
+          "name": "X Liu"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43045066",
+      "title": "Educational resources for traumatic brain injury misconceptions: what works best?",
+      "summary": "BACKGROUND: Traumatic brain injury (TBI) misconceptions are widely held and negatively impact people with TBI. A proposed remedy is education; however, the best method is debated.\nMETHODS: A total of 119 adults were randomly allocated to one of three education groups: TBI facts (n = 30), TBI story (n = 45) or non-TBI information (n = 44). Participants completed a version of the Common Misconceptions About Traumatic Brain Injury Scale (CM-TBI) on two occasions, before and after education. A total score and subscale scores were analysed.\nRESULTS: Preliminary tests found no group differences due to sample demographics, such as age. A 2 × 3 mixed-design ANOVA found no significant group × occasion interaction on TBI misconceptions (total score). There were no significant main effects for occasion (P > 0.05) or group (P > 0.05). Analysis with subscale scores followed the same pattern.\nCONCLUSION: Contrary to predictions, this study did not find that TBI information reduced TBI misconceptions. Further studies are needed to understand whether TBI information can improve misconceptions in other samples (e.g. less-educated), or with a higher information 'dose' (longer or face-to-face exposure methods). The possibility that previously reported gains might not be clinically meaningful is explored, and new research and educational directions are proposed.",
+      "authors": [
+        {
+          "name": "Karen A Sullivan"
+        }
+      ],
+      "publishedAt": "2026-11-17",
+      "source": "PubMed"
+    }
+  }
+]
