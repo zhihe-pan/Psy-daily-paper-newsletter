@@ -1,0 +1,900 @@
+[
+  {
+    "paper": {
+      "id": "43143319",
+      "title": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+      "summary": "Recently, psychedelic compounds such as psilocybin have shown promise as novel therapeutic options for the treatment of neuropsychiatric conditions including depression. Despite the early success of psychedelic compounds in clinical trials, the mechanisms of action underlying their therapeutic effects are not entirely known. Thus, preclinical studies of psychedelic compounds continue to offer needed mechanistic insight. One of the most commonly used and purportedly robust models of depressive-like behavior for the study of antidepressant compounds is the chronic unpredictable mild stress (UCMS) model. Here, we sought to test the ability of psilocybin to reverse UCMS-induced behavioral deficits. We utilized a four-week UCMS paradigm in which male and female C57BL/6 J mice experienced daily, pseudorandomized stressors throughout the adolescent period before receiving a single intraperitoneal dose of psilocybin (1.0 mg/kg) or saline. Behavioral assays were conducted beginning 24 h after drug administration and included the sucrose preference test, the three-chamber test of social preference, and the tail suspension test. Although we saw decreased weight and sucrose preference in the male mice exposed to UCMS compared to Control conditions, there were no significant differences between UCMS and Control females. Additionally, behavioral deficits did not persist following drug administration regardless of treatment (psilocybin or saline), and there were no significant effects of psilocybin treatment on any behavioral test measured. Our results suggest that the behavioral effects of psilocybin may not be readily visualized in the absence of a robust, persistent baseline perturbation. Furthermore, these results underscore the importance of considering baseline state when designing experiments to test the antidepressant mechanisms of psilocybin and other psychedelic compounds.",
+      "authors": [
+        {
+          "name": "L Taylor Flynn"
+        },
+        {
+          "name": "Suhas Ghatti"
+        },
+        {
+          "name": "Wen-Jun Gao"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43132169",
+      "title": "Esketamine ameliorates depression-associated cognitive impairment accompanied by restoration of prefrontal GABAergic-related molecular expression and neuroplasticity.",
+      "summary": "OBJECTIVE: Cognitive impairment is a major clinical feature of depression, and abnormalities in γ-aminobutyric acid (GABA)ergic neurotransmission may contribute to its pathogenesis. We investigated the effects of esketamine on depression-associated cognitive impairment, prefrontal cortical neuroplasticity, and GABAergic-related molecular expression.\nMETHODS: Rats underwent 28 days of chronic unpredictable mild stress (CUMS) combined with social isolation to establish a model of depression-associated cognitive impairment, followed by pharmacological intervention. Behavioral tests assessed depressive-like behaviors and cognition. Histopathological, ultrastructural, and molecular analyses evaluated prefrontal neuronal injury, ultrastructure, neuroplasticity, and GABAergic-related molecular expression. Molecular docking predicted potential interactions between esketamine and GABAergic-related targets. Lipopolysaccharide (LPS)-stimulated BV2 microglia were used to assess microglial activation and GABAergic-related molecular expression.\nRESULTS: CUMS combined with social isolation induced depressive-like behaviors, impaired spatial learning and memory and social cognition, prefrontal neuronal and synaptic damage, reduced dendritic complexity and spine density, and decreased GABAergic-related molecular expression. Esketamine ameliorated these behavioral abnormalities and neural injuries to varying degrees and increased related protein expression. Molecular docking suggested potential interactions with multiple GABAergic-related targets. In vitro, esketamine attenuated LPS-induced BV2 microglial activation and morphological abnormalities and partially restored GABAergic-related molecular expression.\nCONCLUSIONS: Esketamine ameliorated depressive-like behaviors, cognitive and social dysfunction, and neuronal injury and improved neuroplasticity in depression-model rats, accompanied by restoration of GABAergic-related molecular expression. These findings suggest that changes in GABAergic-related molecular expression and neuroplasticity may be associated with the beneficial effects of esketamine on depression-associated cognitive impairment, although the underlying functional and causal mechanisms remain to be established.",
+      "authors": [
+        {
+          "name": "Longfei Liu"
+        },
+        {
+          "name": "Yongxue Hu"
+        },
+        {
+          "name": "Peifan Li"
+        },
+        {
+          "name": "Qing Shan"
+        },
+        {
+          "name": "Yudan Xu"
+        },
+        {
+          "name": "Caixia Zhou"
+        },
+        {
+          "name": "Lan Cheng"
+        },
+        {
+          "name": "Yiming Wang"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43126400",
+      "title": "Progressive network instability in internet gaming disorder with comorbid anxiety: Functional heterogeneity linked to serotonin and mitochondrial pathways.",
+      "summary": "BACKGROUND: Internet gaming disorder (IGD) often co-occurs with anxiety, but the neural basis of this comorbidity remains unclear. Inter-subject variability in functional connectivity (IVFC), reflecting functional heterogeneity, may offer novel insights.\nMETHODS: Resting-state fMRI data were acquired from 107 IGD, 93 IGD with comorbid anxiety (IGD + Anx), and 79 recreational game users (RGUs). ROI-level IVFC was calculated using the Brainnetome atlas. One-way ANCOVA with sex as a covariate, cognitive decoding, machine learning, neurotransmitter mapping, and transcriptomic analyses (Allen Human Brain Atlas) were performed.\nRESULTS: Three IVFC alteration patterns emerged: anxiety-specific (attention, salience, visual, subcortical networks), IGD-related (frontoparietal, limbic, salience, default mode, attention networks), and a stepwise pattern (from RGUs to IGD to IGD + Anx) in temporal, fusiform, thalamic, and frontal regions. Anxiety-specific IVFC features distinguished IGD from IGD + Anx (Random Forest test AUC = 0.710). IVFC alterations showed exploratory spatial associations with 5-HT1b, CB1, and kappa-opioid receptor maps. Exploratory transcriptomic analyses revealed enrichment of mitochondrial respiration, oxidative phosphorylation, and ATP synthesis pathways. Behavioral associations with addiction severity, craving, and anxiety were also found.\nCONCLUSIONS: IGD + Anx exhibits distinct and stepwise inter-subject functional heterogeneity across attention, temporal-limbic, and frontal networks, showing exploratory spatial associations with serotonin-related neurotransmitter systems and bioenergetic transcriptomic pathways. Aberrant functional heterogeneity may serve as a neurobiological marker for anxiety comorbidity in IGD.",
+      "authors": [
+        {
+          "name": "Menghui Li"
+        },
+        {
+          "name": "Xuefeng Xu"
+        },
+        {
+          "name": "Shaoyu Cui"
+        },
+        {
+          "name": "Ziping Hao"
+        },
+        {
+          "name": "Guang-Heng Dong"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43126399",
+      "title": "Disrupted temporal organization of brain states during naturalistic social cognition in schizophrenia.",
+      "summary": "Social-cognitive impairment in schizophrenia is often conceptualized as dysfunction within discrete social brain regions, yet real-world social understanding unfolds continuously and depends on the flexible temporal organization of large-scale neural states. Here, we used naturalistic fMRI and co-activation pattern analysis (CAP) to test whether schizophrenia disrupts the dynamic coordination of whole-brain activity during an ongoing social narrative. Forty-seven healthy controls and 37 patients with schizophrenia watched a socially rich animated movie containing mentalizing, pain-related, and low-social control events. Five recurrent brain states were identified, spanning early sensory-attentional encoding, internally directed integration, salience-related filtering, social-contextual integration, and attentional monitoring. Patients and controls showed highly similar spatial configurations of these states, indicating that schizophrenia did not abolish the basic repertoire of large-scale brain-state architecture. However, patients exhibited altered temporal organization: greater fraction of time and persistence of the internally directed state, reduced fraction of time and persistence of the attentional monitoring state, and increased fraction of time and transitions toward the early sensory-attentional encoding state. Event-driven within-condition analyses revealed group differences in state occupancy during Theory of Mind and pain-related events, whereas no group differences survived correction during control events. These findings suggest that social-cognitive impairment in schizophrenia may reflect not only regional dysfunction, but also an altered temporal organization of CAP states as social meaning unfolds over time. Naturalistic CAP analysis therefore provides an ecologically grounded dynamic-systems framework for understanding altered social cognition in schizophrenia.",
+      "authors": [
+        {
+          "name": "Na Bi"
+        },
+        {
+          "name": "Jiaxi Liao"
+        },
+        {
+          "name": "Yanlong Hou"
+        },
+        {
+          "name": "Jiayu Feng"
+        },
+        {
+          "name": "Anfu Deng"
+        },
+        {
+          "name": "Bihua Xu"
+        },
+        {
+          "name": "Shaolei Guo"
+        },
+        {
+          "name": "Feng Zhou"
+        },
+        {
+          "name": "Yulin Wang"
+        },
+        {
+          "name": "Debo Dong"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43119171",
+      "title": "Resolving neuroanatomical heterogeneity in adolescent internet gaming disorder using individualized structural covariance network analysis.",
+      "summary": "BACKGROUND: Internet gaming disorder (IGD) is a highly heterogeneous disorder with significant individual variabilities in clinical features. Disrupted structural covariance indicates a system-level brain maturational disruption in IGD. However, most studies examine covariance at the group level, which ignore individual-level heterogeneity.\nMETHODS: This study obtained T1-weighted anatomical images from 164 adolescents, including 100 IGD patients and 64 healthy controls. We constructed an individual differential structural covariance network for each patient based on regional gray matter volume. Then, we identified IGD subtypes based on the individual differential edges shared by 100 IGD patients. Finally, the support vector regression (SVR) model and functional annotation analysis were used to examine the clinical and functional implications of subtype-specific differential edges.\nRESULTS: IGD patients exhibited significant heterogeneity in the distribution of the differentiated structural covariance edges. Despite this variability, the shared alterations within the subcortical-cerebellum network were observed across the majority of patients. More importantly, this study revealed two robust neuroanatomical subtypes. Specifically, subtype 1 was featured with increased visual network-related edges, whereas subtype 2 was characterized by increased edges within the subcortical-cerebellum networks. The differential edges could predict IAT scores in subtype 1 and showed exploratory associations with anxiety_disorders, affective, and emotion_regulation terms in subtype 2.\nCONCLUSIONS: In conclusion, we mapped individualized structural covariance abnormalities and identified two robust IGD subtypes, providing a new perspective on the heterogeneity of IGD.",
+      "authors": [
+        {
+          "name": "Longyao Ma"
+        },
+        {
+          "name": "Xinqi Li"
+        },
+        {
+          "name": "Huiyu Huang"
+        },
+        {
+          "name": "Mengzhe Zhang"
+        },
+        {
+          "name": "Guohao Lu"
+        },
+        {
+          "name": "Yang Liu"
+        },
+        {
+          "name": "Yichen Guo"
+        },
+        {
+          "name": "Sha Zhou"
+        },
+        {
+          "name": "Lin Lu"
+        },
+        {
+          "name": "Yan Lang"
+        },
+        {
+          "name": "Yarui Wei"
+        },
+        {
+          "name": "Shaoqiang Han"
+        },
+        {
+          "name": "Weijian Wang"
+        },
+        {
+          "name": "Yong Zhang"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43119170",
+      "title": "Peripheral inflammation-modulated visual dysconnectivity revealing suicide risk in mood disorder along AI-driven dimensions.",
+      "summary": "BACKGROUND: The role of brain-immune interactions in modulating functional dysconnectivity underlying the distinction between suicidal ideation and attempt remains unclear, limiting targeted prevention.\nMETHODS: We included 1974 patients with current depressive episodes in two independent cohorts, comprising patients with suicide attempt during the current episode (SA), active suicidal ideation during the current episode but no lifetime history of suicide attempts (SI), and non-suicidal patients with neither current suicidal ideation nor a lifetime history of suicide attempts (NSI) (discovery cohort: 330 NSIs\\672 SIs\\495 SAs; replication cohort: 150 NSIs\\186 SIs\\141 SAs). Resting-state fMRI, neurocognitive assessments, and peripheral inflammatory/oxidative stress markers were integrated. In the discovery cohort, an NSI-referenced semi-supervised representation-learning generative adversarial network was applied to derive latent dimensions of functional dysconnectivity quantified by individual R-indices underlying suicidality, followed by neurocognitive characterizations. Along each dysconnectivity dimension, peripheral inflammatory markers associated with SA-SI differential responses were biologically decoded using public cortical microarchitectural maps and neurotransmitter systems. Reproducible pattern of inflammationally modulating region-specific SA-SI dysconnectivity was validated in replication study.\nRESULTS: Two reproducible dysconnectivity dimensions emerged. One centered on somatomotor network-B (SomMotB) linked to bottom-up sensory-driven impulses and impaired working memory. The other, centered on control network-C (ContC), was associated with top-down control circuits undermining cognitive flexibility. Although SIs and SAs shared both vulnerabilities, their regional manifestations diverged as dysconnectivity severity increased. In SA patients, a steeper decline in extra-striate visual cortex connectivity was observed along the SomMotB-dominant dimension. This reproducible SA-SI divergence was significantly moderated by Neutrophil-to-HDL ratio (NHR; adjusted p < .05, FDR-corrected).\nCONCLUSION: Amplified maladaptive neuronal communication changes in extra-striate visual cortex modulated by NHR made behavior more susceptible to bottom-up sensory-driven impulses and impaired working memory, in parallel with top-down cognitive control deficits, collectively characterizing the neurobiological divergence between suicidal ideation and attempt.",
+      "authors": [
+        {
+          "name": "Ting Wang"
+        },
+        {
+          "name": "Na Shen"
+        },
+        {
+          "name": "Yi Xia"
+        },
+        {
+          "name": "Junneng Shao"
+        },
+        {
+          "name": "Yinglin Han"
+        },
+        {
+          "name": "Wei Zhang"
+        },
+        {
+          "name": "Yan Rui"
+        },
+        {
+          "name": "Shui Tian"
+        },
+        {
+          "name": "Zhijian Yao"
+        },
+        {
+          "name": "Qing Lu"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43110099",
+      "title": "Circadian phenotypes across mental disorders: molecular mechanisms, biological timing, and opportunities for precision psychiatry.",
+      "summary": "Circadian dysfunction is increasingly implicated in the pathophysiology and clinical course of psychiatric and neurodevelopmental disorders, yet it is often treated as a single, nonspecific abnormality. In this narrative review, we integrate molecular, epigenetic, environmental, mechanistic, and clinical evidence to propose a phenotype-oriented framework of circadian disruption across mental disorders. We distinguish four clinically relevant phenotypes-phase displacement, reduced rhythm amplitude, day-to-day irregularity, and internal desynchronization-and examine how they may arise from altered interactions among central and peripheral clocks, sleep-wake behavior, light exposure, meal timing, stress, immune signaling, reward processing, and metabolism. Evidence across major depressive disorder, bipolar disorder, schizophrenia, substance use disorders, anxiety disorders, attention-deficit/hyperactivity disorder, post-traumatic stress disorder, eating disorders, autism spectrum disorder, and postpartum psychosis demonstrates substantial heterogeneity both within and across diagnostic categories, with psychiatric comorbidity representing an additional source of variation in circadian functioning. We further evaluate circadian-targeted interventions, including melatonin and melatonin-receptor agonists, bright light therapy, wake and sleep-phase interventions, social-rhythm stabilization, exercise, and chrono-nutrition, emphasizing that efficacy and risk depend on biological timing and individual circadian phase. Finally, we discuss the translational potential of actigraphy, wearable sensing, molecular biomarkers, and digital phenotyping for longitudinal circadian assessment. A phenotype-informed approach may provide a mechanistic bridge between molecular circadian biology and precision psychiatry, although prospective validation is required before routine clinical implementation.",
+      "authors": [
+        {
+          "name": "Elif Sibel Aslan"
+        },
+        {
+          "name": "İrem Akpınar"
+        },
+        {
+          "name": "Gulsen Meral"
+        },
+        {
+          "name": "Kaan Zıkşahna"
+        },
+        {
+          "name": "Murat Ihlamur"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43103689",
+      "title": "Lateral septum (LS) in social and non-social behaviors: Regulatory mechanisms and implications for related disorders.",
+      "summary": "The lateral septum (LS) is a multifunctional nerve hub in basal forebrain, which is responsible for integrating situational signals of hippocampus and prefrontal lobe, connecting hypothalamus, limbic system and neuromodulator system, and participating in the regulation of emotion, defense and motivation. LS is not a simple information relay station, but a microcircuit mainly composed of GABAergic neurons, which is organized in space, and its function is influenced by subregion, projection target, neuron subtype, neuropeptide state, gender and behavior situation. This paper integrates recent anatomical, molecular and neural circuit studies to explore the regulatory effect of LS on social, defense and motivation-related behaviors. Although the difference of dorsoventricular function is helpful to understand the organizational structure of LS, it cannot be regarded as a fixed binary opposition. LS should be regarded as a behavioral choice hub that depends on physiological state and has two time scales: slow neuropeptide signals integrate internal needs such as stress, metabolism and reproduction, and continuously adjust the gain of micro-loop; Fast GABA energy transmission completes situational information transmission and behavior selection on millisecond scale. In addition, this paper discusses the potential relationship between LS-related loop and autism spectrum disorder's disease, major depressive disorder, schizophrenia, social anxiety disorder and Alzheimer's disease, and points out the uncertainty of cross-species anatomical correspondence of human basal forebrain, and clearly distinguishes direct human evidence, animal disease model and loop behavior research. By clarifying the level of evidence, we can put forward more accurate and transformational research hypotheses for biomarkers and treatment interventions of LS-related neuropsychiatric diseases.",
+      "authors": [
+        {
+          "name": "Zheng Ma"
+        },
+        {
+          "name": "Ying-Hao Ma"
+        },
+        {
+          "name": "Si-Yuan Kong"
+        },
+        {
+          "name": "Gao-Ting Zhang"
+        },
+        {
+          "name": "Sheng-Rui Chen"
+        },
+        {
+          "name": "Rui Zhang"
+        },
+        {
+          "name": "Pan Xu"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43098249",
+      "title": "Efficacy, location and kinetics at the 5-HT₂A receptor: a narrative review and testable framework for psychoplastogen design.",
+      "summary": "Treatment-resistant depression (TRD) remains a major clinical problem and has driven interest in rapid-acting antidepressant approaches. Classical serotonergic psychedelics can produce rapid remission of depressive symptoms and promote neuroplasticity, but acute perceptual effects, cardiovascular and psychiatric risks, the need for supervised administration and limited long-term safety data complicate their development as conventional drugs. The 5-HT₂A receptor has long been considered the primary target mediating psychedelic effects, yet the relationship between its activation, the psychedelic experience and therapeutic neuroplasticity is more complex than a simple on/off or G-protein versus β-arrestin model. Direct binding of some psychedelics to tropomyosin receptor kinase B (TrkB), the receptor for brain-derived neurotrophic factor (BDNF), has been proposed as an alternative or parallel route to neuroplasticity. This proposal has been questioned by two recent reports that used different assay formats and has yet to be independently resolved; its sufficiency and clinical relevance are also uncertain. Tabernanthalog, zalsupindole, 2-bromo-LSD and 25C-NBF are discussed as medicinal chemistry examples that differ widely in supporting evidence. Most of this evidence is preclinical, as expected at this stage of the field, and clinical testing is the necessary next step to establish non-hallucinogenicity and therapeutic efficacy in humans. No quantitative or transferable structure-activity relationship is asserted; scaffold-level design logic is identified instead. We propose the term \"spatiotemporal signalling phenotype\" for a set of components spanning receptor localisation, signalling efficacy, G-protein subtype engagement, receptor trafficking, signal duration and downstream pathway convergence. Each component is paired with a candidate experimental readout and an explicit falsification criterion. This is a hypothesis-generating medicinal chemistry framework, not a validated biological mechanism or a causal model of clinical antidepressant action.",
+      "authors": [
+        {
+          "name": "Satyabrat Biswal"
+        },
+        {
+          "name": "Debadash Panigrahi"
+        },
+        {
+          "name": "Mrityunjay Banerjee"
+        },
+        {
+          "name": "Prakash Chandra Senapati"
+        },
+        {
+          "name": "Prasanna Kumar Pradhan"
+        },
+        {
+          "name": "Pratikeswar Panda"
+        },
+        {
+          "name": "Satyanarayan Pattnaik"
+        },
+        {
+          "name": "Sidhanta Kumar Pani"
+        },
+        {
+          "name": "Laxmidhar Maharana"
+        },
+        {
+          "name": "Durga Madhab Kar"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43098248",
+      "title": "Static and dynamic ventral attention-salience connectivity in internet gaming disorder: regional ALFF alterations and normative neurotransmitter topography.",
+      "summary": "BACKGROUND: Internet gaming disorder (IGD) involves altered coordination among attention, salience and control networks. We examined whether static connectivity differences reflect altered state use, state-specific reconfiguration or average group effects across recurrent states.\nMETHODS: We examined 78 IGD participants and 49 healthy controls using independent component analysis, sliding-window connectivity and leading eigenvector dynamics analysis. Generalized estimating equations (GEE) evaluated group effects. ALFF abnormalities were functionally decoded and compared with 14 normative molecular maps; clinical associations were covariate- and FDR-adjusted.\nRESULTS: IGD showed lower VAN-SN connectivity (β = -0.138, q = 0.0124; ICA model-order sensitive) and higher left frontal L-FPN connectivity. VAN-SN group estimates were negative in all dFNC states; the reduced GEE model showed a negative average group effect (β = -0.130, p = 0.0014), while the full-model interaction was nonsignificant (p = 0.5757). No state-specific edge survived BH-FDR correction across 28 unrestricted connections. In the sole prespecified five-network analysis, State II showed higher DMN-R-FPN and lower R-FPN-SN and VAN-SN connectivity (q = 0.0417, 10-connection family). ALFF differences involved temporal, orbitofrontal, posterior midline, and supplementary motor regions. Seven normative molecular maps showed corrected spatial associations; D2/3, SERT, GABA-A, and NAT retained significant, directionally consistent coefficients in the joint model. Within IGD, two static network measures correlated with obsessive-compulsive and anxiety symptoms.\nCONCLUSIONS: Relative to healthy controls, IGD showed lower static VAN-SN connectivity and a negative average GEE effect across states; additional DMN-frontoparietal-salience differences appeared in State II within the prespecified five-network analysis. Regional, molecular and clinical findings provided complementary context.",
+      "authors": [
+        {
+          "name": "Yichen Zhang"
+        },
+        {
+          "name": "Yang Liu"
+        },
+        {
+          "name": "Liyuan Zhao"
+        },
+        {
+          "name": "Manman Shao"
+        },
+        {
+          "name": "Guohao Lu"
+        },
+        {
+          "name": "Longyao Ma"
+        },
+        {
+          "name": "Mengzhe Zhang"
+        },
+        {
+          "name": "Weijian Wang"
+        },
+        {
+          "name": "Shaoqiang Han"
+        },
+        {
+          "name": "Yong Zhang"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43085715",
+      "title": "Reframing depression through astrocyte-mediated synaptic plasticity: molecular mechanisms and therapeutic perspectives.",
+      "summary": "Major depressive disorder (MDD) is increasingly recognized as a disorder of dysfunctional neural circuits rather than solely a consequence of neurotransmitter imbalance. Although impaired synaptic plasticity has emerged as a central pathological mechanism, most studies have focused primarily on neuronal dysfunction. Astrocytes regulate synapse formation, maturation, remodeling, and elimination through perisynaptic structural support, metabolic coupling, neurotransmitter homeostasis, regulated release of neuroactive molecules, neurotrophic signaling, and neuroimmune interactions. In depression, chronic stress disrupts astrocyte-synapse interactions, including glutamate uptake, Ca2+ signaling, gap-junction communication, trophic support, inflammatory control, and astrocyte-neuron metabolic coupling, thereby promoting synaptic failure and maladaptive circuit remodeling. Conversely, ketamine and conventional antidepressants can partially restore astrocytic functions together with synaptic connectivity. We summarize the mechanisms through which astrocytes regulate synaptic plasticity, emphasizing gliotransmitters, trophic factors, glutamate transporters, connexins, aquaporin-4, and regulation of adult hippocampal neurogenesis. We further discuss how disruption of astrocyte-synapse interaction contributes to depression by integrating metabolic, inflammatory, and circuit-level mechanisms. Finally, we highlight single-cell and spatial approaches that are redefining diverse mechanisms underlying astrocyte-mediated synaptic plasticity and may enable precision therapeutic strategies. This framework shifts attention from isolated neuronal defects toward context-dependent astrocyte-neuron-microglia interactions that shape depressive circuitry.",
+      "authors": [
+        {
+          "name": "Yogesh Dwivedi"
+        },
+        {
+          "name": "Qingzhong Wang"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43072036",
+      "title": "Individual deviation network analysis and rat multiomics profiling link sleep deprivation to depressive-like behavior and microbiome-metabolome remodeling.",
+      "summary": "BACKGROUND: Disturbed sleep and depression are bidirectionally linked, but the peripheral biological pathway converting chronic sleep loss into a depressive phenotype remains poorly defined. We combined a human individual deviation network (IDN) analysis with a rat sleep deprivation model to investigate changes in colonic mucosal morphology and tight junction protein levels, microbiome-metabolome reorganization, and candidate fecal metabolite signatures.\nMETHODS: An IDN was constructed in 14,769 NHANES adults (2009-2018) using 14 variables spanning sleep, depression, diet-microbiome, glucolipid, and hepato-renal domains. Two-sample Mendelian randomization provided directional annotations. Male Sprague-Dawley rats underwent modified multiple platform sleep deprivation for 18 h/day over 21 days (n = 5/group). Behavioral, intestinal, inflammatory, microbial, and fecal metabolomic endpoints were assessed, and metabolite covariation modules were used to identify behavior-linked Hub metabolites.\nRESULTS: The IDN identified Sleep × Depression as the dominant deviation axis, with joint amplification extending to the diet-microbiome (dietary index) and metabolic domains. In rats, sleep deprivation reduced sucrose preference and increased forced swim immobility without altering total fluid intake or open field distance. Colonic ZO-1, Occludin, and Claudin-1 decreased while serum TNF-α, IL-1β, and IL-6 increased. Fecal microbiome and metabolome were remodeled. Module M06 was the only FDR-supported behavior-linked module, localizing to docosapentaenoic acid (22:5n-6), FAHFA 38:5, and N-oleoylethanolamine as Hub metabolites.\nCONCLUSIONS: Sleep × Depression emerged as the dominant clinical axis capturing individual heterogeneity beyond group means. In a complementary rat model, chronic sleep deprivation produced depressive-like behavior, inflammation, and microbiome-metabolome remodeling, together with colonic mucosal alterations and reduced tight junction protein expression suggestive of impaired barrier integrity. The M06 hub metabolites are candidate fecal biomarkers and molecules for future mechanistic studies of sleep deprivation-related depression.",
+      "authors": [
+        {
+          "name": "Shengyang Zhou"
+        },
+        {
+          "name": "Xin Nie"
+        },
+        {
+          "name": "Chengkun Sun"
+        },
+        {
+          "name": "Zhongyu Han"
+        },
+        {
+          "name": "Zhijun Zhang"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43064102",
+      "title": "Galanin signalling in the locus coeruleus governs depression-like behavioural despair and antidepressant-associated neuroadaptation.",
+      "summary": "Noradrenergic dysfunction has long been implicated in the pathophysiology of depression and anxiety, yet the contribution of co-released neuropeptides such as galanin remains incompletely understood. Here, we investigated whether altered galanin signalling in the locus coeruleus (LC) was associated with affective vulnerability and antidepressant-induced neuroadaptations. Relative to their low-anxiety behaviour (LAB) counterparts, rats selectively bred for high anxiety-related behaviour (HAB) displayed elevated galanin (Gal) mRNA expression in the LC, paraventricular hypothalamus, and central amygdala, but not in the dorsomedial hypothalamus and dorsal raphe, indicating region-specific Gal upregulation associated with their inherent predisposition to heightened behavioural despair. To determine whether the galanin system was also engaged by antidepressant treatment, normotypic rats were chronically treated with desipramine, paroxetine, or tranylcypromine. All three treatments consistently reduced Gal mRNA expression selectively in the LC representing an expression pattern opposite to that observed in HAB rats and implicating LC galanin in antidepressant-induced neuroadaptation. Functionally, intra-LC administration of galanin increased passive coping in the forced swim test in LAB rats, reaching levels comparable to those of HAB rats, whereas local administration of a non-selective galanin receptor antagonist, but not of a GalR3-selective receptor antagonist, reduced immobility in HAB rats. These findings support a functional role of LC galanin signalling in modulating behavioural despair through a receptor mechanism that remains to be fully elucidated. Together, these results identify the LC galanin system as a bidirectional modulator of behavioural despair and candidate mediator for antidepressant-induced neuroadaptation, warranting further investigation of its therapeutic relevance in mood disorders.",
+      "authors": [
+        {
+          "name": "Karl Ebner"
+        },
+        {
+          "name": "Anupam Sah"
+        },
+        {
+          "name": "Simone B Sartori"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43051444",
+      "title": "Doxycycline attenuates anxiety-like behavior and social deficits during alcohol withdrawal in zebrafish: potential involvement of matrix metalloproteinases.",
+      "summary": "BACKGROUND: Alcohol withdrawal syndrome is characterized by anxiety-like behavior, social deficits, and hyperarousal, mechanisms potentially involving extracellular matrix (ECM) remodeling via matrix metalloproteinases (MMPs). Doxycycline (DOX), a tetracycline antibiotic with known MMP-inhibitory properties, has shown neuroprotective effects in various models, but its efficacy in correcting alcohol withdrawal symptoms remains unexplored.\nMETHODS: We investigated the behavioral effects of DOX (700 μg/L) compared to the reference nootropic piracetam (PIR, 700 mg/L) in adult zebrafish (Danio rerio) subjected to chronic alcohol exposure followed by withdrawal. Behavioral phenotyping included locomotor activity, anxiety-like vertical distribution, social interaction, and danger avoidance tasks. Data were analyzed using one-way ANOVA or Welch's ANOVA followed by appropriate post-hoc tests.\nRESULTS: Chronic alcohol exposure and subsequent withdrawal induced significant hyperlocomotion, anxiety-like thigmotaxis, and reduced social approach. DOX treatment effectively reversed anxiety-like behaviors and social deficits associated with withdrawal, restoring these parameters to levels statistically indistinguishable from controls. In contrast, PIR primarily normalized locomotor hyperactivity at the habituated stage but failed to correct anxiety or social avoidance parameters. Notably, DOX did not significantly reduce general hyperlocomotion itself, suggesting a dissociation between its anxiolytic/social-restorative effects and motor suppression. In the danger avoidance task, DOX prevented excessive caution observed in untreated withdrawal fish without inducing disinhibition relative to controls.\nCONCLUSIONS: Doxycycline selectively attenuates anxiety-like behavior and social deficits associated with alcohol withdrawal in zebrafish, distinct from its lack of effect on general hyperlocomotion. These findings support the hypothesis that ECM/MMP modulation may offer a targeted therapeutic strategy for affective components of withdrawal syndrome, although direct biochemical confirmation of CNS MMP inhibition is required. The differential profile of DOX versus PIR highlights the specificity of MMP-targeted interventions for emotional regulation rather than general cognitive/motor enhancement.",
+      "authors": [
+        {
+          "name": "Sergei O Eresko"
+        },
+        {
+          "name": "Marat I Airapetov"
+        },
+        {
+          "name": "Polina D Ignatova"
+        },
+        {
+          "name": "Petr D Shabanov"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43039210",
+      "title": "Inter-subject functional variability of gray and white matter during methadone maintenance treatment and its association with gene expression profiles.",
+      "summary": "BACKGROUND: Methadone maintenance treatment(MMT) for opioid use disorder(OUD) may cause changes in brain functional heterogeneity whose molecular mechanisms remain unknown. This study aims to investigate MMT-related gray/white matter inter-subject variability functional connectivity(GM/WM-IVFC) alterations and to associate them with clinical and transcriptomic characteristics.\nMETHODS: Between March 2017 and June 2026, a total of 244 participants were voluntarily enrolled from detoxification centers, drug rehabilitation clinics, and society in Hunan Province, China, including MMT group(N = 44), individuals with sustained heroin self-abstinence and no lifetime MMT(HSA, N = 42), short-term abstinent heroin users at baseline(OUD1, N = 62) and 10-month opioid-free follow-up(OUD2, N = 43), and two healthy control cohorts(HC1, N = 48; HC2, N = 48) respectively age/gender-matched with MMT/HSA groups and OUD1. OUD1/2 and HSA groups were used to exploratively investigate the influence of previous heroin use and non-MMT abstinence duration on IVFC. Resting-state functional magnetic resonance imaging(rs-fMRI) data were acquired and analyzed to extract GM/WM-IVFC metrics, which were compared ROI-wise between groups and correlated with neuropsychological scales. Transcriptomic data from the Allen Human Brain Atlas(AHBA) were integrated via partial least squares(PLS) regression and functional enrichment analyses to further identify gene expression profiles underlying IVFC alterations.\nRESULTS: After Bonferroni correction, compared to HC1, MMT group exhibited the most widespread IVFC increases, spanning 20 GM and 7 WM regions. HSA group shared some overlapping GM-IVFC elevations with MMT group in bilateral orbital parts of inferior frontal gyrus and thalamus, yet its overall mean IVFC of significant WM regions was lower than that of MMT group. Neither OUD1 nor OUD2 showed difference in overall mean IVFC of significant GM regions from HC2. Both OUD1/2 displayed elevated overall mean IVFC of significant WM regions relative to HC2. Then, the overall mean IVFC of significant GM/WM regions between MMT group and HC1 were positively correlated with impulsivity, depression, anxiety, insomnia, and daily methadone dose. PLS regression linked IVFC patterns to AHBA transcriptomic profiles in MMT group, with enriched pathways in neuroinflammation, synaptic function, glutamatergic signaling, and neuronal development.\nCONCLUSIONS: These findings indicate that MMT is accompanied by cerebral IVFC elevations, whose linkages with neuropsychological aberrations and gene profiles implicate IVFC as a latent clinical phenotype for managing MMT-related complications.",
+      "authors": [
+        {
+          "name": "Longtao Yang"
+        },
+        {
+          "name": "Chuxin Huang"
+        },
+        {
+          "name": "Yihui Tang"
+        },
+        {
+          "name": "Yifan Li"
+        },
+        {
+          "name": "Lili Niu"
+        },
+        {
+          "name": "Yule Zeng"
+        },
+        {
+          "name": "Suiling Liu"
+        },
+        {
+          "name": "Qinyu Zou"
+        },
+        {
+          "name": "Gehua Tong"
+        },
+        {
+          "name": "Wenhan Yang"
+        },
+        {
+          "name": "Jun Liu"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43035195",
+      "title": "Differential neural mechanisms of hypnosis and progressive muscle relaxation in reducing social anxiety symptoms.",
+      "summary": "BACKGROUND: Hypnosis (HYP) and progressive muscle relaxation (PMR) are effective for social anxiety disorder (SAD), but their neural mechanisms remain unclear. This study compared their effects on brain activity and connectivity during emotional face processing.\nMETHODS: Forty-five participants with high social anxiety symptoms were randomized to HYP (n = 24) or PMR (n = 21) and assessed before and after 6 sessions using the Liebowitz Social Anxiety Scale and fMRI. 23 matched healthy controls (HC) served as baseline controls. Brain activation and generalized psychophysiological interaction (gPPI) analyses were conducted.\nRESULTS: At baseline, SAD group versus HC showed higher LSAS scores, slower emotional face RTs, and reduced activation in occipital, postcentral, prefrontal/temporal regions, caudate, putamen, and thalamus. After intervention, both groups had lower LSAS scores. PMR increased RTs while HYP did not. HYP selectively decreased activation in the left superior frontal gyrus (lSFG) for negative stimuli and in the right superior temporal gyrus for neutral stimuli, whereas PMR showed no such effects. Both interventions reduced activation in the caudate, putamen, and thalamus. gPPI revealed that HYP increased lSFG-posterior cingulate cortex connectivity under negative stimuli, while PMR decreased this connectivity.\nCONCLUSIONS: Both interventions alleviated SAD symptoms via limbic modulation; however, HYP more strongly targeted fronto-temporal regions and cognitive-attentional networks, suggesting partially distinct neural mechanisms from PMR.\nCLINICAL TRIALS REGISTRATION: Chinese Clinical Trial Registry (ChiCTR1900022651).",
+      "authors": [
+        {
+          "name": "Lijun Ma"
+        },
+        {
+          "name": "Wenzhuo Wei"
+        },
+        {
+          "name": "Wenwei Deng"
+        },
+        {
+          "name": "Jin Chang"
+        },
+        {
+          "name": "Mengmeng Xiao"
+        },
+        {
+          "name": "Wenjie Yin"
+        },
+        {
+          "name": "Mingyu Chen"
+        },
+        {
+          "name": "Haoyang Lei"
+        },
+        {
+          "name": "Kai Wang"
+        },
+        {
+          "name": "Nan Li"
+        },
+        {
+          "name": "Xiaoming Li"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43033890",
+      "title": "Effects of N-acetylcysteine administration on anxiety and hedonic-like behaviours, neuroendocrine and redox-related dysfunctions induced by two-hit stress exposure in male and female rats.",
+      "summary": "Early life stress may reshape the response to later adverse events. Animal models of prenatal stress (PNS) represent tools to unravel underpinning mechanisms, among which redox imbalance and neuroendocrine dysfunctions play a crucial role. Here, we investigated the effects of a chronic administration with the antioxidant compound N-Acetylcysteine (NAC) on a two-hit stress exposure paradigm in male and female rats, i.e. PNS (by maternal restraint-first hit), combined with social isolation during adolescence (second hit). Hedonic and anxiety-like behaviours were assessed by Sucrose Preference and Elevated Plus Maze (EPM) tests. Plasmatic levels of ROS, malondialdehyde, oxytocin and corticosterone were quantified, together with hypothalamic corticotropin-releasing factor. Moreover, activities of antioxidant enzymes superoxide dismutase (SOD), catalase and glutathione peroxidase (GPx) were also assessed. PNS-exposed males and females exhibited an increased hedonic response, regardless of the second hit. Decreased time spent in the EPM open arms in both PNS-grouped and PNS-isolated males and females was detected, counterbalanced by NAC treatment only in females. CRF and ROS levels were increased in two-hit stress-exposed males and females, with a NAC-induced reduction. Oxytocin content, decreased in females following PNS and PNS-ISO exposure, was restored by NAC in PNS-ISO group. Weaker SOD and CAT activities, together with an enhancement of the GPx, were observed in two-hit exposed males and females, with NAC treatment determining their upregulation. Our data showed that PNS modulates the vulnerability to a second stress during adolescence, highlighting the pivotal role of early-life fetal programming. Furthermore, NAC represents a promising antioxidant compound targeting stress-induced dysfunctions.",
+      "authors": [
+        {
+          "name": "Maria Bove"
+        },
+        {
+          "name": "Vladyslav Sikora"
+        },
+        {
+          "name": "Stefania Dimonte"
+        },
+        {
+          "name": "Maria Adelaide Palmieri"
+        },
+        {
+          "name": "Annalisa Cordisco"
+        },
+        {
+          "name": "Maria Grazia Morgese"
+        },
+        {
+          "name": "Massimo Monteleone"
+        },
+        {
+          "name": "Filippo Caraci"
+        },
+        {
+          "name": "Patrizia Campolongo"
+        },
+        {
+          "name": "Marco Andrea Riva"
+        },
+        {
+          "name": "Luigia Trabace"
+        },
+        {
+          "name": "Stefania Schiavone"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43033889",
+      "title": "Longitudinal multimodal MRI correlates of subclinical insomnia symptoms and depressive mood in young adults.",
+      "summary": "BACKGROUND: Insomnia symptoms and depressive mood often change together in young adults, but their longitudinal associations with diffusion tensor image analysis along the perivascular space (DTI-ALPS), an indirect index of perivascular-space diffusivity, and within-limbic functional connectivity remain unclear.\nMETHODS: 308 university students (233 women; age 19.0 ± 0.9 years) completed the Insomnia Severity Index (ISI), Self-Rating Depression Scale (SDS), diffusion MRI, and resting-state fMRI at baseline and after 1.7 ± 0.5 years. Associations among change scores were tested with permutation-based general linear models with false discovery rate correction, followed by exploratory indirect-association models.\nRESULTS: ISI and SDS increased slightly (dz = 0.16 and 0.20), whereas DTI-ALPS and within-limbic connectivity decreased (dz = -0.59 and - 0.26). Greater ISI increases were associated with larger DTI-ALPS decreases (β = -0.31, 95% CI [-0.42, -0.21]). DTI-ALPS decreases were associated with decreases in within-limbic connectivity (β = 0.17 [0.05, 0.28]) and increases in SDS (β = -0.13 [-0.25, -0.02]); connectivity decreases were associated with SDS increases (β = -0.18 [-0.29, -0.07]). Full models, including covariates, explained 4-16% of the variance in change. The serial indirect association was small (β = 0.0052, 95% CI [0.0004, 0.0133]). An indirect association was also observed in the reversed model. Temporal precedence was not established.\nCONCLUSIONS: In a nonclinical cohort, modest changes in insomnia symptoms and depressive mood covaried with changes in DTI-ALPS and limbic connectivity. These are candidate imaging correlates of subclinical symptom variation and should not be generalized to insomnia disorder or major depressive disorder.",
+      "authors": [
+        {
+          "name": "Yinian Yang"
+        },
+        {
+          "name": "Zhangwei Lv"
+        },
+        {
+          "name": "Haobo Zhang"
+        },
+        {
+          "name": "Xu Lei"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "43003196",
+      "title": "Structural changes in the dorsolateral prefrontal cortex following a randomized clinical trial of virtual reality-based cognitive remediation in mood and schizophrenia spectrum disorders.",
+      "summary": "INTRODUCTION: Cognitive impairments are common in patients with mood disorders (MD) and schizophrenia spectrum disorders (SSD) and impair quality of life. Developing pro-cognitive treatments is hindered by limited understanding of the biology underlying cognitive impairment and improvement. This structural magnetic resonance imaging (MRI) study examined the neural correlates of cognitive improvement following a Virtual-Reality-based Cognitive Remediation Therapy (VR-CRT) intervention.\nMETHODS: Patients underwent eight VR-CRT or VR-control treatment sessions during a four-week period. The study population included data from a transdiagnostic subsample of 41 symptomatically stable, cognitively impaired patients with MD or SSD (VR-CRT: n = 22; VR-control: n = 19) with baseline structural MRI data of which 33 (VR-CRT: 20; VR-control: n = 13) also underwent MRI at treatment completion. Neuropsychological assessment was completed both pre- and post-treatment and additionally at three-month post-treatment follow-up.\nRESULTS: Gray matter volume in the VR-CRT group increased over time in the right caudal middle frontal gyrus (MFG) compared to VR-control. Secondary hypothesis-driven analysis showed a similar increase in right caudal MFG thickness for VR-CRT patients. These structural changes were not associated with treatment-related cognitive improvement. However, greater left rostral MFG thickness at baseline was associated with more cognitive improvement over time in the VR-CRT group.\nCONCLUSION: This study demonstrates treatment-related structural changes in the right caudal MFG and suggests that baseline left rostral MFG thickness may represent a candidate marker of cognitive improvement within the VR-CRT group. These findings support further investigation of MFG structure as a marker of brain response and cognitive treatment outcome. This trial was registered with ClinicalTrials.gov, NCT06038955, and is completed.",
+      "authors": [
+        {
+          "name": "Julian Macoveanu"
+        },
+        {
+          "name": "Tabe Olde"
+        },
+        {
+          "name": "Andreas Elleby Jespersen"
+        },
+        {
+          "name": "Anders Lumbye"
+        },
+        {
+          "name": "Maj Vinberg"
+        },
+        {
+          "name": "Louise Birkedal Glenthøj"
+        },
+        {
+          "name": "Merete Nordentoft"
+        },
+        {
+          "name": "Anjali Sankar"
+        },
+        {
+          "name": "Gitte Moos Knudsen"
+        },
+        {
+          "name": "Kamilla Woznica Miskowiak"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42982361",
+      "title": "Caloric restriction and intermittent fasting initiated during lactation alter maternal behaviour and amygdalar redox status in dams.",
+      "summary": "The lactational period requires substantial metabolic and behavioural adaptations, and more than 70% of mothers report weight concerns and attempt weight loss by four months postpartum. Nevertheless, how distinct restrictive paradigms initiated during lactation alter maternal behaviour, and the extent to which associated neurochemical changes relate to these behaviours, remains poorly understood. In the current study, we modeled restrictive diets in lactating rats to evaluate caregiving behaviour and its relationship to amygdalar redox status. Intermittent fasting (IF) and caloric restriction (CR) were administered to lactating Wistar dams from postpartum day 0 to day 28, and impaired maternal care, evidenced by delayed pup retrieval and decreased nursing frequency relative to ad libitum-fed controls. Both diets reduced body and adipose tissue weight, and energy efficiency. IF and CR increased impulsivity-like phenotype: CR doubled open-arm exploration in the elevated plus maze; IF and CR increased center-zone exploration in the open field by three- and two-fold, respectively; IF doubled time spent in the light chamber of the light-dark box. A composite behavioural score showed impairment in dams in both IF and CR groups. At the neurochemical level, both diets reduced amygdalar superoxide dismutase activity, which correlated negatively with the composite behavioural score. Both restrictive diets produced an underweight phenotype with weakened dam-pup interactions and an impulsivity-like response. These behavioural changes co-occurred with amygdalar redox imbalance, which correlated with the severity of the behavioural score. Overall, the study refines understanding of the nutritional and behavioural consequences of dietary restriction initiated during lactation and identifies disrupted redox homeostasis as a candidate mechanism.",
+      "authors": [
+        {
+          "name": "Nícollas Costa Veloso"
+        },
+        {
+          "name": "Raul de Carvalho Dayrell"
+        },
+        {
+          "name": "Larissa Neves Roque"
+        },
+        {
+          "name": "Sofia Veloso Duarte"
+        },
+        {
+          "name": "Mateus Teixeira Lages Santos"
+        },
+        {
+          "name": "Victor Emanuel Dos Reis Advíncola"
+        },
+        {
+          "name": "Alexandre Alves da Silva"
+        },
+        {
+          "name": "Nísia Andrade Villela Dessimoni Pinto"
+        },
+        {
+          "name": "Valentina Mosienko"
+        },
+        {
+          "name": "Arthur Rocha-Gomes"
+        },
+        {
+          "name": "Tania Regina Riul"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42971421",
+      "title": "Activation of the prelimbic-infralimbic circuitry alleviates dysfunction in conditioned fear processing following traumatic stress in rats.",
+      "summary": "Preclinical studies show that traumatic stress, such as single prolonged stress (SPS), leads to hypofunction of the infralimbic (IL) cortex, although the underlying circuit mechanisms remain unclear. Within the medial prefrontal cortex (mPFC), pyramidal neurons in the prelimbic (PL) cortex project to the IL, forming a microcircuit that is critically involved in fear extinction. Here, we tested whether activation of this PL → IL pathway is sufficient to reverse SPS-evoked deficits in fear memory processing. As a complementary measure, we also assessed the effects of SPS and PL → IL circuit activation on corticosterone responses to acute stress. Using an intersectional chemogenetic approach, we selectively activated IL-projecting PL neurons. Ten days after SPS exposure, animals underwent auditory fear conditioning, extinction, and reinstatement. Corticosterone response to an acute footshock was measured following these procedures. SPS increased freezing during extinction, consistent with impaired fear extinction. Notably, activation of the PL → IL circuit abolished this deficit, reduced cued fear retrieval in SPS-exposed animals, and attenuated fear reinstatement-the latter effect occurring regardless of stress history. SPS also blunted corticosterone responses to footshock; however, this endocrine effect was not reversed by PL → IL activation. Nevertheless, circuit activation reduced corticosterone response to footshock in control animals. Overall, these findings indicate that selective activation of IL-projecting PL neurons rescues trauma-induced impairments in fear extinction, likely by restoring disrupted mPFC circuitry. This effect appears specific to fear-related processes and does not extend to trauma-induced alterations in hypothalamic-pituitary-adrenal axis reactivity.",
+      "authors": [
+        {
+          "name": "Carlos C Crestani"
+        },
+        {
+          "name": "Lorena M Ragonesi"
+        },
+        {
+          "name": "Taylorae Dunn"
+        },
+        {
+          "name": "Anthony Glorius"
+        },
+        {
+          "name": "Luana Omena-Giatti"
+        },
+        {
+          "name": "James Chambers"
+        },
+        {
+          "name": "Ben Packard"
+        },
+        {
+          "name": "Leandro A Oliveira"
+        },
+        {
+          "name": "James P Herman"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42956956",
+      "title": "Characteristic of anterior cingulate cortex connectivity at subregional level in major depressive disorder.",
+      "summary": "BACKGROUND: The anterior cingulate cortex (ACC) exhibits substantial role underlying the pathophysiology of major depressive disorder (MDD), yet its exact connectivity alteration and the relationship with clinical symptoms remain unclarified. We aimed to systematically investigate ACC subregional functional connectivity alterations with a relatively large sample of MDD and their longitudinal changes associated with clinical state.\nMETHODS: From the Huaxi Depression Imaging Cohort Study, we recruited 141 MDD patients and 138 matched healthy controls (HC) with complete clinical information and resting-state functional MRI data, and calculated functional connectivity (FC) of five ACC subregions (subgenual, perigenual, rostral, dorsal, and caudal ACC). A subset of patients who completed follow-up clinical assessments and MRI scanning was further classified into remitted and non-remitted subgroups. ACC subregional FC was compared between MDD and HC, and for longitudinal changes in remitted and non-remitted patients separately. Exploratory correlations between FC alterations and symptom profiles were also assessed.\nRESULTS: Compared with HCs, MDD patients demonstrated widespread hyperconnectivity between most ACC subregions and regions within frontoparietal network (FPN) and default mode network (DMN) at baseline. At follow-up, remitted patients showed reduced connectivity between perigenual ACC (pgACC) and dorsolateral/ventrolateral prefrontal cortex (dlPFC/vlPFC), with connectivity approaching HC levels. Non-remitted patients, however, exhibited no significant changes.\nCONCLUSIONS: Our findings delineate specific dysconnectivity patterns of ACC at the subregional level in MDD and suggest the pgACC-dlPFC/vlPFC connectivity may represent a candidate neuroimaging correlate of remission.",
+      "authors": [
+        {
+          "name": "Hanbing Shao"
+        },
+        {
+          "name": "Zilin Zhou"
+        },
+        {
+          "name": "Xue Huang"
+        },
+        {
+          "name": "Lianqing Zhang"
+        },
+        {
+          "name": "Xinyue Hu"
+        },
+        {
+          "name": "Yingxue Gao"
+        },
+        {
+          "name": "Hailong Li"
+        },
+        {
+          "name": "Weihong Kuang"
+        },
+        {
+          "name": "Qiyong Gong"
+        },
+        {
+          "name": "Xiaoqi Huang"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42906733",
+      "title": "Effects of metformin and omega-3 fatty acids on neurobehavioural outcomes in letrozole-induced polycystic ovary syndrome mice.",
+      "summary": "BACKGROUND: Polycystic ovary syndrome (PCOS) is a common endocrine disorder associated with reproductive, metabolic, and neurobehavioural abnormalities, including anxiety, depression, and cognitive impairment. Omega-3 fatty acids have anti-inflammatory and neuroprotective properties that may ameliorate these complications.\nOBJECTIVE: To evaluate the effects of metformin, fish oil, and flaxseed oil on anxiety-like behaviour, depressive-like behaviour, locomotor activity, and cognitive function in a letrozole-induced PCOS mouse model.\nMETHODS: Thirty female Swiss albino mice were divided into five groups: Control, PCOS, PCOS + Metformin, PCOS + Flaxseed Oil, and PCOS + Fish Oil. PCOS was induced with letrozole (2 mg/kg, orally). These neurobehavioral tests were conducted: Open Field Test, Elevated Plus Maze, Morris Water Maze, Forced Swim Test, and Actophotometer Test. Data were analysed using one-way ANOVA followed by Tukey's post hoc test.\nRESULTS: The PCOS Group exhibited anxiety- and depression-like behaviours and impaired spatial learning and memory compared with controls. Treatment effects varied across behavioural domains. Fish oil improved selected behavioural outcomes, particularly immobility and locomotor activity, whereas effects on spatial memory and other measures were less consistent. Flaxseed oil and metformin showed moderate beneficial effects on the behaviour of PCOS mice.\nCONCLUSION: In letrozole-induced PCOS mice, metformin, flaxseed oil, and fish oil showed distinct impacts on neurobehavioral outcomes. The results indicate that several behavioural changes linked to experimental PCOS may be modulated by omega-3-rich oils; nevertheless, additional mechanistic and clinical research is required to determine their therapeutic significance.",
+      "authors": [
+        {
+          "name": "Archana Yadav"
+        },
+        {
+          "name": "Anand Mishra"
+        },
+        {
+          "name": "Akansha Sharma"
+        },
+        {
+          "name": "Ajit Singh"
+        }
+      ],
+      "publishedAt": "2026-11-06",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42879900",
+      "title": "Understanding rotavirus vaccine acceptance in Indonesia: a WHO BeSD-based exploration of parents' and religious leaders' perspectives in three provinces.",
+      "summary": "BACKGROUND: Disparities in rotavirus vaccine uptake in Indonesia persist despite its national implementation, yet, the community-level determinants of vaccination remain underexplored. Understanding the behavioural and social factors influencing vaccination decisions is essential for developing interventions that improve vaccine uptake in the community.\nMETHODS: A qualitative study was conducted using the World Health Organization Behavioural and Social Drivers (WHO BeSD) framework. Data were collected between May and December 2025 through five focus group discussions and 24 in-depth interviews with parents and religious leaders in Yogyakarta, Bali, and the Moluccas. Participants were purposively sampled to capture diverse experiences and perspectives. Data were analysed using a deductive thematic approach guided by the four BeSD domains: Thinking and Feeling, Social Processes, Motivation, and Practical Issues.\nRESULTS: Seventy-one participants (61 parents and 10 religious leaders) took part in the study. Overall acceptance of rotavirus vaccination was high and driven by trust in vaccine benefits and confidence in health services. Within the Thinking and Feeling domain, participants recognised the severity of diarrhoeal disease and the protective value of vaccination, although concerns about adverse effects and limited access to information remained, particularly in rural areas. Social Processes generally supported vaccine uptake through health workers' recommendations, community endorsement, and support from religious leaders. Most mothers reported autonomy in vaccination decision-making, although gender-related influences persisted in some households. Motivation to vaccinate was strengthened by the desire to protect children from severe illness. Under Practical Issues, participants described vaccination services as accessible through primary healthcare facilities but highlighted the need for improved information dissemination and more reliable vaccine availability in remote areas.\nCONCLUSIONS: Improving vaccine literacy, strengthening service delivery, and addressing practical barriers are critical to increasing complete rotavirus vaccination uptake. Tailored communication and engagement of parents, religious leaders, and community stakeholders may further enhance vaccine acceptance and uptake across diverse Indonesian settings.",
+      "authors": [
+        {
+          "name": "Fitriana Murriya Ekawati"
+        },
+        {
+          "name": "Afna Hanung Azizah"
+        },
+        {
+          "name": "Harti Rahmi Aunurul Lisa"
+        },
+        {
+          "name": "Rony Trilaksono"
+        },
+        {
+          "name": "Asal Wahyuni Erlin Mulyadi"
+        },
+        {
+          "name": "Emma Watts"
+        },
+        {
+          "name": "Margie Danchin"
+        },
+        {
+          "name": "Umesh Parashar"
+        },
+        {
+          "name": "Jacqueline E Tate"
+        },
+        {
+          "name": "Jordan Cates"
+        },
+        {
+          "name": "Hera Nirwati"
+        },
+        {
+          "name": "Jarir At Thobari"
+        }
+      ],
+      "publishedAt": "2026-10-26",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42869408",
+      "title": "Mechanistic advances in exercise intervention for anxiety and depression via regulation of mitochondrial function.",
+      "summary": "Anxiety and depressive disorders are the most prevalent psychiatric conditions worldwide, characterized by complex pathophysiological mechanisms involving neuroplasticity, inflammatory responses, and disturbances in energy metabolism. Mitochondrial dysfunction has been proposed as one contributor, but causal evidence in patients remains limited. Exercise is an evidence-based adjunctive option for reducing depressive and anxiety symptoms, although effect estimates vary. In this narrative review, we comprehensively summarize the current understanding of how exercise may modulate mitochondrial function, including biogenesis, dynamics and energy metabolism, and how these changes could regulate neurotransmitter systems, reduce neuroinflammation, and promote neurogenesis. By integrating findings from both preclinical and clinical studies, we assess the strength of the proposed relationship, outline requirements for causal testing, and discuss the limits of clinical translation. Furthermore, we discuss existing challenges and propose future research directions to optimize exercise-based therapeutic strategies targeting mitochondrial pathways for the prevention and treatment of anxiety and depressive disorders.",
+      "authors": [
+        {
+          "name": "Rongjiao Yang"
+        },
+        {
+          "name": "Xue Tang"
+        },
+        {
+          "name": "Yulian Shi"
+        },
+        {
+          "name": "Jianwei Sun"
+        },
+        {
+          "name": "Qiuyuan Yin"
+        },
+        {
+          "name": "Qing Long"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "41275876",
+      "title": "Comparison of inhalational methoxyflurane, intranasal fentanyl, and intravenous morphine for treatment of prehospital acute pain in Norway (PreMeFen): a randomised, non-inferiority, three-arm, phase 3 trial.",
+      "summary": "BACKGROUND: Adequate pain control is essential; however, acute pain is often undertreated in prehospital care. This study aimed to evaluate three analgesic regimens for treating acute pain in an ambulance setting.\nMETHODS: PreMeFen is a randomised, open-label, non-inferiority, three-arm, phase 3 trial conducted in the working areas of the ground ambulance service of the Innlandet Hospital Trust, Norway. Patients aged 18-69 years and 70 years and older with traumatic or medical acute pain scoring 4 or higher on the Numeric Rating Scale (NRS) were randomly assigned (1:1:1) to receive in titration doses 3 mL inhalational methoxyflurane, 50 μg or 100 μg intranasal fentanyl, or 0·05 mg/kg or 0·1 mg/kg intravenous morphine, respectively, depending on the age group. The primary endpoint was change in pain NRS score from baseline to 10 min after treatment start and was analysed per protocol. The non-inferiority margin was 1·3. This trial is registered with ClinicalTrials.gov (NCT05137184) and is completed.\nFINDINGS: Between Nov 12, 2021, and April 22, 2023, 632 patients were assessed for eligibility, and 338 were randomly assigned to methoxyflurane (n=112), fentanyl (n=115), or morphine (n=111). 281 patients were included in the per-protocol population. 145 (52%) of 281 patients were female and 136 (48%) were male. Median age was 61 years (IQR 47-75). The baseline NRS score was 7·6 (SD 1·8). Mean NRS score changes after 10 min were -3·31 (SD 2·67) for methoxyflurane, -1·98 (2·28) for fentanyl, and -2·74 (2·12) for morphine. Comparing changes in mean NRS score while adjusting for baseline showed that methoxyflurane was non-inferior to fentanyl (-1·33 [95% CI -2·01 to -0·64]) and morphine (-0·36 [-1·03 to 0·31]). Intranasal fentanyl was not non-inferior to morphine at 10 min (0·91 [0·27 to 1·55]). Adverse events occurred in 26 (24%) of 109 patients in the morphine group, 27 (24%) of 112 in the fentanyl group, and 24 (22%) of 111 in the methoxyflurane group. Two serious adverse events, respiratory depression (grade 2) and loss of consciousness (grade 3), occurred in the same patient in the methoxyflurane group. There were no treatment-related deaths.\nINTERPRETATION: Inhalational methoxyflurane is non-inferior to intranasal fentanyl and intravenous morphine for acute pain management in the prehospital environment, assessed 10 min after administration. Inhalational methoxyflurane serves as a valuable non-intravenous alternative in the early phase of treatment and might bridge the gap to longer-acting analgesics.\nFUNDING: Norwegian Air Ambulance Foundation and Innlandet Hospital Trust.",
+      "authors": [
+        {
+          "name": "Randi Simensen"
+        },
+        {
+          "name": "Lars Olav Fjose"
+        },
+        {
+          "name": "Kjetil Thorsen"
+        },
+        {
+          "name": "Inge Christoffer Olsen"
+        },
+        {
+          "name": "Marius Rehn"
+        },
+        {
+          "name": "Jostein Hagemo"
+        },
+        {
+          "name": "Live Smalberget"
+        },
+        {
+          "name": "Fridtjof Heyerdahl"
+        }
+      ],
+      "publishedAt": "2025-12-21",
+      "source": "PubMed"
+    }
+  }
+]
