@@ -1,0 +1,53 @@
+[
+  {
+    "paper": {
+      "id": "43231387",
+      "title": "Patient characteristics of documented 72-hour emergency department return visits: a national descriptive analysis.",
+      "summary": "CONTEXT: Emergency department (ED) return visits within 72 h are commonly utilized as a quality indicator, but not all returns reflect the quality of the initial visit. Clinicians recognize that publicly insured patients, rural residents, and working-age adults face distinct barriers to postdischarge care, yet a systematic national description of the patients who appear among documented 72-h returns remains limited. Understanding the patient populations represented among return visits may help frame how this metric is interpreted and provide a foundation for future work.\nOBJECTIVES: The objectives of this study were to describe the demographic and clinical characteristics of ED visits documented as 72-h returns to the same ED and to estimate adjusted associations between these characteristics and documented return status.\nMETHODS: We conducted a descriptive cross-sectional analysis of 2019-2022 National Hospital Ambulatory Medical Care Survey (NHAMCS) data. Because NHAMCS does not link return visits to index encounters, characteristics were measured at the sampled return-status encounter. After excluding visits with missing outcome or covariate data (9.1 %), we analyzed 60,498 ED visits representing an estimated 129 million ED visits annually. We utilized the imputed combined race/ethnicity variable (RACERETH) as our primary race/ethnicity measure to minimize the selection bias associated with complete-case analysis of unimputed race data (RACEUN). The primary outcome was a documented 72-h return to the same ED. Survey-weighted logistic regression estimated adjusted odds ratios (aORs), accounting for the complex sampling design; chronic conditions were modeled categorically after diagnostic testing indicated a nonlinear relationship with return visits.\nRESULTS: Among 60,498 ED visits, the weighted prevalence of documented 72-h return status was 4.0 % (95 % confidence interval [CI]: 3.1-5.0 %). After adjustment, working-age adults (ages 15-64) had a 1.5- to 1.6-fold higher odds of a documented return than children under 15, consistent across four model specifications. After adjusting for documented chronic-condition burden, estimates for older age (65+) were attenuated and nonsignificant (age 65-74: aOR 1.25, 95 % CI: 0.94-1.68; age 75+: aOR 1.33, 95 % CI 0.90-1.96), suggesting that comorbidity burden may account for part of the age-associated difference in documented return status; this pattern was not uniform across sensitivity analyses. Hispanic ethnicity was associated with higher adjusted odds in the primary model (aOR 1.31, 95 % CI: 1.06-1.61), a finding detectable only with the imputed RACERETH. Estimates for insurance type and nonmetropolitan location were less consistent or imprecise across model specifications.\nCONCLUSIONS: Documented 72-h returns varied substantially across patient demographic and clinical profiles. Working-age adults showed the most consistently higher adjusted odds of documented return status across model specifications. Estimates for older age were attenuated after adjustment for documented chronic conditions, suggesting that comorbidity burden may account for part of the age-associated difference, although this pattern was not uniform across sensitivity analyses. These descriptive findings suggest that crude return-visit proportions may partly reflect the age and comorbidity mix of the patients who an ED serves, and they support further evaluation, utilizing linked index and return encounters, of whether these characteristics predict return after discharge.",
+      "authors": [
+        {
+          "name": "Hayden Jacobs"
+        },
+        {
+          "name": "Jennifer Briggs"
+        },
+        {
+          "name": "Micah Hartwell"
+        }
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.7551/mitpress/14636.001.0001",
+      "title": "The Entangled Brain",
+      "summary": "A new vision of the brain as a fully integrated, networked organ.\n               Popular neuroscience accounts often focus on specific mind-brain aspects like addiction, cognition, or memory, but The Entangled Brain tackles a much bigger question: What kind of object is the brain? Neuroscientist Luiz Pessoa describes the brain as a highly networked, interconnected system that cannot be neatly decomposed into a set of independent parts. One can't point to the brain and say, “This is where emotion happens” (or any other mental faculty). Pessoa argues that only by understanding how large-scale neural circuits combine multiple and diverse signals can we truly appreciate how the brain supports the mind.\n               Presenting the brain as an integrated organ and drawing on neuroscience, computation, systems theory, and evolution, The Entangled Brain explains how brain functions result from cross-cutting brain processing, not the function of segregated areas. Parts of the brain work in a coordinated fashion across large-scale distributed networks in which disparate parts of the cortex and the subcortex work simultaneously to bring about behaviors. Pessoa intuitively explains the concepts needed to formalize this idea of the brain as a complex system and how to unleash powerful understandings built with “collective computations.”",
+      "authors": [
+        {
+          "name": "Luiz Pessoa"
+        }
+      ],
+      "publishedAt": "2026-12-24",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1177/0146167208318402",
+      "title": "What Other's Disappointment May Do to Selfish People: Emotion and Social Value Orientation in a Negotiation Context",
+      "summary": "The authors examined whether individual differences in social value orientation moderate responses to other's expressions of disappointment in negotiation. The literature suggested competing hypotheses: First, prosocials are more responsive to other's disappointment because they have a greater concern for other; second, proselfs are more responsive because they see other's disappointment as a threat to their own outcomes. Results of a computer-mediated negotiation in which a simulated opponent expressed disappointment, no emotion, or anger supported the second prediction: Proselfs conceded more to a disappointed opponent than to a neutral or angry one, whereas prosocials were unaffected by the other's emotion. This effect was mediated by participants' motivation to satisfy the other's needs, which disappointment triggered more strongly in proselfs than in prosocials. Implications for theorizing on emotion, social value orientation, and negotiation are discussed.",
+      "authors": [
+        {
+          "name": "Gerben A. Van Kleef"
+        },
+        {
+          "name": "Paul A. M. Van Lange"
+        }
+      ],
+      "publishedAt": "2026-12-24",
+      "source": "Crossref"
+    }
+  }
+]
