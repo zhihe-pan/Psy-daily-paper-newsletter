@@ -1,0 +1,54 @@
+[
+  {
+    "paper": {
+      "id": "10.1007/s12144-024-07240-6",
+      "title": "Gender, emotion regulation, and cognitive flexibility as predictors of depression, anxiety, and affect in healthy adults",
+      "summary": "Abstract\n                  Anxiety and depressive disorders are among the most prevalent mental health conditions. Consequently, identifying the factors that contribute to their development and maintenance has been a longstanding focus of interest within the scientific community. Gender differences, cognitive flexibility, and emotion regulation strategies have all been considered influential in the development of these disorders, but few works have analyzed these variables simultaneously. Our study aimed to investigate the influence of gender, cognitive flexibility and emotion regulation strategies on anxiety and depressive symptoms, as well as on positive and negative affect. Results showed that both men and women exhibited similar levels of depression and affect. However, men tended to suppress their emotions more and were more likely to place blame on themselves and others, whereas women showed a greater tendency to ruminate and reported higher perceptions of alternatives. Additionally, women exhibited higher levels of anxiety. When multiple regression analyses were performed, only emotion regulation strategies and cognitive flexibility emerged as predictors of depression, anxiety and affect. These findings suggest that gender differences in these variables may stem not only from the selection of emotion regulation strategies but also from how men and women perceive situations through cognitive flexibility. This raises the question of whether gender differences in emotional processing are primarily related to the selection of emotion regulation strategies.",
+      "authors": [
+        {
+          "name": "Marta García-Fernández"
+        },
+        {
+          "name": "Nieves Fuentes-Sánchez"
+        },
+        {
+          "name": "Miguel A. Escrig"
+        },
+        {
+          "name": "Tuomas Eerola"
+        },
+        {
+          "name": "M. Carmen Pastor"
+        }
+      ],
+      "publishedAt": "2026-12-25",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1111/psyp.13812",
+      "title": "Attentive immobility in the face of inevitable distal threat—Startle potentiation and fear bradycardia as an index of emotion and attention",
+      "summary": "AbstractDuring fear conditioning, a cue (CS) signals an inevitable distal threat (US) and evokes a conditioned response that can be described as attentive immobility (freezing). The organism remains motionless and monitors the source of danger while startle responses are potentiated, indicating a state of defensive hypervigilance. Although in animals vagally mediated fear bradycardia is also reliably observed under such circumstances, results are mixed in human fear conditioning. Using a single‐cue fear conditioning and extinction protocol, we tested cardiac reactivity and startle potentiation indexing low‐level defensive strategies in a fear‐conditioned (n = 40; paired presentations of CS and US) compared with a non‐conditioned control group (n = 40; unpaired presentations of CS and US). Additionally, we assessed shock expectancy ratings on a trial‐by‐trial basis indexing declarative knowledge of the previous contingencies. Half of each group underwent extinction under sham or active transcutaneous vagus nerve stimulation (tVNS), serving as additional proof of concept. We found stronger cardiac deceleration during CS presentation in the fear learning relative to the control group. This learned fear bradycardia was positively correlated with conditioned startle potentiation but not with declarative knowledge of CS‐US contingencies. TVNS abolished differences in heart rate changes between both groups and removed the significant correlation between late cardiac deceleration and startle potentiation in the fear learning group. Results suggest, fear‐conditioned cues evoke attentive immobility in humans, characterized by cardiac deceleration and startle potentiation. Such defensive response pattern is elicited by cues predicting inevitable distal threat and resembles conditioned fear responses observed in rodents.",
+      "authors": [
+        {
+          "name": "Christoph Szeska"
+        },
+        {
+          "name": "Jan Richter"
+        },
+        {
+          "name": "Julia Wendt"
+        },
+        {
+          "name": "Mathias Weymar"
+        },
+        {
+          "name": "Alfons O. Hamm"
+        }
+      ],
+      "publishedAt": "2026-12-25",
+      "source": "Crossref"
+    }
+  }
+]
