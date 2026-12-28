@@ -1,0 +1,53 @@
+[
+  {
+    "paper": {
+      "id": "43235594",
+      "title": "Computational Elucidation of the Interactions Between Catechol-O-Methyltransferase With Neurotransmitter Catecholamines and Selected Therapeutic Molecules.",
+      "summary": "Catechol-O-Methyltransferase (COMT) plays a significant role in the metabolism of catecholamines such as dopamine, adrenaline, and noradrenaline by catalyzing their O-methylation. Its role in neurochemical balance has made it an important therapeutic target for neurological and psychiatric disorders, including Parkinson's disease, schizophrenia, and depression. In this study, an integrated computational approach combining molecular docking, molecular dynamics (MD) simulations, and quantum chemical methods are employed to investigate the interaction of COMT with both its endogenous catecholamine substrates and selected drug molecules (L-DOPA, epinine, and tolcapone). Molecular docking is used to predict the binding orientations and affinities within the COMT active site, followed by MD simulations to assess the stability and dynamic behavior of enzyme-ligand complexes under physiological conditions. The results elucidate critical interaction patterns and energetic profiles for substrate recognition and inhibitor binding of COMT. This multiscale computational study enhances the molecular level insight into COMT selectivity and lays the groundwork for the rational design of more effective and selective COMT inhibitors.",
+      "authors": [
+        {
+          "name": "Bhabesh Baro"
+        },
+        {
+          "name": "Biplab Sarkar"
+        }
+      ],
+      "publishedAt": "2026-12-24",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1167/10.7.600",
+      "title": "Visual redundancy enhances face identity perception but impairs face emotion perception",
+      "summary": "Nature, artworks, and man-made environments are full of redundant visual information, where an object appears in the context of other identical or similar objects. How is visual perception affected by whether the surrounding items are identical to it, different from it, or absent? This study addresses the role of visual redundancy in the perception of human faces and reveals opposite effects on identity perception and emotion perception. Participants in Experiment 1 identified the gender of a single face presented at fixation. This “target” face was preceded by three types of masked prime displays: a single face at a randomly selected visual quadrant, four identical faces, one in each quadrant, or four different faces, one in each quadrant. All faces had neutral expression. Priming was indexed by faster gender discrimination of the “target” face when it was identical to one of the prime faces, than when it was a different gender. Experiment 1 found that gender priming was greater when the prime display contained four identical faces than when it contained a single face or four different faces, suggesting that face identification was enhanced by redundant visual input. In Experiment 2, participants viewed prime displays containing a single face, four identical faces, or four different faces, but these faces were either neutral or fearful in facial expression. Participants identified the facial expression of a “target” face, whose expression was either consistent or inconsistent with that of the prime display. Facial expression priming was significantly greater when the prime display contained a single face than when it contained four identical faces or four different faces. In fact, priming in the emotion task was eliminated when the prime display contained four identical faces. These results show that visual redundancy facilitates the perception of face identities, but impairs the perception of facial emotions.",
+      "authors": [
+        {
+          "name": "Bo-Yeong Won"
+        },
+        {
+          "name": "Yuhong V. Jiang"
+        }
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "Crossref"
+    }
+  },
+  {
+    "paper": {
+      "id": "10.1167/10.7.605",
+      "title": "Image size reveals perception biases of similarity among facial expressions of emotion",
+      "summary": "Recognizing facial expressions of emotion is important in social communication. Humans have the ability to recognize emotions from faces represented by a small number of pixels or at large distances. Where is the limit? Is this limit the same for all expressions of emotion? Or, are we more tuned to reading some specific emotions? We investigate these questions using six basic facial expressions of emotion (happiness, sadness, anger, fear, surprise, and disgust) in addition to neutral. Face images scaled in five different sizes encompassing 10x15 to 160x240 pixels (at increases of factors of 2) are presented in two emotion labeling tasks. Three important aspects of emotion recognition emerge from our study: 1) Recognition accuracy increases nonlinearly with image size in all expressions. 2) Happiness, surprise, disgust and neutral can be recognized at very small sizes (10x15 pixels), whereas fear, sadness and anger cannot (requiring images of at least 40x60 pixels). 3) At low resolutions, there is an asymmetric ambiguity in recognizing expressions of emotions – e.g., sadness is perceived as more similar to neutral than anger, while anger is most often confused with sadness; fear is more often misclassified as surprise than disgust, while disgust is typically misinterpreted as fear. This asymmetry is eliminated as the size of the image increases.",
+      "authors": [
+        {
+          "name": "Shichuan Du"
+        },
+        {
+          "name": "Aleix Martinez"
+        }
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "Crossref"
+    }
+  }
+]
