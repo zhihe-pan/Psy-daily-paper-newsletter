@@ -1,0 +1,31 @@
+2026-12-28 00:30:27,843 - INFO - 正在处理 2026-12-28 的论文数据
+2026-12-28 00:30:27,843 - INFO - 读取到 3 篇论文数据
+2026-12-28 00:30:27,843 - INFO - 正在处理第 1/3 篇论文
+2026-12-28 00:30:27,843 - INFO - 正在评审/翻译第 1 篇论文 (尝试 1/3)
+2026-12-28 00:30:27,843 - INFO - 使用模型: DeepSeek Chat
+2026-12-28 00:30:28,282 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 00:30:28,615 - INFO - 第 1 篇论文被 DeepSeek 判定为不相关，已自动过滤。
+2026-12-28 00:30:28,615 - INFO - 第 1 篇论文已过滤，未写入结果集
+2026-12-28 00:30:31,615 - INFO - 正在处理第 2/3 篇论文
+2026-12-28 00:30:31,616 - INFO - 正在评审/翻译第 2 篇论文 (尝试 1/3)
+2026-12-28 00:30:31,616 - INFO - 使用模型: DeepSeek Chat
+2026-12-28 00:30:31,905 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 00:30:33,505 - INFO - 第 2 篇论文处理成功
+2026-12-28 00:30:36,505 - INFO - 正在处理第 3/3 篇论文
+2026-12-28 00:30:36,505 - INFO - 正在评审/翻译第 3 篇论文 (尝试 1/3)
+2026-12-28 00:30:36,505 - INFO - 使用模型: DeepSeek Chat
+2026-12-28 00:30:36,796 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 00:30:39,379 - INFO - 第 3 篇论文处理成功
+2026-12-28 00:30:42,379 - INFO - 论文处理统计：总数 3，成功 2，失败 0
+2026-12-28 00:30:42,632 - INFO - 开始分析论文数据，时间范围：2026-12-21 至 2026-12-28
+2026-12-28 00:30:42,645 - INFO - 处理 2026-12-28 的数据：找到 2 篇论文
+2026-12-28 00:30:42,645 - DEBUG - Building prefix dict from the default dictionary ...
+2026-12-28 00:30:43,065 - DEBUG - Dumping model to file cache /tmp/jieba.cache
+2026-12-28 00:30:43,097 - DEBUG - Loading model cost 0.452 seconds.
+2026-12-28 00:30:43,097 - DEBUG - Prefix dict has been built successfully.
+2026-12-28 00:30:43,114 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-28 00:30:43,116 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-28 00:30:43,120 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-28 00:30:43,123 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-28 00:30:46,317 - INFO - 统计图表生成完成
+2026-12-28 00:30:46,325 - INFO - 日报已生成：newsletters/2026-12-28_daily_paper.md
