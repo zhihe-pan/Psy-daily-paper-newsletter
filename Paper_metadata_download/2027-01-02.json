@@ -1,0 +1,36 @@
+[
+  {
+    "paper": {
+      "id": "43262306",
+      "title": "Leaveism in community nursing: a systems thinking discussion.",
+      "summary": "For decades, community nurses have routinely worked unpaid overtime, either by staying beyond their contracted hours or by completing work-related tasks at home and in their personal time, a phenomenon increasingly described as leaveism. This article uses the Systems Engineering Initiative for Patient Safety framework as a conceptual lens to examine community nursing. This approach enabled a structured evaluation of the literature and identified the key factors that sustain the practice: limitations in information technology, escalating workload pressures, entrenched cultural norms, suboptimal working environments and rising patient expectations. Addressing leaveism requires system-level interventions. Practical measures, such as dedicated administrative support and ambient voice technology, offer real opportunities to reduce the burden on community nurses and tackle the drivers of unpaid work.",
+      "authors": [
+        {
+          "name": "Edwin Tapiwa Chamanga"
+        },
+        {
+          "name": "Cate Wood"
+        }
+      ],
+      "publishedAt": "2026-12-31",
+      "source": "PubMed"
+    }
+  },
+  {
+    "paper": {
+      "id": "42902736",
+      "title": "Confounds in Functional Magnetic Resonance Imaging-Part II: Modifiers.",
+      "summary": "In the first part of this three-part series, we reviewed the mechanisms that cause nuisance signals in fMRI data. Here, in the second part of the series, we review human factors that modulate these confounding mechanisms. The modulators may be trait characteristics such as age or bodyweight, or they may be state dependencies that alter the relative contributions of nuisance signals in the fMRI data. A wide array of psychological (e.g., motivation/arousal, cognitive strategy, task engagement), lifestyle (e.g., exercise, sleep, and dietary habits), experimental (e.g., scanner anxiety, task-related movement), and situational (e.g., prandial state, time of day, menses) factors can affect the brain state directly as well as via changes in systemic physiology mediated by autonomic nervous responses.",
+      "authors": [
+        {
+          "name": "Ben Inglis"
+        },
+        {
+          "name": "Mark D'Esposito"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "PubMed"
+    }
+  }
+]
